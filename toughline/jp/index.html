@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Toughline 寝袋マット一体型ザック</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a product launch sheet for buyers, outdoorsy and confident
+   IDEA a trail-gear hang tag at night: dark forest field, hi-vis orange like the pack's light strip
+   PICTURE the three packs in the forest, full-bleed; then the real unfolded pad photo and the film
+   COLOUR forest night #0e1712, bone ink #eef0e8, hi-vis orange #ff6a1f, moss #8fae6b
+   TYPE Barlow Condensed 800 display + Barlow text
+   LAYOUT laptop: hero photo full-bleed, title bottom-left; bands below in two columns. phone: stacked, photo first */
+:root{color-scheme:dark;--bg:#0e1712;--bg2:#15221a;--card:#1b2b21;--ink:#eef0e8;--mute:#b9c2b3;--line:#2e4235;--hv:#ff6a1f;--moss:#8fae6b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.02;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(34px,4.6vw,54px);font-weight:800}
+h3{font-size:24px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--hv);color:#1a0d05;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:999px;border:0;font-size:16px;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+nav{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px max(5vw,16px)}
+.mark{font:800 22px/1 "Barlow Condensed",sans-serif;display:flex;gap:10px;align-items:center}
+.mark small{font:500 14px Barlow,sans-serif;color:var(--mute)}
+nav .links{display:flex;gap:22px;align-items:center;font-size:15px}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--hv)}
+.hero{position:relative;min-height:min(100svh,900px);display:grid;align-items:end;overflow:hidden;padding-top:120px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,14,10,.92) 0%,rgba(8,14,10,.7) 38%,rgba(8,14,10,0) 66%),linear-gradient(0deg,rgba(8,14,10,.85),rgba(8,14,10,0) 30%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(48px,8vh,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero h1{font-size:clamp(56px,8.4vw,112px);font-weight:800;max-width:7.5em}
+.hero h1 b{color:var(--hv);font-weight:800}
+.lede{max-width:34em;margin-top:20px;font-size:clamp(17px,1.6vw,20px);color:#dfe5d8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;color:var(--mute);font-size:15px}
+.facts b{color:var(--ink);font:700 26px/1 "Barlow Condensed",sans-serif;display:block}
+.two{display:grid;gap:clamp(28px,4vw,64px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.film{position:relative;max-width:400px;width:100%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;justify-self:center}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.kick{color:var(--hv);font-weight:600;margin-bottom:12px;font-size:16px}
+.sub{color:var(--mute);margin-top:14px;max-width:38em}
+.steps{background:#fff;border-radius:14px;padding:10px;margin-top:26px}
+.steps img{display:block;width:100%}
+.real{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:20px}
+.real img{width:100%;border-radius:12px;display:block;background:#eee}
+.real span{font-size:14px;color:var(--mute)}
+.alt{background:var(--bg2)}
+.grid6{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:34px}
+@media(min-width:560px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.card div{padding:16px 18px 20px}
+.card p{color:var(--mute);margin-top:6px;font-size:16px}
+.pain{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);margin-top:8px}
+@media(min-width:860px){.pain{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;color:var(--mute);font-size:15px}
+td:first-child,th:first-child{padding-left:0}
+tbody tr:hover td{background:rgba(255,255,255,.03)}
+.size{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--hv)}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.onback{border-radius:14px;width:100%;display:block}
+.specs{display:grid;gap:12px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:26px}
+.specs div{border-top:1px solid var(--line);padding-top:12px}
+.specs dt{color:var(--mute);font-size:14px}
+.specs dd{margin:2px 0 0;font-weight:500}
+.pat{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:26px}
+.pat div{background:var(--card);border-radius:14px;padding:18px 20px}
+.pat b{font:800 28px/1.1 "Barlow Condensed",sans-serif;display:block;margin-top:4px;overflow-wrap:anywhere}
+.pat span{color:var(--mute);font-size:14px}
+.offer{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.offer li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px}
+.offer li::before{content:"";width:14px;height:14px;margin-top:6px;border-radius:50%;background:var(--hv)}
+form{background:var(--card);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-size:15px;color:var(--mute)}
+input,select,textarea{font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--hv);outline-offset:1px;border-color:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;gap:8px;align-items:center;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--ink);cursor:pointer}
+.chips input{width:auto;accent-color:var(--hv)}
+#done{grid-column:1/-1;background:rgba(255,106,31,.12);border-radius:10px;padding:14px 16px;font-size:15px}
+.contact{margin-top:26px;display:grid;gap:4px;font-size:16px}
+.contact b{font:700 22px "Barlow Condensed",sans-serif}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.printonly{display:none}
+@media(max-width:720px){nav .links a:not(.btn):not(.lang){display:none}.hero::after{background:linear-gradient(0deg,rgba(8,14,10,.95) 0%,rgba(8,14,10,.75) 45%,rgba(8,14,10,.1) 75%)}.hero img{object-position:62% 30%}form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:9px 6px}.size{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.printcard{display:none}
+@page{size:A4 landscape;margin:0}
+@media print{
+body{font-size:13px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav .links,.screenonly,form,.cta,footer{display:none!important}
+.printonly{display:block}
+.hero{min-height:0;height:209mm;break-after:page}
+.hero .wrap{padding:0 14mm 16mm}
+nav{padding:10mm 14mm}
+.hero h1{font-size:84px}
+.band{height:209mm;padding:12mm 14mm;break-inside:avoid;break-after:page;overflow:hidden}
+.pagebreak{break-before:auto}
+h2{font-size:36px}
+.sub{font-size:13px}
+.two{grid-template-columns:minmax(0,4fr) minmax(0,8fr)!important;gap:10mm;align-items:start}
+.film{max-width:none;height:180mm;width:auto;aspect-ratio:9/16}
+.steps{margin-top:12px;padding:6px}.steps img{max-height:88mm;object-fit:contain}.real{margin-top:10px}.real img{max-height:52mm;object-fit:cover}
+.grid6{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px;margin-top:16px}
+.card img{aspect-ratio:16/9}.card p{font-size:12px}.card div{padding:8px 12px 10px}h3{font-size:18px}
+#sizes .two{grid-template-columns:minmax(0,6fr) minmax(0,6fr)!important;align-items:center}#sizes .onback{height:182mm;object-fit:contain;background:#fff}
+th,td{padding:9px 10px}.size{font-size:28px}
+.specs{margin-top:14px;gap:8px 24px}.specs dd{font-size:13px}
+.pat{margin-top:12px}.pat b{font-size:22px}
+#specs h3{margin-top:18px!important}
+.contact{margin-top:18px}
+.printcard{display:block;background:var(--card);border-radius:18px;padding:12mm;margin-top:0}
+.printcard b{font:800 40px/1.05 "Barlow Condensed",sans-serif;display:block;color:var(--hv)}
+.printcard p{margin-top:10px;font-size:16px}
+}
+@media(max-width:720px){.mark small{display:none}nav .btn{padding:10px 16px;font-size:15px;white-space:nowrap}}
+html[lang=ja] body,body.ja{font-family:Barlow,"Noto Sans JP",system-ui,sans-serif;font-size:16px;line-height:1.75}
+.ja h1,.ja h2,.ja h3{font-family:"Barlow Condensed","Noto Sans JP",sans-serif;font-weight:900;letter-spacing:0;line-height:1.22}
+.ja .hero h1{font-size:clamp(42px,6vw,84px);max-width:9em}
+.ja h2{font-size:clamp(28px,3.4vw,42px)}
+.ja h3{font-size:20px}
+.ja h1,.ja h2,.ja h3,.ja .lede,.ja .sub{word-break:auto-phrase}
+.nb{display:inline-block}
+@media print{.ja .hero h1{font-size:64px}.ja h2{font-size:30px}}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<div class="ja">
+<header class="hero">
+  <img src="../img/hero.jpg" alt="森の中に並ぶ3サイズのToughlineと、背負ったハイカー">
+  <nav>
+    <div class="mark">Toughline <small>台湾 Big Fame 取扱い</small></div>
+    <div class="links"><a href="#how">使い方</a><a href="#sizes">サイズ</a><a href="#specs">仕様</a><a class="lang" href="../" hreflang="en">English</a><a class="btn" href="#contact">サンプル依頼</a></div>
+  </nav>
+  <div class="wrap">
+    <h1><span class="nb">ザックが、</span><b class="nb">そのまま寝床に。</b></h1>
+    <p class="lede">Toughlineは、広げると全身サイズのスリーピングマットになる特許取得のハイキングザックです。ザックひとつで歩いて、テント場で広げて眠り、朝はたたんで出発。3サイズでサンプルをご用意できます。</p>
+    <div class="cta"><a class="btn" href="#contact">サンプル・お見積りを依頼</a><a class="btn ghost" href="#how">広げ方を見る</a></div>
+    <div class="facts">
+      <span><b>33 · 45 · 55 L</b>3つの容量</span>
+      <span><b>Pack + Pad</b>2-in-1、レインカバー付属</span>
+      <span><b>台湾特許</b>米国・中国は審査中</span>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="how">
+  <div class="wrap two">
+    <div class="film">
+      <video class="screenonly" src="../toughline.mp4" poster="../img/poster.jpg" controls playsinline muted preload="metadata"></video>
+      <img class="printonly" src="../img/poster.jpg" alt="テント内で広げたToughlineの上で休むハイカー">
+    </div>
+    <div>
+      <p class="kick">使い方</p>
+      <h2>8ステップで、ザックからマットへ。</h2>
+      <p class="sub">バックルを外し、トップリッドを開け、両サイドのジッパーを開いてフロントパネルを倒し、前へ伸ばして左右を広げるだけ。ザックがそのままクッション入りのマットになります。寝袋は専用ストラップで固定でき、圧縮して詰め込む必要はありません。朝は同じ手順でたたみます。</p>
+      <div class="steps"><img src="../img/steps.jpg" alt="8ステップの展開図"></div>
+      <div class="real"><img src="../img/real.jpg" alt="実物写真：寝袋なしで完全に広げたToughline"><span>実物写真（完全展開、寝袋なし）</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt pagebreak">
+  <div class="wrap">
+    <div class="pain">
+      <div><p class="kick">売り場で選ばれる理由</p><h2>泊まりのザックの多くは、いまもマットを外に括り付けています。</h2></div>
+      <p class="sub">ザックの下にぶら下がったマットは、枝に引っかかり、歩くたびに揺れます。Toughlineはマットをザック本体に組み込み、歩く時間も夜の時間も考えて設計されています。</p>
+    </div>
+    <div class="grid6">
+      <article class="card"><img src="../img/unclip.jpg" alt="広げたザックから寝袋を外すハイカー"><div><h3>寝袋はストラップで固定</h3><p>寝袋専用スペースとバックルストラップ付き。留めるだけで、圧縮して詰め込む手間がありません。</p></div></article>
+      <article class="card"><img src="../img/sleep.jpg" alt="テント内で広げたザックの上で眠るキャンパー"><div><h3>広げればすぐ寝床</h3><p>グランドシートとマットが一体。テントの中でも外でも広げられます。</p></div></article>
+      <article class="card"><img src="../img/stand.jpg" alt="森の道で自立するToughline"><div><h3>置くと自立する</h3><p>箱型の底部で、休憩中も倒れずに立ちます。</p></div></article>
+      <article class="card"><img src="../img/rain.jpg" alt="雨の中レインカバーを付けて歩くハイカー"><div><h3>レインカバー付属</h3><p>撥水420Dナイロン、底面は600Dナイロン。専用レインカバーが同梱されます。</p></div></article>
+      <article class="card"><img src="../img/night.jpg" alt="夜道でライトが光るザック"><div><h3>夜間セーフティライト</h3><p>ワンプッシュで点灯、赤色点滅モード付きのライトストリップ。仕様はご注文ごとに確認します。</p></div></article>
+      <article class="card"><img src="../img/mesh.jpg" alt="20mm 3Dメッシュ背面パネルのクローズアップ"><div><h3>20mm 3Dメッシュ背面</h3><p>通気性のある背面パネルに、クッション入りショルダー、チェストストラップ、幅広ヒップベルト。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sizes">
+  <div class="wrap two">
+    <img class="onback" src="../img/onback.jpg" alt="S・M・Lサイズを背負った3人の後ろ姿">
+    <div>
+      <p class="kick">3サイズ展開</p>
+      <h2>同じ設計で、1泊から長めの山行まで。</h2>
+      <div class="scroll" style="margin-top:24px">
+        <table>
+          <thead><tr><th>容量</th><th>外寸 (cm)</th><th>重量</th><th>40′HQ積載数</th></tr></thead>
+          <tbody>
+            <tr><td><span class="size">33 L</span></td><td>30 × 18 × 50</td><td>1.3 kg</td><td>1,760 個</td></tr>
+            <tr><td><span class="size">45 L</span></td><td>30 × 22 × 58</td><td>1.65 kg</td><td>1,600 個</td></tr>
+            <tr><td><span class="size">55 L</span></td><td>30 × 22 × 66</td><td>2.6 kg</td><td>1,420 個</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">数値は開発元提供の値です。最終的な寸法・重量は量産前サンプルで確認します。1個ずつポリ袋・カートン入りで出荷します。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="specs">
+  <div class="wrap">
+    <p class="kick">仕様</p>
+    <h2>同梱品と素材。</h2>
+    <dl class="specs">
+      <div><dt>同梱品</dt><dd>ハイキングザック、一体型スリーピングマット、レインカバー</dd></div>
+      <div><dt>本体生地</dt><dd>420D 撥水ナイロン（耐摩耗）</dd></div>
+      <div><dt>底面</dt><dd>600D ナイロン</dd></div>
+      <div><dt>開閉</dt><dd>マグネットバックル、トップリッド＋両サイドフルジップ</dd></div>
+      <div><dt>背負い心地</dt><dd>20mm 3Dメッシュ背面、クッション入りショルダー、チェストストラップ、スマホポケット付き幅広ヒップベルト</dd></div>
+      <div><dt>収納</dt><dd>メイン室、サブポケット、寝袋ストラップ、サイドメッシュボトルポケット</dd></div>
+      <div><dt>外装</dt><dd>MOLLEウェビング、サイドコンプレッションストラップ、トレッキングポールループ、底部ループ</dd></div>
+      <div><dt>内装</dt><dd>フルオープンで拭き取り・水洗いが簡単、防カビ裏地</dd></div>
+      <div><dt>寝袋</dt><dd>付属しません（写真の寝袋はイメージです）</dd></div>
+    </dl>
+    <h3 style="margin-top:40px">特許</h3>
+    <div class="pat">
+      <div><span>台湾・発明特許</span><b>I933754</b></div>
+      <div><span>米国・審査中</span><b>19/790,259</b></div>
+      <div><span>中国・審査中</span><b>202611034780.0</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pagebreak" id="contact">
+  <div class="wrap two">
+    <div>
+      <p class="kick">Big Fame とのお取引</p>
+      <h2>Toughlineを、御社のお客様へ。</h2>
+      <p class="sub">碧豐實業（Big Fame Industrial Corp.）は1988年から、台湾を拠点に海外ブランド・小売向けの調達、検品、輸出を手がけてきました。Toughlineは現在、少数のアウトドア関連パートナー様向けにご案内しています。</p>
+      <ul class="offer">
+        <li><span><b>サンプル</b>：3サイズいずれも、社内評価やテスター用にご用意</span></li>
+        <li><span><b>卸のお見積り</b>：サイズ・数量別</span></li>
+        <li><span><b>販売・代理店のご相談</b>：アウトドア店、EC、ギアブランド様</span></li>
+        <li><span><b>品質管理と輸出手配</b>：台北チームが担当</span></li>
+      </ul>
+      <div class="contact">
+        <b>Big Fame Industrial Corp.</b>
+        <span>台湾 台北市中正区懐寧街112号7F-1</span>
+        <span>メール：shopdisplay@bigfame.co</span>
+        <span>Web: www.bigfame.co</span>
+      </div>
+    </div>
+    <div class="printcard"><b>サンプル・仕様書・卸のお見積りはお気軽に。</b><p>shopdisplay@bigfame.co まで、会社名、国、ご希望サイズ、想定数量をお送りください。台北チームよりサンプルの可否と次のステップをご連絡します。日本語で対応いたします。</p><p>www.bigfame.co</p></div>
+    <form id="f" novalidate>
+      <h3 class="full">サンプル・お見積りのご依頼</h3>
+      <label>お名前<input id="n" autocomplete="name" required></label>
+      <label>会社名<input id="c" autocomplete="organization"></label>
+      <label>国<input id="co" autocomplete="country-name"></label>
+      <label>業種<select id="t"><option>アウトドア小売店</option><option>EC・オンラインショップ</option><option>輸入商社・卸</option><option>アウトドア／ギアブランド</option><option>その他</option></select></label>
+      <div class="full"><label style="margin-bottom:6px">ご関心のある内容</label><div class="chips" id="i">
+        <label><input type="checkbox" value="サンプル" checked>サンプル</label>
+        <label><input type="checkbox" value="卸見積り">卸見積り</label>
+        <label><input type="checkbox" value="販売・代理店">販売・代理店</label>
+      </div></div>
+      <div class="full"><label style="margin-bottom:6px">サイズ</label><div class="chips" id="s">
+        <label><input type="checkbox" value="33 L">33 L</label>
+        <label><input type="checkbox" value="45 L" checked>45 L</label>
+        <label><input type="checkbox" value="55 L">55 L</label>
+      </div></div>
+      <label class="full">1回あたりの想定数量<input id="q" inputmode="numeric" placeholder="例：300"></label>
+      <label class="full">メッセージ<textarea id="m" rows="3" placeholder="販売先や時期などをお知らせください"></textarea></label>
+      <div class="full"><button class="btn" type="submit">メールを作成する</button></div>
+      <p id="done" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap"><span>Toughline × 碧豐實業 Big Fame Industrial Corp.（台北）</span><a href="../Toughline_BigFame_JA.pdf">PDFをダウンロード</a><span>仕様はサンプルにて確認のうえ確定します。</span></div>
+</footer>
+</div>
+
+<script>
+{
+  const f=document.getElementById('f');
+  const vals=id=>[...document.querySelectorAll('#'+id+' input:checked')].map(x=>x.value).join(', ')||'-';
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const g=id=>document.getElementById(id).value.trim();
+    const done=document.getElementById('done');
+    if(!g('n')){done.hidden=false;done.textContent='ご返信のため、お名前をご入力ください。';return}
+    const body=['お名前: '+g('n'),'会社名: '+(g('c')||'-'),'国: '+(g('co')||'-'),'業種: '+g('t'),'ご関心: '+vals('i'),'サイズ: '+vals('s'),'想定数量: '+(g('q')||'-'),'',g('m')].join('\n');
+    const href='mailto:shopdisplay@bigfame.co?subject='+encodeURIComponent('Toughline お問い合わせ - '+(g('c')||g('n')))+'&body='+encodeURIComponent(body);
+    done.hidden=false;
+    done.textContent='メールアプリに下書きを作成しました。開かない場合は、上記内容を shopdisplay@bigfame.co までお送りください。';
+    location.href=href;
+  });
+}
+</script>
+
+</body>
+</html>
