@@ -1588,6 +1588,7 @@ body { padding-top: var(--header-h); }
 .inquiry-hint { color: var(--muted); margin: 8px 0 24px; font-size: 15.5px; }
 .inquiry-direct { color: var(--muted); font-size: 14.5px; margin: 24px 0 0; }
 .inquiry-direct + .inquiry-direct { margin-top: 4px; }
+.code-note { color: var(--muted); font-size: 13.5px; margin: 10px 0 0; max-width: 740px; }
 .inquiry-consent { color: var(--muted); font-size: 13.5px; margin: 12px 0 0; }
 .inquiry-consent a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .inquiry-direct a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
