@@ -1553,7 +1553,7 @@ body { padding-top: var(--header-h); }
   .catalog-visual-copy h1 { font-size: 30px; }
 }
 
-/* ---- 2026-12-04 r3: fewer boxes (Ben: 太多一格一格的東西) ---- */
+/* ---- r3: fewer boxes ---- */
 /* filters: plain text tabs, underline marks the active one */
 .filter-pills { gap: 4px 28px; }
 .filter-pill { padding: 6px 0; background: transparent; border: 0; border-bottom: 2px solid transparent; border-radius: 0; color: var(--muted); font-size: 15px; letter-spacing: 0; }
