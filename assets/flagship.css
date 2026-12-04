@@ -1829,3 +1829,12 @@ html[lang="ja"] .footer-bottom { font-size: 13px; }
   html[lang="ja"] .ft-grid { grid-template-columns: 1fr; gap: 32px; }
   html[lang="ja"] .ft-grid > :last-child { grid-column: 1 / -1; }
 }
+
+/* ja path cards: one solid action + one quiet text link, same in both columns */
+html[lang="ja"] .path-footer { align-items: center; gap: 24px; }
+html[lang="ja"] .path-footer .btn,
+html[lang="ja"] .path-footer .btn-primary,
+html[lang="ja"] .path-footer .btn-secondary { order: -1; background: var(--ink); color: #fff; border: 1px solid var(--ink); border-radius: 999px; padding: 10px 22px; font-weight: 500; font-size: 14px; box-shadow: none; text-decoration: none; }
+html[lang="ja"] .path-footer .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+html[lang="ja"] .path-footer .arrow-link { border: 0; padding: 0; font-weight: 400; font-size: 14px; color: var(--muted); text-decoration: none; }
+html[lang="ja"] .path-footer .arrow-link:hover { color: var(--ink); }
