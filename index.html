@@ -1,1094 +1,699 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Big Fame｜展示設備與客製展架製造</title>
-  <meta name="description" content="Big Fame 提供展示掛勾、客製展架與店面陳列系統的製造討論。參考展示影像，帶著草圖或現場照片開始規劃。">
-  <link rel="canonical" href="https://www.bigfame.co/">
-  <link rel="alternate" hreflang="zh-TW" href="https://www.bigfame.co/tw/">
-  <link rel="alternate" hreflang="en" href="https://www.bigfame.co/en/">
-  <link rel="alternate" hreflang="ja" href="https://www.bigfame.co/jp/">
-  <link rel="alternate" hreflang="x-default" href="https://www.bigfame.co/en/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Big Fame｜展示設備與客製展架製造">
-  <meta property="og:description" content="Big Fame 提供展示掛勾、客製展架與店面陳列系統的製造討論。參考展示影像，帶著草圖或現場照片開始規劃。">
-  <meta property="og:url" content="https://www.bigfame.co/">
-  <meta property="og:image" content="https://www.bigfame.co/images/case-2016-eyewear.jpg">
-  
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Big Fame IND. CORP.",
-    "alternateName": "碧豐實業有限公司",
-    "url": "https://www.bigfame.co/",
-    "description": "提供展示掛勾、客製展架與店面陳列系統的製造討論。",
-    "foundingDate": "1988"
-  }
-  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>旗艦商空展示設備與模組化陳列五金 — BIG FAME</title>
+  <meta name="description" content="金屬、木作、玻璃與石材整合在同一件什器裡。無論是規劃新門市的整組設備，或為既有門市補零件，都可以從這裡開始。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-  
-  <style>
-    /* ==========================================================================
-       1. 變數與重設：100% 明亮純白底、無襯線體、零暗黑沉悶
-       ========================================================================== */
-    :root {
-      --bg-white: #ffffff;
-      --bg-canvas: #fbfbfa;
-      --bg-subtle: #f4f4f2;
-      --text-main: #111315;
-      --text-sub: #5a5f66;
-      --text-light: #8e949e;
-      --line-border: #e6e6e2;
-      --line-dark: #111315;
-      --accent-cad: #2a3b4c;
-      --accent-brass: #b89b72;
-      
-      --font-sans: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-mono: 'SF Mono', Consolas, 'Courier New', monospace;
-      
-      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { font-size: 16px; scroll-behavior: smooth; }
-    body {
-      font-family: var(--font-sans);
-      background-color: var(--bg-white);
-      color: var(--text-main);
-      line-height: 1.6;
-      letter-spacing: -0.01em;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-    a { color: inherit; text-decoration: none; }
-    img, svg { display: block; max-width: 100%; }
-
-    /* ==========================================================================
-       2. 頂部導覽列：極致通透與建築無襯線字體
-       ========================================================================== */
-    .top-nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line-border);
-      padding: 0 40px;
-      height: 72px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand-mark {
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-    }
-    .brand-logo {
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-    }
-    .brand-sub {
-      font-size: 0.68rem;
-      font-family: var(--font-mono);
-      color: var(--text-light);
-      letter-spacing: 0.15em;
-    }
-    .nav-menu {
-      display: flex;
-      align-items: center;
-      gap: 36px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-    }
-    .nav-menu a {
-      position: relative;
-      padding: 4px 0;
-      transition: color 0.2s;
-    }
-    .nav-menu a:hover { color: var(--accent-brass); }
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 20px;
-      border: 1px solid var(--line-dark);
-      font-size: 0.8rem;
-      font-weight: 600;
-      background: var(--text-main);
-      color: var(--bg-white);
-      transition: all 0.3s var(--ease-out-expo);
-    }
-    .nav-cta:hover {
-      background: transparent;
-      color: var(--text-main);
-    }
-
-    /* ==========================================================================
-       3. 首屏：非對稱建築編輯式網格 (Asymmetrical Editorial Grid)
-       ========================================================================== */
-    .hero-spatial {
-      min-height: calc(100vh - 72px);
-      display: grid;
-      grid-template-columns: 32% 68%;
-      border-bottom: 1px solid var(--line-border);
-    }
-    .hero-left-editorial {
-      padding: 64px 48px;
-      border-right: 1px solid var(--line-border);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: var(--bg-white);
-    }
-    .hero-meta-kicker {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--accent-cad);
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
-    .hero-main-title {
-      font-size: clamp(2rem, 3.2vw, 3.2rem);
-      font-weight: 400;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 24px;
-    }
-    .hero-main-title span {
-      display: block;
-      font-weight: 300;
-      color: var(--text-sub);
-      font-size: 0.85em;
-      margin-top: 8px;
-    }
-    .hero-lede {
-      font-size: 0.95rem;
-      color: var(--text-sub);
-      font-weight: 300;
-      line-height: 1.8;
-      margin-bottom: 36px;
-    }
-
-    /* 尺度刻度軸 (Spatial Spectrum Scale) */
-    .spectrum-slider-block {
-      border-top: 1px solid var(--line-border);
-      padding-top: 32px;
-    }
-    .spectrum-label {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--text-light);
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-    }
-    .spectrum-ticks {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-    }
-    .tick-btn {
-      background: var(--bg-canvas);
-      border: 1px solid var(--line-border);
-      padding: 12px 10px;
-      font-size: 0.76rem;
-      font-weight: 500;
-      text-align: left;
-      cursor: pointer;
-      transition: all 0.25s;
-    }
-    .tick-btn .num {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      color: var(--text-light);
-      margin-bottom: 4px;
-    }
-    .tick-btn.active, .tick-btn:hover {
-      background: var(--text-main);
-      color: var(--bg-white);
-      border-color: var(--text-main);
-    }
-    .tick-btn.active .num { color: var(--accent-brass); }
-
-    /* 右側 70%：線稿漸變實景互動畫布 (Viewport Canvas) */
-    .hero-right-canvas {
-      position: relative;
-      background: var(--bg-canvas);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 40px;
-    }
-    .canvas-card-wrapper {
-      width: 100%;
-      max-width: 920px;
-      background: var(--bg-white);
-      border: 1px solid var(--line-border);
-      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.03);
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      overflow: hidden;
-    }
-    .canvas-visual {
-      position: relative;
-      min-height: 520px;
-      background: #f7f6f2;
-      overflow: hidden;
-    }
-    .canvas-visual img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s var(--ease-out-expo);
-    }
-    .canvas-cad-overlay {
-      position: absolute;
-      inset: 0;
-      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" fill="none" stroke="%232a3b4c" stroke-width="0.3" stroke-opacity="0.25"/></svg>');
-      pointer-events: none;
-    }
-    .canvas-spec-panel {
-      padding: 40px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      border-left: 1px solid var(--line-border);
-    }
-    .spec-badge {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.15em;
-      color: var(--accent-brass);
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-    .spec-title {
-      font-size: 1.45rem;
-      font-weight: 500;
-      line-height: 1.25;
-      margin-bottom: 16px;
-    }
-    .spec-details {
-      list-style: none;
-      font-size: 0.82rem;
-      color: var(--text-sub);
-      line-height: 1.9;
-    }
-    .spec-details li {
-      display: flex;
-      justify-content: space-between;
-      border-bottom: 1px dashed var(--line-border);
-      padding: 4px 0;
-    }
-    .spec-details strong {
-      font-weight: 500;
-      color: var(--text-main);
-    }
-    .spec-action {
-      margin-top: 24px;
-      display: flex;
-      gap: 12px;
-    }
-    .btn-line {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 10px 18px;
-      border: 1px solid var(--line-border);
-      background: var(--bg-white);
-      transition: all 0.2s;
-    }
-    .btn-line:hover {
-      border-color: var(--text-main);
-      background: var(--bg-canvas);
-    }
-
-    /* ==========================================================================
-       4. 舊版案例卡片樣式（首頁目前使用 bf-gallery）
-       ========================================================================== */
-    .section-twins {
-      padding: 100px 48px;
-      background: var(--bg-white);
-      border-bottom: 1px solid var(--line-border);
-    }
-    .section-header {
-      max-width: 780px;
-      margin-bottom: 56px;
-    }
-    .sec-kicker {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      color: var(--accent-cad);
-      margin-bottom: 12px;
-      text-transform: uppercase;
-    }
-    .sec-title {
-      font-size: 2.2rem;
-      font-weight: 400;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-    }
-    .sec-title span { color: var(--text-sub); font-weight: 300; }
-
-    .twins-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 24px;
-    }
-    .twin-card {
-      background: var(--bg-canvas);
-      border: 1px solid var(--line-border);
-      transition: all 0.4s var(--ease-out-expo);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .twin-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.05);
-      border-color: var(--line-dark);
-    }
-    .twin-card.col-7 { grid-column: span 7; }
-    .twin-card.col-5 { grid-column: span 5; }
-    .twin-card.col-4 { grid-column: span 4; }
-
-    .twin-img-wrap {
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-      background: #eeebe3;
-      position: relative;
-    }
-    .twin-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s var(--ease-out-expo);
-    }
-    .twin-card:hover .twin-img-wrap img { transform: scale(1.03); }
-
-    .twin-body {
-      padding: 32px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .twin-tag {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.15em;
-      color: var(--accent-cad);
-      margin-bottom: 8px;
-    }
-    .twin-title {
-      font-size: 1.35rem;
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
-    .twin-desc {
-      font-size: 0.88rem;
-      color: var(--text-sub);
-      font-weight: 300;
-      line-height: 1.7;
-      margin-bottom: 24px;
-    }
-    .twin-footer {
-      border-top: 1px solid var(--line-border);
-      padding-top: 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.78rem;
-      font-weight: 600;
-    }
-    .twin-footer span { font-family: var(--font-mono); font-weight: 400; color: var(--text-light); }
-
-    /* ==========================================================================
-       5. 第三區：工程落地與接續能力 (Engineering & Prototyping Engine)
-       ========================================================================== */
-    .section-engine {
-      padding: 100px 48px;
-      background: var(--bg-canvas);
-      border-bottom: 1px solid var(--line-border);
-    }
-    .steps-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 32px;
-      margin-top: 48px;
-    }
-    .step-card {
-      background: var(--bg-white);
-      border: 1px solid var(--line-border);
-      padding: 40px;
-      position: relative;
-    }
-    .step-num {
-      font-family: var(--font-mono);
-      font-size: 2.4rem;
-      font-weight: 300;
-      color: var(--line-border);
-      line-height: 1;
-      margin-bottom: 20px;
-    }
-    .step-title {
-      font-size: 1.25rem;
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
-    .step-desc {
-      font-size: 0.88rem;
-      color: var(--text-sub);
-      font-weight: 300;
-      line-height: 1.8;
-    }
-
-    /* ==========================================================================
-       6. 第四區：雙軌轉換終點 (Dual-Track Conversion)
-       ========================================================================== */
-    .section-cta {
-      padding: 100px 48px;
-      background: var(--bg-white);
-    }
-    .cta-dual-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
-      max-width: 1240px;
-      margin: 0 auto;
-    }
-    .cta-card {
-      padding: 48px;
-      border: 1px solid var(--line-dark);
-      background: var(--bg-white);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 380px;
-    }
-    .cta-card.alt {
-      background: var(--text-main);
-      color: var(--bg-white);
-      border-color: var(--text-main);
-    }
-    .cta-card.alt .cta-kicker { color: var(--accent-brass); }
-    .cta-card.alt .cta-desc { color: #a4abb5; }
-    .cta-card.alt .btn-cta {
-      background: var(--bg-white);
-      color: var(--text-main);
-      border-color: var(--bg-white);
-    }
-    .cta-card.alt .btn-cta:hover {
-      background: transparent;
-      color: var(--bg-white);
-    }
-
-    .cta-kicker {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      color: var(--accent-cad);
-      margin-bottom: 16px;
-    }
-    .cta-title {
-      font-size: 1.85rem;
-      font-weight: 400;
-      line-height: 1.3;
-      margin-bottom: 16px;
-    }
-    .cta-desc {
-      font-size: 0.92rem;
-      color: var(--text-sub);
-      font-weight: 300;
-      line-height: 1.8;
-      margin-bottom: 32px;
-    }
-    .btn-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 16px 28px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      border: 1px solid var(--line-dark);
-      background: var(--text-main);
-      color: var(--bg-white);
-      cursor: pointer;
-      transition: all 0.3s var(--ease-out-expo);
-      align-self: flex-start;
-    }
-    .btn-cta:hover {
-      background: transparent;
-      color: var(--text-main);
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--line-border);
-      padding: 48px;
-      background: var(--bg-white);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.8rem;
-      color: var(--text-light);
-    }
-    .footer-links { display: flex; gap: 24px; font-weight: 500; color: var(--text-sub); }
-
-    /* ==========================================================================
-       7. 頂級全裝置 RWD 響應式系統 (Mobile First & Adaptive Breakpoints)
-       ========================================================================== */
-    .mobile-menu-btn {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      background: none;
-      border: none;
-      padding: 8px;
-    }
-    .mobile-menu-btn span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: var(--text-main);
-      transition: all 0.3s;
-    }
-
-    /* 平板橫向與中型螢幕 (<= 1024px) */
-    @media (max-width: 1024px) {
-      .top-nav { padding: 0 24px; height: 64px; }
-      .nav-menu { gap: 20px; font-size: 0.8rem; }
-      .hero-spatial { grid-template-columns: 1fr; }
-      .hero-left-editorial { border-right: 0; border-bottom: 1px solid var(--line-border); padding: 48px 32px; }
-      .hero-right-canvas { padding: 32px 24px; }
-      .canvas-card-wrapper { grid-template-columns: 1fr; }
-      .canvas-visual { min-height: 380px; }
-      .canvas-spec-panel { border-left: 0; border-top: 1px solid var(--line-border); padding: 32px; }
-      .section-twins, .section-engine, .section-cta { padding: 80px 32px; }
-      .twins-grid { grid-template-columns: 1fr; }
-      .twin-card.col-7, .twin-card.col-5, .twin-card.col-4 { grid-column: span 1; }
-      .steps-row, .cta-dual-grid { grid-template-columns: 1fr; }
-    }
-
-    /* 手機直向與窄螢幕 (<= 768px) */
-    @media (max-width: 768px) {
-      .top-nav { padding: 0 20px; height: 60px; }
-      .mobile-menu-btn { display: flex; }
-      .nav-menu {
-        display: none; /* 預設收合 */
-        position: absolute;
-        top: 60px;
-        left: 0;
-        right: 0;
-        background: var(--bg-white);
-        border-bottom: 1px solid var(--line-border);
-        flex-direction: column;
-        padding: 24px;
-        gap: 18px;
-        box-shadow: 0 12px 24px rgba(0,0,0,0.06);
-      }
-      .nav-menu.open { display: flex; }
-      .nav-cta { width: 100%; justify-content: center; }
-
-      .hero-left-editorial { padding: 36px 20px; }
-      .hero-main-title { font-size: 1.85rem; }
-      .hero-lede { font-size: 0.88rem; line-height: 1.7; margin-bottom: 24px; }
-      
-      .spectrum-slider-block { padding-top: 24px; }
-      .spectrum-ticks { grid-template-columns: 1fr; gap: 8px; }
-      .tick-btn { padding: 10px 14px; }
-      
-      .hero-right-canvas { padding: 20px 16px; }
-      .canvas-visual { min-height: 280px; }
-      .canvas-spec-panel { padding: 24px 20px; }
-      .spec-title { font-size: 1.2rem; }
-      .spec-action { flex-direction: column; }
-      .btn-line { width: 100%; justify-content: center; }
-
-      .section-twins, .section-engine, .section-cta { padding: 60px 20px; }
-      .sec-title { font-size: 1.65rem; }
-      .twin-body { padding: 24px 20px; }
-      .twin-title { font-size: 1.2rem; }
-
-      .step-card { padding: 28px 20px; }
-      .step-num { font-size: 2rem; margin-bottom: 12px; }
-
-      .cta-card { padding: 32px 20px; min-height: auto; }
-      .cta-title { font-size: 1.45rem; }
-      .btn-cta { width: 100%; }
-
-      footer {
-        padding: 32px 20px;
-        flex-direction: column;
-        gap: 20px;
-        text-align: center;
-      }
-      .footer-links { flex-wrap: wrap; justify-content: center; gap: 16px; }
-    }
-    /* 語系切換器 */
-    .lang-switcher {
-      position: relative;
-      display: inline-block;
-    }
-    .lang-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border: 1px solid var(--line-border);
-      background: var(--bg-white);
-      color: var(--text-main);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .lang-btn:hover {
-      border-color: var(--text-main);
-    }
-    .lang-menu {
-      display: none;
-      position: absolute;
-      top: 100%;
-      right: 0;
-      margin-top: 6px;
-      background: var(--bg-white);
-      border: 1px solid var(--line-border);
-      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-      min-width: 100px;
-      z-index: 200;
-    }
-    .lang-switcher:hover .lang-menu, .lang-switcher:focus-within .lang-menu {
-      display: block;
-    }
-    .lang-item {
-      display: block;
-      padding: 8px 14px;
-      font-size: 0.78rem;
-      color: var(--text-main);
-      text-decoration: none;
-      transition: background 0.15s;
-    }
-    .lang-item:hover {
-      background: var(--bg-subtle);
-      color: var(--accent-brass);
-    }
-    .lang-item.active {
-      font-weight: 700;
-      color: var(--text-main);
-      background: var(--bg-canvas);
-    }
-
-    /* 4 大核心製造實績與工作坊紀實 */
-    .section-proof {
-      padding: 100px 48px;
-      background: var(--bg-canvas);
-      border-bottom: 1px solid var(--line-border);
-    }
-    .proof-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-      margin-top: 48px;
-    }
-    .proof-card {
-      background: var(--bg-white);
-      border: 1px solid var(--line-border);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      transition: all 0.3s var(--ease-out-expo);
-    }
-    .proof-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(0,0,0,0.06);
-      border-color: var(--text-main);
-    }
-    .proof-img-wrap {
-      width: 100%;
-      height: 220px;
-      overflow: hidden;
-      margin-bottom: 16px;
-      background: var(--bg-subtle);
-    }
-    .proof-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s var(--ease-out-expo);
-    }
-    .proof-card:hover .proof-img-wrap img {
-      transform: scale(1.05);
-    }
-    .proof-badge {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--accent-brass);
-      margin-bottom: 8px;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
-    .proof-title {
-      font-size: 1.05rem;
-      font-weight: 500;
-      margin-bottom: 8px;
-    }
-    .proof-desc {
-      font-size: 0.84rem;
-      color: var(--text-sub);
-      line-height: 1.6;
-      margin-bottom: 12px;
-    }
-
-    /* 真實連鎖與工程案例模組 */
-    .section-verified {
-      padding: 100px 48px;
-      background: var(--bg-white);
-      border-bottom: 1px solid var(--line-border);
-    }
-    .verified-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 32px;
-      margin-top: 48px;
-    }
-    .verified-card {
-      border: 1px solid var(--line-border);
-      padding: 36px;
-      background: var(--bg-white);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: all 0.3s var(--ease-out-expo);
-    }
-    .verified-card:hover {
-      box-shadow: 0 16px 36px rgba(0,0,0,0.05);
-      border-color: var(--text-main);
-    }
-    .verified-kicker {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--accent-cad);
-      letter-spacing: 0.15em;
-      margin-bottom: 12px;
-      text-transform: uppercase;
-    }
-    .verified-title {
-      font-size: 1.4rem;
-      font-weight: 500;
-      line-height: 1.35;
-      margin-bottom: 16px;
-    }
-    .verified-triplet {
-      display: grid;
-      gap: 10px;
-      margin-bottom: 24px;
-      background: var(--bg-canvas);
-      padding: 16px 20px;
-      border-left: 2px solid var(--accent-brass);
-      font-size: 0.84rem;
-      line-height: 1.6;
-    }
-    .verified-triplet strong {
-      color: var(--text-main);
-    }
-    .verified-specs {
-      font-size: 0.8rem;
-      color: var(--text-sub);
-      border-top: 1px dashed var(--line-border);
-      padding-top: 16px;
-      margin-bottom: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .verified-specs span {
-      display: flex;
-      justify-content: space-between;
-    }
-    .verified-specs strong {
-      color: var(--text-main);
-      font-weight: 500;
-    }
-    @media (max-width: 768px) {
-      .proof-grid { grid-template-columns: 1fr; }
-      .verified-grid { grid-template-columns: 1fr; }
-    }
-  
-    .hero-inquiry {
-      display: inline-flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      min-height: 48px;
-      margin-top: 28px;
-      padding: 12px 18px;
-      background: var(--text-main);
-      color: #fff;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .hero-inquiry:hover, .hero-inquiry:focus-visible { background: var(--accent-cad); }
-    .hero-spatial { grid-template-columns: minmax(0, 42%) minmax(0, 58%); min-height: 660px; }
-    .hero-left-editorial { padding: clamp(32px, 5vw, 72px); }
-    .hero-main-title { font-size: clamp(2.5rem, 4.5vw, 4.8rem); line-height: 1.12; }
-    .hero-main-title span { color: var(--text-main); font-weight: 400; font-size: 1em; }
-    .hero-lede { max-width: 38em; font-size: 1.04rem; line-height: 1.85; }
-    .hero-note { margin-top: 40px; font-size: 0.78rem; letter-spacing: 0.06em; color: var(--text-sub); }
-    .hero-right-canvas { padding: 0; background: #e9e6df; }
-    .hero-photo { position: relative; width: 100%; height: 100%; min-height: 660px; margin: 0; }
-    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
-    .hero-photo figcaption { position: absolute; right: 16px; bottom: 16px; max-width: calc(100% - 32px); padding: 9px 12px; background: rgba(255,255,255,.93); color: #30343a; font-size: .72rem; line-height: 1.5; }
-    .hero-photo figcaption a { text-decoration: underline; text-underline-offset: 2px; }
-    @media (max-width: 768px) {
-      .hero-spatial { grid-template-columns: 1fr; min-height: 0; }
-      .hero-left-editorial { padding: 36px 20px 28px; }
-      .hero-main-title { font-size: clamp(2.1rem, 9vw, 3rem); }
-      .hero-photo { min-height: 320px; height: 64vw; max-height: 480px; }
-      .hero-note { margin-top: 28px; }
-      .hero-inquiry { width: 100%; margin-top: 22px; }
-      .hero-lede { font-size: 0.95rem; color: #434b52; font-weight: 400; }
-      .spectrum-slider-block { margin-top: 30px; }
-      .spectrum-ticks {
-        display: flex;
-        gap: 8px;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        padding-bottom: 5px;
-      }
-      .tick-btn { flex: 0 0 43%; min-height: 64px; scroll-snap-align: start; }
-    }
-
-    /* ==========================================================================
-       ANIMATIONS (For Aesthetics Master & UX Specialist)
-       ========================================================================== */
-    .fade-in-up {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .fade-in-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* 2026-10-16: editorial homepage, with clearly labelled visual references */
-    .top-nav { background: #f8f7f3; }
-    .hero-spatial { border-bottom: 0; }
-    .hero-left-editorial { background: #f8f7f3; }
-    .hero-main-title { font-size: clamp(2.65rem, 4.3vw, 4.7rem); letter-spacing: -.045em; }
-    .hero-lede { color: #444943; }
-    .hero-inquiry { background: #1d2924; padding: 16px 21px; }
-    .hero-inquiry:hover, .hero-inquiry:focus-visible { background: #485a4c; }
-    .hero-photo figcaption { right: 0; bottom: 0; padding: 14px 18px; background: #f8f7f3; }
-    .bf-gallery { padding: clamp(76px, 9vw, 144px) clamp(20px, 5vw, 80px); background: #f8f7f3; }
-    .bf-gallery-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .55fr); gap: 36px; align-items: end; max-width: 1280px; margin: 0 auto 50px; }
-    .bf-eyebrow { margin: 0 0 18px; color: #6b756b; font-size: .76rem; letter-spacing: .1em; }
-    .bf-gallery h2, .bf-process h2, .bf-contact h2 { font-weight: 400; line-height: 1.2; letter-spacing: -.035em; }
-    .bf-gallery h2 { margin: 0; font-size: clamp(2rem, 3.9vw, 4rem); }
-    .bf-gallery-head > p { margin: 0; color: #4b534d; font-size: 1rem; line-height: 1.8; }
-    .bf-gallery-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 46px 28px; max-width: 1280px; margin: 0 auto; }
-    .bf-case { display: block; color: inherit; text-decoration: none; }
-    .bf-case:first-child { grid-row: span 2; }
-    .bf-case figure { margin: 0; }
-    .bf-case img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #dedbd3; }
-    .bf-case:first-child img { aspect-ratio: 4 / 5; }
-    .bf-case figcaption { display: flex; justify-content: space-between; gap: 16px; padding-top: 15px; border-top: 1px solid #aeb4aa; margin-top: 16px; }
-    .bf-case strong { font-size: 1.12rem; font-weight: 500; }
-    .bf-case small { color: #606961; font-size: .83rem; line-height: 1.6; }
-    .bf-case:hover strong, .bf-case:focus-visible strong { text-decoration: underline; text-underline-offset: 5px; }
-    .bf-gallery-note { max-width: 1280px; margin: 36px auto 0; color: #667068; font-size: .82rem; line-height: 1.7; }
-    .bf-process { padding: clamp(72px, 8vw, 120px) clamp(20px, 5vw, 80px); background: #e9e7df; }
-    .bf-process-inner { max-width: 1280px; margin: auto; display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; }
-    .bf-process h2 { margin: 0; font-size: clamp(2rem, 3.1vw, 3.3rem); }
-    .bf-steps { list-style: none; margin: 0; padding: 0; }
-    .bf-steps li { display: grid; grid-template-columns: 2rem 1fr; gap: 22px; padding: 22px 0; border-top: 1px solid #b9bdb3; }
-    .bf-steps span { color: #777e72; font-size: .8rem; }
-    .bf-steps strong { display: block; margin-bottom: 8px; font-size: 1.16rem; font-weight: 500; }
-    .bf-steps p { margin: 0; color: #4b534d; line-height: 1.75; }
-    .bf-contact { padding: clamp(80px, 9vw, 140px) clamp(20px, 5vw, 80px); background: #1e2924; color: #f8f7f3; }
-    .bf-contact-inner { max-width: 1280px; margin: auto; display: grid; grid-template-columns: 1fr .7fr; gap: 60px; align-items: end; }
-    .bf-contact h2 { margin: 0; font-size: clamp(2.2rem, 4vw, 4.4rem); }
-    .bf-contact p { margin: 0 0 24px; color: #d2d8cf; line-height: 1.8; }
-    .bf-contact-actions { display: flex; flex-wrap: wrap; gap: 16px 26px; align-items: center; }
-    .bf-contact-actions a:first-child { display: inline-block; background: #f8f7f3; color: #1e2924; padding: 15px 20px; font-weight: 600; }
-    .bf-contact-actions a:last-child { color: #f8f7f3; border-bottom: 1px solid #a6afa6; padding-bottom: 3px; }
-    @media (max-width: 768px) {
-      .bf-gallery-head, .bf-process-inner, .bf-contact-inner { grid-template-columns: 1fr; gap: 20px; }
-      .bf-gallery-grid { grid-template-columns: 1fr; gap: 40px; }
-      .bf-case:first-child { grid-row: auto; }
-      .bf-case:first-child img { aspect-ratio: 16 / 11; }
-      .bf-gallery-head { margin-bottom: 32px; }
-      .bf-process-inner, .bf-contact-inner { gap: 34px; }
-      .bf-case figcaption { flex-direction: column; gap: 4px; }
-      .hero-meta-kicker { letter-spacing: .1em; }
-    }
-  </style>
-
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600&display=swap"></noscript>
+  <link rel="stylesheet" href="/assets/flagship.css">
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.bigfame.co/">
+  <link rel="alternate" hreflang="ja" href="https://www.bigfame.co/ja/">
+  <link rel="alternate" hreflang="en" href="https://www.bigfame.co/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.bigfame.co/en/">
+  <link rel="canonical" href="https://www.bigfame.co/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BIG FAME">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="旗艦商空展示設備與模組化陳列五金 — BIG FAME">
+  <meta property="og:description" content="金屬、木作、玻璃與石材整合在同一件什器裡。無論是規劃新門市的整組設備，或為既有門市補零件，都可以從這裡開始。">
+  <meta property="og:url" content="https://www.bigfame.co/">
+  <meta property="og:image" content="https://www.bigfame.co/assets/images/catalog-hero.webp">
+  <script>
+    if (/(^|.)bigfame.co$/.test(location.hostname)) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", "G-PDW4NPHHW8");
+      var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=G-PDW4NPHHW8"; document.head.appendChild(s);
+    }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <!-- 1. 頂部導覽列 -->
-  <header class="top-nav">
-    <div class="brand-mark">
-      <a href="./" class="brand-logo">BIG FAME</a>
-      <span class="brand-sub">台灣 · 1988 年創立</span>
-    </div>
-    <button class="mobile-menu-btn" type="button" aria-label="開啟選單" aria-controls="primary-menu" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <nav class="nav-menu" id="primary-menu">
-      <a href="#cases">展示參考</a>
-      <a href="tw/products.html">產品與能力</a>
-      <a href="tw/applications.html">案例</a>
-      <a href="tw/about.html">關於我們</a>
-      <div class="lang-switcher">
-        <button class="lang-btn" aria-label="選擇語言">繁中 ▾</button>
-        <div class="lang-menu">
-          <a href="./tw/" class="lang-item active">繁體中文</a>
-          <a href="./en/" class="lang-item">English</a>
-          <a href="./jp/" class="lang-item">日本語</a>
-        </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-mark" href="/">
+        <span class="brand-name">BIG FAME</span>
+        <span class="brand-sub">Retail Fixtures · Est. 1988</span>
+      </a>
+      <nav class="nav-desktop" aria-label="主導覽">
+        <a class="nav-link" href="/sectors/">應用場景</a><a class="nav-link" href="/catalog/">系統與零件</a><a class="nav-link" href="/projects/">交付案例</a><a class="nav-link" href="/engineering/">工程與交付</a>
+      </nav>
+      <div class="nav-actions">
+        <nav class="lang-switch" aria-label="Language"><a href="/" hreflang="zh-Hant" aria-current="page">中文</a><a href="/ja/" hreflang="ja">日本語</a><a href="/en/" hreflang="en">EN</a></nav>
+        <a class="btn btn-primary btn-sm" href="/inquiry/">開啟詢價</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="開啟選單">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+            <line x1="3" y1="6" x2="17" y2="6"></line>
+            <line x1="3" y1="10" x2="17" y2="10"></line>
+            <line x1="3" y1="14" x2="17" y2="14"></line>
+          </svg>
+        </button>
       </div>
-      <a href="#contact-dual" class="nav-cta">討論專案 ↗</a>
-    </nav>
+    </div>
   </header>
 
-  <!-- 2. 首屏：非對稱建築編輯網格與動態尺度軸線 -->
-  <main>
-    <section class="hero-spatial">
-      <!-- 左側 30% 俐落排版 -->
-      <div class="hero-left-editorial">
-        <div>
-          <div class="hero-meta-kicker">展示設備製造 · BIG FAME</div>
-          <h1 class="hero-main-title">
-            展示設備，<span>從構想到製造。</span>
-          </h1>
-          <p class="hero-lede">
-            從展示掛勾、客製展架到店面陳列系統，Big Fame 與設計及採購團隊討論尺寸、材質、安裝方式和製造可行性。帶著草圖或參考照片，從需求開始談。
-          </p>
-          <a class="hero-inquiry" href="tw/contact.html?category=bespoke_fixture&role=designer&inquiry_type=custom_dev">討論你的展示設備專案 <span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="hero-note">展示掛勾 · 客製展架 · 店面陳列系統</p>
-      </div>
+  <nav class="mobile-drawer" data-mobile-drawer aria-label="行動版選單">
+    <div class="lang-row"><a href="/">中文</a><a href="/ja/">日本語</a><a href="/en/">EN</a></div>
+    <a href="/">旗艦首頁</a>
+    <a href="/sectors/">應用場景</a><a href="/catalog/">系統與零件</a><a href="/projects/">交付案例</a><a href="/engineering/">工程與交付</a>
+    <a href="/inquiry/" style="color:var(--accent);font-weight:600;">開啟詢價 / 預算評估 →</a>
+  </nav>
 
-      <div class="hero-right-canvas">
-        <figure class="hero-photo">
-          <img src="images/case-2016-eyewear.jpg" alt="眼鏡零售空間的展示設備與陳列情境" fetchpriority="high">
-          <figcaption>眼鏡零售展示影像 · <a href="tw/case-eyewear-2016/">查看案例與資料範圍 ↗</a></figcaption>
+  <main id="main">
+    
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">STORE FIXTURES &amp; DISPLAY HARDWARE · EST. 1988</div>
+          <h1>讓空間設計的每一道收口，成為可複製的門市標準。</h1>
+          <div class="hero-sub">Engineering the Silent Stage — Whole-Store Fixtures &amp; Modular Parts.</div>
+          <p class="lead">金屬、木作、玻璃與石材整合在同一件什器裡。無論是規劃新門市的整組設備，或為既有門市補零件，都可以從這裡開始。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/inquiry/?mode=budget">做一組展示設備 →</a>
+            <a class="btn btn-secondary" href="/catalog/?cat=parts">找零件或補件</a>
+          </div>
+          <div class="hero-meta-strip">
+            <div>
+              <div class="hero-stat-label">Multi-Material</div>
+              <div class="hero-stat-val">金屬 × 木作 × 玻璃 × 石材</div>
+            </div>
+            <div>
+              <div class="hero-stat-label">Architecture</div>
+              <div class="hero-stat-val">1:1 廠內預組裝與 KD 拆裝交付</div>
+            </div>
+            <div>
+              <div class="hero-stat-label">Window</div>
+              <div class="hero-stat-val">台北窗口 Ben · 中 / 英 / 日對接</div>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-media" style="margin:0;" >
+          <img src="/assets/images/catalog-hero.webp" alt="四向服飾陳列架（3D 渲染示意）" fetchpriority="high">
+          <figcaption class="media-caption">
+            <span>四向服飾陳列架（3D 渲染示意）</span>
+          </figcaption>
         </figure>
       </div>
-    </section>
 
-    <section class="bf-gallery" id="cases">
-      <div class="bf-gallery-head">
+      <div class="dual-paths" aria-label="雙入口買家路徑">
+        <div class="path-card">
+          <div>
+            <div class="path-num">PATH 01 · WHOLE-STORE &amp; CUSTOM FIXTURES</div>
+            <h3>做一組展示設備（整店什器 / 品牌客製）</h3>
+            <p>給商空設計師、展店工程團隊與品牌採購。整合壁面系統、中島展示桌、收銀櫃台與天然石材檯面，從 DFM 圖面檢核、1:1 試裝到 KD 出口包裝。</p>
+          </div>
+          <div class="path-footer">
+            <a class="arrow-link" href="/projects/">看空間交付案例 →</a>
+            <a class="btn btn-primary btn-sm" href="/inquiry/?mode=budget">整店預算評估</a>
+          </div>
+        </div>
+        <div class="path-card">
+          <div>
+            <div class="path-num">PATH 02 · MODULAR SYSTEMS &amp; PARTS</div>
+            <h3>找零件或補件（標準立柱 / 掛鉤 / 橫桿）</h3>
+            <p>給既有門市維護、陳列升級與五金採購。從 25×40 mm 排孔壁面立柱、孔板陳列掛鉤到 14×24 mm 矩形橫桿，清楚核對孔距、表面處理與打樣條件。</p>
+          </div>
+          <div class="path-footer">
+            <a class="arrow-link" href="/catalog/?cat=parts">瀏覽五金與零件 →</a>
+            <a class="btn btn-secondary btn-sm" href="/inquiry/?mode=quote">零件規格詢價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-paper" id="hotspots">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <div class="eyebrow">INTERACTIVE STORE ANATOMY · 互動門市空間解構</div>
+          <h2>點擊實景熱點，直接拆解整店背後的系統與五金。</h2>
+          <p class="lead">在同一張門市實景裡，看壁面模組、陳列掛勾、中島桌與收銀櫃台怎麼搭在一起。</p>
+        </div>
+        <a class="arrow-link" href="/projects/optical-gallery/">檢視本案完整解析 →</a>
+      </div>
+
+      <div class="hotspot-layout">
+        <div class="hotspot-stage" >
+          <img src="/assets/images/case-eyewear-02.webp" alt="精品眼鏡門市互動空間解構實景" loading="lazy">
+          
+          <button
+            class="hotspot-pin is-active"
+            type="button"
+            style="left:18%;top:46%;"
+            data-hotspot-id="wall-bay"
+            aria-label="檢視熱點 01：模組化壁面系統與對縫背板"
+            aria-pressed="true"
+          >01</button>
+          <button
+            class="hotspot-pin"
+            type="button"
+            style="left:83%;top:44%;"
+            data-hotspot-id="hooks"
+            aria-label="檢視熱點 02：洞洞板陳列掛鉤與專屬掛件"
+            aria-pressed="false"
+          >02</button>
+          <button
+            class="hotspot-pin"
+            type="button"
+            style="left:62%;top:78%;"
+            data-hotspot-id="island-table"
+            aria-label="檢視熱點 03：玻璃檯面中島洽談與陳列桌"
+            aria-pressed="false"
+          >03</button>
+          <button
+            class="hotspot-pin"
+            type="button"
+            style="left:39%;top:60%;"
+            data-hotspot-id="counter"
+            aria-label="檢視熱點 04：收銀接待櫃台與 KD 分段結構"
+            aria-pressed="false"
+          >04</button>
+        </div>
+
+        <div class="hotspot-panel" aria-live="polite">
+          <div>
+            <div class="hotspot-pills">
+              
+              <button class="hotspot-pill is-active" type="button" data-hotspot-id="wall-bay">01 壁面系統</button>
+              <button class="hotspot-pill" type="button" data-hotspot-id="hooks">02 陳列掛勾</button>
+              <button class="hotspot-pill" type="button" data-hotspot-id="island-table">03 玻璃中島桌</button>
+              <button class="hotspot-pill" type="button" data-hotspot-id="counter">04 收銀櫃台</button>
+            </div>
+            <div style="margin-top:20px;">
+              <div id="hs-tag" class="hotspot-tag">整組系統 · WALL SYSTEM</div>
+              <h3 id="hs-title" style="margin-bottom:12px;">模組化壁面系統與對縫背板</h3>
+              <p id="hs-desc" class="hotspot-desc">對縫樺木洞洞板壁面搭配可調式懸臂鋼板層架，換季無須工具即可重排陳列高度，並可延伸結合 25×40 mm 排孔立柱平台。</p>
+              <div class="hotspot-mat">
+                <span>MATERIALS &amp; INTERFACE</span>
+                <strong id="hs-materials" style="font-weight:500;">樺木夾板 / 粉體烤漆鋼板 / CNC 精準孔位</strong>
+              </div>
+            </div>
+          </div>
+          <div class="hotspot-actions">
+            <a id="hs-link" class="btn btn-secondary btn-sm" href="/catalog/25x40-wall-system/">檢視 25×40 壁面系統 →</a>
+            <a id="hs-inquiry" class="btn btn-primary btn-sm" href="/inquiry/?mode=budget&amp;item=25x40-wall-system">詢問此構件</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sectors">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <div class="eyebrow">FOUR RETAIL &amp; HOSPITALITY SECTORS · 應用場景</div>
+          <h2>依產業空間切換，一眼看懂 Big Fame 解決的商空難題。</h2>
+        </div>
+        <a class="arrow-link" href="/sectors/">查看完整產業方案 →</a>
+      </div>
+
+      <div class="sector-tabs" role="tablist" aria-label="四大應用場景">
+        
+        <button class="sector-tab is-active" type="button" role="tab" aria-selected="true" data-sector-tab="apparel">服飾與鞋履零售</button>
+        <button class="sector-tab" type="button" role="tab" aria-selected="false" data-sector-tab="optical">精品光學與選物</button>
+        <button class="sector-tab" type="button" role="tab" aria-selected="false" data-sector-tab="hospitality">精品旅宿 FF&amp;E</button>
+        <button class="sector-tab" type="button" role="tab" aria-selected="false" data-sector-tab="fnb">餐飲酒吧與體驗空間</button>
+      </div>
+
+      
+      <div class="sector-panel is-active" data-sector-panel="apparel">
+        <div class="sector-visual" >
+          <img src="/assets/images/case-apparel-01.webp" alt="服飾與鞋履零售" loading="lazy">
+        </div>
         <div>
-          <p class="bf-eyebrow">展示參考</p>
-          <h2>先看場景，<br>再談怎麼做。</h2>
-        </div>
-        <p>不同商品，需要不同的展示方式。從下列影像認識陳列方向，再帶著你的空間、商品與預算，討論適合製造的形式。</p>
-      </div>
-      <div class="bf-gallery-grid">
-        <a class="bf-case" href="tw/case-apparel-2016.html">
-          <figure><img src="tw/../images/case-2016-apparel.jpg" alt="服飾零售空間中的中島與吊掛陳列" loading="lazy">
-            <figcaption><strong>服飾陳列</strong><small>中島、吊掛與店面動線 ↗</small></figcaption></figure>
-        </a>
-        <a class="bf-case" href="tw/case-eyewear-2016/">
-          <figure><img src="tw/../images/case-2016-eyewear.jpg" alt="眼鏡零售空間中的壁面展示與陳列" loading="lazy">
-            <figcaption><strong>眼鏡展示</strong><small>壁面、檯面與取放方式 ↗</small></figcaption></figure>
-        </a>
-        <a class="bf-case" href="tw/case-japanese-wine-bar.html">
-          <figure><img src="tw/../images/case-japanese-wine-bar.jpg" alt="酒吧空間中的壁面酒品展示" loading="lazy">
-            <figcaption><strong>酒品展示</strong><small>層板、照明與可視性 ↗</small></figcaption></figure>
-        </a>
-      </div>
-      <p class="bf-gallery-note">影像作為展示方向參考；實際製作範圍、材料與規格，需依各案圖面及需求確認。</p>
-    </section>
-
-    <section class="bf-process" id="process">
-      <div class="bf-process-inner">
-        <div><p class="bf-eyebrow">合作方式</p><h2>從需求開始，<br>逐步確認細節。</h2></div>
-        <ol class="bf-steps">
-          <li><span>01</span><div><strong>說明使用情境</strong><p>告訴我們商品、陳列位置、希望呈現的方式與預估數量。</p></div></li>
-          <li><span>02</span><div><strong>一起確認製作條件</strong><p>依現場尺寸、材料、安裝與預算，討論可行的結構與做法。</p></div></li>
-          <li><span>03</span><div><strong>再決定打樣與製造</strong><p>依確認後的規格與時程，安排下一階段的製作討論。</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="bf-contact" id="contact-dual">
-      <div class="bf-contact-inner">
-        <div><p class="bf-eyebrow">開始討論</p><h2>你的展示需求，<br>可以從一張圖開始。</h2></div>
-        <div><p>提供商品、尺寸、數量與希望完成的時間。若有草圖、現場照片或圖面，可附上可瀏覽的連結。</p>
-          <div class="bf-contact-actions"><a href="tw/contact.html?category=bespoke_fixture&role=designer">討論展示設備專案 ↗</a><a href="tw/technical-resources.html">先看技術資料 ↗</a></div>
+          <div class="eyebrow">Apparel &amp; Footwear Retail</div>
+          <h3>高剛性霧黑鋼構與可換季重組的模組陳列</h3>
+          <p class="lead" style="font-size:15.5px;">解決冬季厚重服飾久掛下垂、多店複製色差，以及海運整架焊接「買空氣」的跨國運費痛點。</p>
+          <ul class="check-list">
+            <li>重載服飾吊掛架</li><li>層疊中島展示桌</li><li>壁面懸臂鞋履層架</li><li>25×40 mm 排孔壁面立柱</li>
+          </ul>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn-primary btn-sm" href="/projects/apparel-flagship/">檢視對應案例 →</a>
+            <a class="btn btn-secondary btn-sm" href="/inquiry/?mode=budget&item=apparel">討論此類空間需求</a>
+          </div>
         </div>
       </div>
-    </section>
+      <div class="sector-panel" data-sector-panel="optical">
+        <div class="sector-visual" >
+          <img src="/assets/images/case-eyewear-detail.webp" alt="精品光學與選物" loading="lazy">
+        </div>
+        <div>
+          <div class="eyebrow">Optical &amp; Specialty Retail</div>
+          <h3>讓鏡框與小型精品成為主角的溫潤沉默舞台</h3>
+          <p class="lead" style="font-size:15.5px;">解決小件商品陳列易顯雜亂、木作與金屬層板收縫粗糙、以及透明玻璃與燈光反光干擾等細節難題。</p>
+          <ul class="check-list">
+            <li>模組化樺木洞洞板牆</li><li>懸臂粉體烤漆層板</li><li>玻璃檯面展示洽談桌</li><li>孔板掛鉤與專用掛件</li>
+          </ul>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn-primary btn-sm" href="/projects/optical-gallery/">檢視對應案例 →</a>
+            <a class="btn btn-secondary btn-sm" href="/inquiry/?mode=budget&item=optical">討論此類空間需求</a>
+          </div>
+        </div>
+      </div>
+      <div class="sector-panel" data-sector-panel="hospitality">
+        <div class="sector-visual" >
+          <img src="/assets/images/case-hotel-stone-01.webp" alt="精品旅宿 FF&amp;E" loading="lazy">
+        </div>
+        <div>
+          <div class="eyebrow">Hospitality FF&amp;E &amp; Stone</div>
+          <h3>從纖細黑鐵石材邊几到彎管擴張網衣櫃的一體收口</h3>
+          <p class="lead" style="font-size:15.5px;">解決客房金屬、木作、皮革軟裝與石材檯面分包多家工廠造成的交期錯位、色差與現場安裝落差。</p>
+          <ul class="check-list">
+            <li>雙層石材細鐵邊几</li><li>圓角沖孔金屬衣櫃</li><li>香檳古銅彎管家具</li><li>花崗岩／大理石檯面</li>
+          </ul>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn-primary btn-sm" href="/projects/boutique-hotel-ffe/">檢視對應案例 →</a>
+            <a class="btn btn-secondary btn-sm" href="/inquiry/?mode=budget&item=hospitality">討論此類空間需求</a>
+          </div>
+        </div>
+      </div>
+      <div class="sector-panel" data-sector-panel="fnb">
+        <div class="sector-visual" >
+          <img src="/assets/images/case-winebar-01.webp" alt="餐飲酒吧與體驗空間" loading="lazy">
+        </div>
+        <div>
+          <div class="eyebrow">F&amp;B, Bars &amp; Brand Lounges</div>
+          <h3>隱藏線燈木作背牆與天然石材吧台的精密整合</h3>
+          <p class="lead" style="font-size:15.5px;">解決高濕／高頻使用環境下的檯面耐用度、隱藏燈槽維修便利性與大型格柵立面現場組裝效率。</p>
+          <ul class="check-list">
+            <li>內嵌線燈背牆酒櫃</li><li>深色天然石材吧台</li><li>實木格柵包廂造作</li><li>戶外耐候編織家具</li>
+          </ul>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn-primary btn-sm" href="/projects/">檢視對應案例 →</a>
+            <a class="btn btn-secondary btn-sm" href="/inquiry/?mode=budget&item=fnb">討論此類空間需求</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <div class="eyebrow">SYSTEMS &amp; HARDWARE CATALOG · 系統與零件型錄</div>
+          <h2>分清楚「可核對的標準介面」與「跨材質客製能力」。</h2>
+          <p class="lead">按「快速規格」看尺寸與材質，或進入詳情頁。</p>
+        </div>
+        <a class="arrow-link" href="/catalog/">瀏覽完整型錄（10 項）→</a>
+      </div>
+
+      <div class="filter-bar" data-filter-group="catalog">
+        <div class="filter-pills">
+          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">全部 (10)</button>
+          <button class="filter-pill" type="button" data-filter="apparel" aria-pressed="false">服飾陳列</button><button class="filter-pill" type="button" data-filter="wall" aria-pressed="false">壁面系統</button><button class="filter-pill" type="button" data-filter="shelving" aria-pressed="false">層架</button><button class="filter-pill" type="button" data-filter="counter" aria-pressed="false">櫃台與後場</button><button class="filter-pill" type="button" data-filter="parts" aria-pressed="false">五金零件</button><button class="filter-pill" type="button" data-filter="prop" aria-pressed="false">多材質道具</button>
+        </div>
+        <div class="mono" style="font-size:12.5px;color:var(--subtle);">顯示 <span data-filter-count="catalog">10</span> / 10 項</div>
+      </div>
+
+      <div class="catalog-grid">
+        
+  <article class="catalog-card" data-filter-item="catalog" data-category="apparel" >
+    <div class="card-media">
+      <a href="/catalog/four-way-garment-rack/">
+        <img src="/assets/images/cat-fourway.webp" alt="四面服飾陳列架" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">服飾陳列</span>
+        <span class="card-code">FX-4W</span>
+      </div>
+      <h3><a href="/catalog/four-way-garment-rack/">四面服飾陳列架</a></h3>
+      <p>中柱兩側排孔立柱錯落高度，直臂、斜臂、階梯臂可任意卡入，一座展示整套穿搭。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="four-way-garment-rack">快速規格</button>
+        <a class="arrow-link" href="/catalog/four-way-garment-rack/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="wall" >
+    <div class="card-media">
+      <a href="/catalog/wall-bay-w600-w800/">
+        <img src="/assets/images/cat-wallbay.webp" alt="W600／W800 壁面模組" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">壁面系統</span>
+        <span class="card-code">WB-600/800</span>
+      </div>
+      <h3><a href="/catalog/wall-bay-w600-w800/">W600／W800 壁面模組</a></h3>
+      <p>兩種寬度共用側板，任意長度都能整齊連排；層板以排孔立柱調整高度，下方收納、上方可加燈箱或楣板。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="wall-bay-w600-w800">快速規格</button>
+        <a class="arrow-link" href="/catalog/wall-bay-w600-w800/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="wall" >
+    <div class="card-media">
+      <a href="/catalog/25x40-wall-system/">
+        <img src="/assets/images/sys-25x40-upright.webp" alt="25×40 mm 排孔壁面立柱系統" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">壁面系統</span>
+        <span class="card-code">RT-2540</span>
+      </div>
+      <h3><a href="/catalog/25x40-wall-system/">25×40 mm 排孔壁面立柱系統</a></h3>
+      <p>Big Fame 自有規格的壁面排孔立柱，可接托架、層板與背板，連鎖展店時規格一致。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="25x40-wall-system">快速規格</button>
+        <a class="arrow-link" href="/catalog/25x40-wall-system/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="shelving" >
+    <div class="card-media">
+      <a href="/catalog/steel-frame-timber-3t/">
+        <img src="/assets/images/cat-steel-timber-3t.webp" alt="鋼框木層板架 三層" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">層架</span>
+        <span class="card-code">LS-3T</span>
+      </div>
+      <h3><a href="/catalog/steel-frame-timber-3t/">鋼框木層板架 三層</a></h3>
+      <p>方管鋼框折彎成型，承托木層板。輕到可以換季移動，穩到可放家飾、書籍與禮品。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="steel-frame-timber-3t">快速規格</button>
+        <a class="arrow-link" href="/catalog/steel-frame-timber-3t/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="shelving" >
+    <div class="card-media">
+      <a href="/catalog/steel-frame-timber-2t/">
+        <img src="/assets/images/cat-steel-timber-2t.webp" alt="鋼框木層板架 兩層" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">層架</span>
+        <span class="card-code">LS-2T</span>
+      </div>
+      <h3><a href="/catalog/steel-frame-timber-2t/">鋼框木層板架 兩層</a></h3>
+      <p>與三層款同系列的低台版本，適合放在入口或中島做平台陳列。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="steel-frame-timber-2t">快速規格</button>
+        <a class="arrow-link" href="/catalog/steel-frame-timber-2t/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="shelving" >
+    <div class="card-media">
+      <a href="/catalog/slim-grid-sq18/">
+        <img src="/assets/images/cat-grid-sq18.webp" alt="細方管格子架" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">層架</span>
+        <span class="card-code">SQ-18</span>
+      </div>
+      <h3><a href="/catalog/slim-grid-sq18/">細方管格子架</a></h3>
+      <p>小斷面方管組成的格子，在店裡像一道細線框。可直排或轉角，每格放木層板或玻璃。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="slim-grid-sq18">快速規格</button>
+        <a class="arrow-link" href="/catalog/slim-grid-sq18/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="counter" >
+    <div class="card-media">
+      <a href="/catalog/cash-wrap-counter/">
+        <img src="/assets/images/cat-counter.webp" alt="收銀與服務櫃台" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">櫃台與後場</span>
+        <span class="card-code">CW-01</span>
+      </div>
+      <h3><a href="/catalog/cash-wrap-counter/">收銀與服務櫃台</a></h3>
+      <p>W2500 櫃台主體，內側開放格收納；門片、抽屜、拉籃與吊掛模組可依動線組合，檯面與外飾決定風格。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="cash-wrap-counter">快速規格</button>
+        <a class="arrow-link" href="/catalog/cash-wrap-counter/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="parts" >
+    <div class="card-media">
+      <a href="/catalog/dbthk-pegboard-hooks/">
+        <img src="/assets/images/part-pegboard-hook-photo.webp" alt="孔板陳列掛勾" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">五金零件</span>
+        <span class="card-code">DBTHK001</span>
+      </div>
+      <h3><a href="/catalog/dbthk-pegboard-hooks/">孔板陳列掛勾</a></h3>
+      <p>雙桿 T 字與單桿商用掛勾，長度 50／100／150／200 mm，同系列也有溝槽板、網片與方管用款。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="dbthk-pegboard-hooks">快速規格</button>
+        <a class="arrow-link" href="/catalog/dbthk-pegboard-hooks/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="parts" >
+    <div class="card-media">
+      <a href="/catalog/crossbar-14x24/">
+        <img src="/assets/images/part-crossbar-14x24-schematic.svg" alt="14×24 mm 橫桿與端部托件" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">五金零件</span>
+        <span class="card-code">CB-1424</span>
+      </div>
+      <h3><a href="/catalog/crossbar-14x24/">14×24 mm 橫桿與端部托件</a></h3>
+      <p>接在兩側排孔立柱之間的矩形橫桿，可掛正掛臂、層板或掛勾，門市補件和擴充都用得到。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="crossbar-14x24">快速規格</button>
+        <a class="arrow-link" href="/catalog/crossbar-14x24/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="catalog-card" data-filter-item="catalog" data-category="prop" >
+    <div class="card-media">
+      <a href="/catalog/wood-glass-bench/">
+        <img src="/assets/images/craft-wood-glass-bench.webp" alt="實木與強化玻璃展示矮几" loading="lazy">
+      </a>
+    </div>
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="badge badge-accent">多材質道具</span>
+        <span class="card-code">PR-WG</span>
+      </div>
+      <h3><a href="/catalog/wood-glass-bench/">實木與強化玻璃展示矮几</a></h3>
+      <p>以螺栓把實木樑直接固定在強化玻璃桌腳上，沒有多餘框架，展示異材質結合的做法。</p>
+      <div class="card-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-drawer="wood-glass-bench">快速規格</button>
+        <a class="arrow-link" href="/catalog/wood-glass-bench/">詳情頁 →</a>
+      </div>
+    </div>
+  </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-paper" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <div class="eyebrow">SELECTED PROJECTS</div>
+          <h2>從真實商空落地，直接串聯所採用的五金與結構模組。</h2>
+          <p class="lead">每個案例都附上用到的立柱、掛勾與道具，方便從空間直接找到零件。依保密約定，不公開客戶品牌。</p>
+        </div>
+        <a class="arrow-link" href="/projects/">所有案例（3）→</a>
+      </div>
+
+      <div class="projects-grid">
+        
+  <article class="project-card" data-filter-item="projects" data-category="real" >
+    <a class="project-card-media" href="/projects/optical-gallery/">
+      <img src="/assets/images/case-eyewear-02.webp" alt="精品眼鏡門市｜對縫樺木洞洞板牆與玻璃展示桌" loading="lazy">
+    </a>
+    <div class="project-card-body">
+      <div><span class="badge">真實實景 · 精品光學</span></div>
+      <h3><a href="/projects/optical-gallery/">精品眼鏡門市｜對縫樺木洞洞板牆與玻璃展示桌</a></h3>
+      <p>四列對縫樺木洞洞板壁面搭配免工具懸臂鋼板層架、交錯下層抽屜與強化玻璃洽談中島桌。</p>
+      <div class="linked-chips"><a class="linked-chip" href="/catalog/dbthk-pegboard-hooks/">DBTHK001 · 五金零件</a><a class="linked-chip" href="/catalog/25x40-wall-system/">RT-2540 · 壁面系統</a></div>
+      <div style="margin-top:auto;padding-top:12px;">
+        <a class="arrow-link" href="/projects/optical-gallery/">檢視案例結構與關聯五金 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="project-card" data-filter-item="projects" data-category="real" >
+    <a class="project-card-media" href="/projects/apparel-flagship/">
+      <img src="/assets/images/case-apparel-01.webp" alt="服飾與鞋履旗艦店｜霧黑鋼構模組吊掛與鞋牆系統" loading="lazy">
+    </a>
+    <div class="project-card-body">
+      <div><span class="badge">真實實景 · 服飾鞋履</span></div>
+      <h3><a href="/projects/apparel-flagship/">服飾與鞋履旗艦店｜霧黑鋼構模組吊掛與鞋牆系統</a></h3>
+      <p>以俐落霧黑粉體烤漆方管整合重載服飾吊掛架、層疊中島展示桌與壁面懸臂鞋履層架。</p>
+      <div class="linked-chips"><a class="linked-chip" href="/catalog/25x40-wall-system/">RT-2540 · 壁面系統</a><a class="linked-chip" href="/catalog/crossbar-14x24/">CB-1424 · 五金零件</a></div>
+      <div style="margin-top:auto;padding-top:12px;">
+        <a class="arrow-link" href="/projects/apparel-flagship/">檢視案例結構與關聯五金 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="project-card" data-filter-item="projects" data-category="real" >
+    <a class="project-card-media" href="/projects/boutique-hotel-ffe/">
+      <img src="/assets/images/case-hotel-stone-01.webp" alt="精品旅宿客房｜石材細鐵邊几、沖孔衣櫃與檯面整合" loading="lazy">
+    </a>
+    <div class="project-card-body">
+      <div><span class="badge">真實實景 · 旅宿 FF&amp;E</span></div>
+      <h3><a href="/projects/boutique-hotel-ffe/">精品旅宿客房｜石材細鐵邊几、沖孔衣櫃與檯面整合</a></h3>
+      <p>跨房型整合雙層天然石材細鐵邊几、編織皮革床頭、圓角沖孔金屬衣櫃與衛浴洗手檯面。</p>
+      <div class="linked-chips"><a class="linked-chip" href="/catalog/wood-glass-bench/">PR-WG · 多材質道具</a></div>
+      <div style="margin-top:auto;padding-top:12px;">
+        <a class="arrow-link" href="/projects/boutique-hotel-ffe/">檢視案例結構與關聯五金 →</a>
+      </div>
+    </div>
+  </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <div class="eyebrow">ENGINEERING &amp; MULTI-MATERIAL CRAFT · 工程實證</div>
+          <h2>到最後一道焊道與收口，都於出貨前 1:1 驗證。</h2>
+        </div>
+        <a class="arrow-link" href="/engineering/">查看完整工程與據點說明 →</a>
+      </div>
+
+      <div class="craft-grid">
+        
+        <article class="craft-card" >
+          <img src="/assets/images/craft-bent-tube.webp" alt="1:1 彎管焊接與沖孔鈑金試裝" loading="lazy">
+          <div class="craft-card-body">
+            <h3>1:1 彎管焊接與沖孔鈑金試裝</h3>
+            <p>量產前於廠內實物驗證折彎半徑、焊道平整度與組裝間隙。</p>
+          </div>
+        </article>
+        <article class="craft-card" >
+          <img src="/assets/images/craft-metal-mesh.webp" alt="不鏽鋼圓管 × 擴張網精密收邊" loading="lazy">
+          <div class="craft-card-body">
+            <h3>不鏽鋼圓管 × 擴張網精密收邊</h3>
+            <p>金屬網片、管件與粉體烤漆採單一品檢基準，經得起商空近距離檢視。</p>
+          </div>
+        </article>
+        <article class="craft-card" >
+          <img src="/assets/images/craft-wood-glass-bench.webp" alt="實木 × 強化玻璃 × 外露螺栓結構" loading="lazy">
+          <div class="craft-card-body">
+            <h3>實木 × 強化玻璃 × 外露螺栓結構</h3>
+            <p>異材質直接受力對接，於打樣期即確認開孔公差與承重結構。</p>
+          </div>
+        </article>
+        <article class="craft-card" >
+          <img src="/assets/images/craft-stone-grinding.webp" alt="石材檯面精切研磨與對位加工" loading="lazy">
+          <div class="craft-card-body">
+            <h3>石材檯面精切研磨與對位加工</h3>
+            <p>天然石材檯面與金屬、木作底座在打樣時先對位，現場安裝不必再修邊。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="cta-band">
+    <div class="wrap" style="display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;">
+      <div>
+        <div class="eyebrow">NEXT STEP · DIRECT TO ENGINEERING</div>
+        <h2>準備好評估新門市設備，或核對一組補件規格？</h2>
+        <p>由專案窗口 Ben 直接對接（shopdisplay@bigfame.co）。無論是整店平面草圖、單件五金孔距確認或 NDA 白牌製造，都能從同一個精簡入口開始。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="/inquiry/?mode=budget">做一組展示設備</a>
+        <a class="btn btn-secondary" href="/inquiry/?mode=quote">找零件或補件</a>
+      </div>
+    </div>
+  </section>
+  
   </main>
 
-  <!-- 6. 頁尾 Footer -->
-  <footer>
-    <div>
-      <strong>BIG FAME IND. CORP.</strong> · 台灣展示設備與五金製造
-    </div>
-    <div class="footer-links">
-      <a href="tw/products.html">產品目錄</a>
-      <a href="tw/applications.html">展示案例</a>
-      <a href="tw/about.html">關於 Big Fame</a>
-      <a href="tw/contact.html">聯絡工程團隊</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-name" style="margin-bottom:8px;">BIG FAME</div>
+          <p style="margin:0 0 12px;">Big Fame IND. CORP. · Est. 1988<br>跨材質商空展示設備與模組化陳列五金整合夥伴。</p>
+          <p class="mono" style="margin:0;font-size:12.5px;">專案窗口：Ben · <a href="mailto:shopdisplay@bigfame.co" style="text-decoration:underline;">shopdisplay@bigfame.co</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/sectors/">四大應用場景</a></li>
+            <li><a href="/catalog/">系統與零件型錄</a></li>
+            <li><a href="/projects/">空間交付案例</a></li>
+            <li><a href="/engineering/">工程與 KD 交付</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Buyer Paths</h4>
+          <ul>
+            <li><a href="/inquiry/?mode=budget">做一組展示設備（預算評估）</a></li>
+            <li><a href="/inquiry/?mode=quote">找零件或補件（規格詢價）</a></li>
+            <li><a href="/inquiry/?mode=callback">預約 Ben 工程回電</a></li>
+            <li><a href="/inquiry/?mode=email">直接寄送圖檔</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>聯絡</h4>
+          <p style="margin:0;">台灣台北<br>回覆語言：中文、English、日本語</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Big Fame Industrial Corp. All rights reserved.</span>
+      </div>
     </div>
   </footer>
 
-  <!-- 互動腳本：尺度滑桿無縫切換 -->
-  <script>
-    const menuButton = document.querySelector('.mobile-menu-btn');
-    const primaryMenu = document.querySelector('#primary-menu');
-    const closeMenu = () => {
-      primaryMenu.classList.remove('open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    };
-    menuButton.addEventListener('click', () => {
-      const open = primaryMenu.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded', String(open));
-    });
-    primaryMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
-  </script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-          }
-        });
-      }, { threshold: 0.1 });
-
-      const elementsToFade = document.querySelectorAll('.bf-case');
-      elementsToFade.forEach(el => {
-        el.classList.add('fade-in-up');
-        observer.observe(el);
-      });
-    });
-  </script>
+  
+  <script id="bf-hotspots-data" type="application/json">[{"id":"wall-bay","x":18,"y":46,"code":"01","title":"模組化壁面系統與對縫背板","tag":"整組系統 · WALL SYSTEM","desc":"對縫樺木洞洞板壁面搭配可調式懸臂鋼板層架，換季無須工具即可重排陳列高度，並可延伸結合 25×40 mm 排孔立柱平台。","materials":"樺木夾板 / 粉體烤漆鋼板 / CNC 精準孔位","linkLabel":"檢視 25×40 壁面系統","linkHref":"/catalog/25x40-wall-system/","inquiryHref":"/inquiry/?mode=budget&item=25x40-wall-system","short":"壁面系統"},{"id":"hooks","x":83,"y":44,"code":"02","title":"洞洞板陳列掛鉤與專屬掛件","tag":"五金零件 · DISPLAY HOOKS","desc":"對應洞洞板、溝槽板或方管之雙桿／單桿商用掛鉤（歷史長度 50–200 mm），可依現有背板孔距與板厚確認重製或客製打樣。","materials":"鋼線折彎焊接 / 白色・鍍鉻・霧黑塗裝","linkLabel":"檢視孔板掛鉤規格","linkHref":"/catalog/dbthk-pegboard-hooks/","inquiryHref":"/inquiry/?mode=quote&item=dbthk-pegboard-hooks","short":"陳列掛勾"},{"id":"island-table","x":62,"y":78,"code":"03","title":"玻璃檯面中島洽談與陳列桌","tag":"多材質道具 · DISPLAY TABLE","desc":"45° 斜接木框內嵌清強化玻璃檯面與纖細金屬桌腳，下層整合分類展示盤與庫存抽屜，兼顧通透視覺與日常接客剛性。","materials":"樺木實木皮 / 強化玻璃 / 細管鋼構","linkLabel":"看這組完整案例","linkHref":"/projects/optical-gallery/","inquiryHref":"/inquiry/?mode=budget&item=optical-gallery","short":"玻璃中島桌"},{"id":"counter","x":39,"y":60,"code":"04","title":"收銀接待櫃台與 KD 分段結構","tag":"整組系統 · SERVICE COUNTER","desc":"與兩側壁面共用同一套木紋與收邊語彙，出貨前採 1:1 預試裝檢核線槽孔位，並依海運與門市電梯條件規劃分段拆裝。","materials":"木作結構 / 隱藏線槽五金 / 客製檯面","linkLabel":"看製造與 KD 交付","linkHref":"/engineering/","inquiryHref":"/inquiry/?mode=budget&item=service-counter","short":"收銀櫃台"}]</script>
+  
+  <div id="bf-drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="bf-spec-drawer" class="spec-drawer" aria-hidden="true" aria-label="規格快速預覽">
+    <div class="drawer-head">
+      <div>
+        <div id="drawer-code" class="mono" style="font-size:11.5px;color:var(--bronze);"></div>
+        <div id="drawer-badge" class="mono" style="font-size:11px;color:var(--subtle);margin-top:2px;"></div>
+      </div>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="關閉規格面板">×</button>
+    </div>
+    <div class="drawer-body">
+      <h3 id="drawer-title" style="margin-bottom:14px;"></h3>
+      <img id="drawer-img" src="" alt="">
+      <p id="drawer-summary" style="color:var(--muted);font-size:14.5px;margin:0 0 18px;"></p>
+      <table class="spec-table">
+        <tbody id="drawer-specs"></tbody>
+      </table>
+    </div>
+    <div class="drawer-foot">
+      <a id="drawer-inquiry-link" class="btn btn-primary" style="flex:1;" href="/inquiry/">帶入此品項詢價</a>
+      <a id="drawer-detail-link" class="btn btn-secondary" href="/catalog/">完整詳情頁</a>
+    </div>
+  </aside>
+  <script id="bf-catalog-data" type="application/json">[{"slug":"four-way-garment-rack","code":"FX-4W","title":"四面服飾陳列架","summary":"中柱兩側排孔立柱錯落高度，直臂、斜臂、階梯臂可任意卡入，一座展示整套穿搭。","image":"/assets/images/cat-fourway.webp","category":"apparel","categoryLabel":"服飾陳列","specs":{"尺寸":"依天花高度與平面配置訂製","結構":"排孔鋼立柱，粉體烤漆或電鍍","底座":"木作／美耐板底台，或鋼架加腳輪","選項":"臂型、中柱面板、標示牌架、Logo 面板"},"evidenceType":"3D 渲染示意圖"},{"slug":"wall-bay-w600-w800","code":"WB-600/800","title":"W600／W800 壁面模組","summary":"兩種寬度共用側板，任意長度都能整齊連排；層板以排孔立柱調整高度，下方收納、上方可加燈箱或楣板。","image":"/assets/images/cat-wallbay.webp","category":"wall","categoryLabel":"壁面系統","specs":{"尺寸":"W600、W800 兩種模組；高度與深度訂製","結構":"烤漆板材或金屬板，搭配鋼製排孔立柱","選項":"層板數量與深度、抽屜或踢腳、頂燈或楣板、顏色"},"evidenceType":"3D 渲染示意圖"},{"slug":"25x40-wall-system","code":"RT-2540","title":"25×40 mm 排孔壁面立柱系統","summary":"Big Fame 自有規格的壁面排孔立柱，可接托架、層板與背板，連鎖展店時規格一致。","image":"/assets/images/sys-25x40-upright.webp","category":"wall","categoryLabel":"壁面系統","specs":{"立柱":"25×40 mm 壁面固定排孔立柱","搭配":"托架、14×24 mm 橫桿、層板、背板、溝槽板","表面":"霧黑、霧白粉體烤漆，鍍鉻或不鏽鋼髮絲紋"},"evidenceType":"實拍"},{"slug":"steel-frame-timber-3t","code":"LS-3T","title":"鋼框木層板架 三層","summary":"方管鋼框折彎成型，承托木層板。輕到可以換季移動，穩到可放家飾、書籍與禮品。","image":"/assets/images/cat-steel-timber-3t.webp","category":"shelving","categoryLabel":"層架","specs":{"尺寸":"三層；寬度與高度訂製","結構":"方管鋼框，粉體烤漆","層板":"夾板、木皮或美耐板","選項":"框色、層板表面、背板或側板、可疊套組"},"evidenceType":"3D 渲染示意圖"},{"slug":"steel-frame-timber-2t","code":"LS-2T","title":"鋼框木層板架 兩層","summary":"與三層款同系列的低台版本，適合放在入口或中島做平台陳列。","image":"/assets/images/cat-steel-timber-2t.webp","category":"shelving","categoryLabel":"層架","specs":{"尺寸":"兩層；寬度與高度訂製","結構":"方管鋼框，粉體烤漆","層板":"夾板、木皮或美耐板","選項":"框色、層板表面、可疊套組"},"evidenceType":"3D 渲染示意圖"},{"slug":"slim-grid-sq18","code":"SQ-18","title":"細方管格子架","summary":"小斷面方管組成的格子，在店裡像一道細線框。可直排或轉角，每格放木層板或玻璃。","image":"/assets/images/cat-grid-sq18.webp","category":"shelving","categoryLabel":"層架","specs":{"尺寸":"格子大小與格數訂製","結構":"小斷面方管鋼架","層板":"美耐板或強化玻璃","選項":"L 型或一字型、框色、燈光"},"evidenceType":"3D 渲染示意圖"},{"slug":"cash-wrap-counter","code":"CW-01","title":"收銀與服務櫃台","summary":"W2500 櫃台主體，內側開放格收納；門片、抽屜、拉籃與吊掛模組可依動線組合，檯面與外飾決定風格。","image":"/assets/images/cat-counter.webp","category":"counter","categoryLabel":"櫃台與後場","specs":{"尺寸":"長度、高度與配置訂製","結構":"模組櫃體，可加門片、抽屜、拉籃","檯面":"石材、仿清水模或美耐板","選項":"線孔、外飾面、包袋吊掛"},"evidenceType":"3D 渲染示意圖"},{"slug":"dbthk-pegboard-hooks","code":"DBTHK001","title":"孔板陳列掛勾","summary":"雙桿 T 字與單桿商用掛勾，長度 50／100／150／200 mm，同系列也有溝槽板、網片與方管用款。","image":"/assets/images/part-pegboard-hook-photo.webp","category":"parts","categoryLabel":"五金零件","specs":{"型號":"DBTHK001（雙桿孔板款）、SGHK001（單桿）","長度":"50／100／150／200 mm","表面":"白色粉體烤漆、鍍鉻、霧黑粉體烤漆","適用":"孔板孔距 25／25.4 mm，下單前請提供板厚"},"evidenceType":"實拍"},{"slug":"crossbar-14x24","code":"CB-1424","title":"14×24 mm 橫桿與端部托件","summary":"接在兩側排孔立柱之間的矩形橫桿，可掛正掛臂、層板或掛勾，門市補件和擴充都用得到。","image":"/assets/images/part-crossbar-14x24-schematic.svg","category":"parts","categoryLabel":"五金零件","specs":{"斷面":"14 × 24 mm 矩形管","端部":"卡扣式或鎖附式托件，配合現有立柱孔距","長度":"依立柱間距訂製"},"evidenceType":"結構示意圖"},{"slug":"wood-glass-bench","code":"PR-WG","title":"實木與強化玻璃展示矮几","summary":"以螺栓把實木樑直接固定在強化玻璃桌腳上，沒有多餘框架，展示異材質結合的做法。","image":"/assets/images/craft-wood-glass-bench.webp","category":"prop","categoryLabel":"多材質道具","specs":{"材質":"實木方樑、強化玻璃、外露螺栓五金","用途":"鞋履試穿凳、中島高低台、公共空間展示几"},"evidenceType":"實拍"}]</script>
+  <script src="/assets/flagship.js" defer></script>
 </body>
-
 </html>
