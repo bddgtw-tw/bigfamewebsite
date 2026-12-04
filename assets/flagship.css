@@ -1630,3 +1630,6 @@ body { padding-top: var(--header-h); }
 @media (max-width: 680px) { .hotspot-pills { grid-template-columns: 1fr 1fr; } .hotspot-pill .hs-num { font-size: 24px; } }
 .media-caption { background: transparent; border-top: 0; padding: 10px 0 0; }
 .spec-table + .evidence-box { border-top: 0; padding-top: 4px; }
+/* header with 5 links: keep every label on one line */
+.nav-link, .lang-switch a { white-space: nowrap; }
+@media (max-width: 1240px) { .brand-sub { display: none; } .nav-desktop { gap: 22px; } }
