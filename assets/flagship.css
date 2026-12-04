@@ -1791,3 +1791,16 @@ html[lang="ja"] .card-actions .arrow-link::before { content: "詳細"; font-size
 html[lang="ja"] .card-actions .arrow-link::after { content: "→"; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 14px; transition: transform .2s var(--ease); }
 html[lang="ja"] .card-actions .arrow-link:hover::after { transform: translateX(4px); }
 @media (prefers-reduced-motion: reduce) { html[lang="ja"] .card-actions .arrow-link::after { transition: none; } }
+/* Subtraction pass (ja): remove lines and labels that carry no information */
+html[lang="ja"] .section,
+html[lang="ja"] .page-hero { border-bottom: 0; }
+html[lang="ja"] .sector-tabs { border-bottom: 0; }
+html[lang="ja"] .check-list li { padding-left: 0; }
+html[lang="ja"] .check-list li::before { display: none; }
+html[lang="ja"] .card-code,
+html[lang="ja"] .hub-code,
+html[lang="ja"] #drawer-code { border-top: 0; padding-top: 0; }
+html[lang="ja"] .hotspot-mat { border-top: 0; grid-template-columns: minmax(0, 1fr); }
+html[lang="ja"] .hotspot-mat > span:first-child { display: none; }
+html[lang="ja"] div:has(> [data-filter-count]) { display: none; }
+html[lang="ja"] .nav-toggle { border: 0; }
