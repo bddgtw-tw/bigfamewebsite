@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>お問い合わせ・お見積り — BIG FAME</title>
-  <meta name="description" content="Big Fame へのお問い合わせ：什器一式の概算、パーツのお見積り、折り返し電話、メール。">
+  <title>お問い合わせ — BIG FAME</title>
+  <meta name="description" content="Big Fame へのお問い合わせ：什器一式、パーツ・補充品。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;600&display=swap" media="print" onload="this.media='all'">
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BIG FAME">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="お問い合わせ・お見積り — BIG FAME">
-  <meta property="og:description" content="Big Fame へのお問い合わせ：什器一式の概算、パーツのお見積り、折り返し電話、メール。">
+  <meta property="og:title" content="お問い合わせ — BIG FAME">
+  <meta property="og:description" content="Big Fame へのお問い合わせ：什器一式、パーツ・補充品。">
   <meta property="og:url" content="https://www.bigfame.co/ja/inquiry/">
   <meta property="og:image" content="https://www.bigfame.co/assets/images/catalog-hero.webp">
   <script>
@@ -71,117 +71,66 @@
     <div class="wrap">
       <div class="breadcrumb"><a href="/ja/">ホーム</a> / <span>お問い合わせ</span></div>
       <div class="eyebrow">INQUIRY</div>
-      <h1>ご都合のよい方法でご連絡ください。</h1>
-      <p class="lead" style="max-width:740px;">店舗全体の什器計画も、金物1点の補充も、DWG／PDF 図面の送付も、台北の担当 Ben がまとめて対応します。</p>
+      <h1>ご用件をお聞かせください。</h1>
+      <p class="lead" style="max-width:740px;">お問い合わせの種類を選んで送信してください。2営業日以内に営業チームからメールでご連絡します。</p>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap">
-      <div class="inquiry-layout">
-        <div>
-          <div class="inquiry-tabs" role="tablist" aria-label="お問い合わせの種類">
-            <button class="inquiry-tab is-active" type="button" role="tab" aria-selected="true" data-inquiry-tab="budget">
-              <strong>01 概算見積り</strong>
-              <span>什器一式</span>
-            </button>
-            <button class="inquiry-tab" type="button" role="tab" aria-selected="false" data-inquiry-tab="quote">
-              <strong>02 パーツ見積り</strong>
-              <span>フック・バー・補充品</span>
-            </button>
-            <button class="inquiry-tab" type="button" role="tab" aria-selected="false" data-inquiry-tab="callback">
-              <strong>03 折り返し電話</strong>
-              <span>図面・NDA のご相談</span>
-            </button>
-            <button class="inquiry-tab" type="button" role="tab" aria-selected="false" data-inquiry-tab="email">
-              <strong>04 メールで送る</strong>
-              <span>図面を添付して送る</span>
-            </button>
+    <div class="wrap inquiry-simple">
+      <div class="filter-pills inquiry-modes" role="tablist" aria-label="お問い合わせの種類">
+        <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-inquiry-tab="budget">什器一式</button>
+        <button class="filter-pill" type="button" role="tab" aria-selected="false" data-inquiry-tab="quote">パーツ・補充品</button>
+      </div>
+      <p id="inq-mode-hint" class="inquiry-hint">新店舗、多店舗展開、什器一式のご相談に。店舗の広さと必要な什器を教えてください。平面図があればなお助かります。</p>
+
+      <form id="bf-inquiry-form" novalidate>
+        <input type="hidden" name="access_key" value="ceb65d7e-ad87-463a-a423-ca6accca0270">
+        <input id="inq-subject" type="hidden" name="subject" value="bigfame.co inquiry">
+        <input type="hidden" name="from_name" value="bigfame.co">
+        <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input id="inq-mode" type="hidden" name="mode" value="budget">
+        <div class="form-grid">
+          <div class="field">
+            <label for="inq-name">お名前 *</label>
+            <input id="inq-name" name="name" type="text" required autocomplete="name">
           </div>
-
-          <div class="inquiry-card">
-            <div id="inq-mode-hint" class="evidence-box" style="margin-top:0;">
-              新店舗の準備、多店舗展開、什器一式のご相談に。店舗の広さ、品目のイメージ、初期の図面があれば添えてください。Ben が構造と素材の提案、製造面の検討をお返しします。
-            </div>
-
-            <div id="inq-email-panel" style="display:none;padding:12px 0;">
-              <h3>図面やご要望をメールで直接送る</h3>
-              <p style="color:var(--muted);">DWG / DXF / STEP / PDF、店舗写真に対応します。件名に「業種＋店舗数または品名」を入れていただくとスムーズです。</p>
-              <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
-                <a class="btn btn-primary" href="mailto:shopdisplay@bigfame.co?subject=Big%20Fame%20Display%20Fixture%20Inquiry">shopdisplay@bigfame.co にメールする</a>
-                <button id="bf-copy-email" class="btn btn-secondary" type="button">アドレスをコピー</button>
-              </div>
-            </div>
-
-            <form id="bf-inquiry-form" novalidate>
-              <input type="hidden" name="access_key" value="ceb65d7e-ad87-463a-a423-ca6accca0270">
-              <input id="inq-subject" type="hidden" name="subject" value="bigfame.co inquiry">
-              <input type="hidden" name="from_name" value="bigfame.co">
-              <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <input id="inq-mode" type="hidden" name="mode" value="budget">
-              <div id="inq-form-fields">
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="inq-name">お名前 *</label>
-                    <input id="inq-name" name="name" type="text" required placeholder="例：山田 太郎">
-                  </div>
-                  <div class="field">
-                    <label for="inq-company">会社名・設計事務所名</label>
-                    <input id="inq-company" name="company" type="text" placeholder="例：Studio / Brand Name">
-                  </div>
-                  <div class="field">
-                    <label for="inq-email">メールアドレス *</label>
-                    <input id="inq-email" name="email" type="email" required placeholder="name@company.com">
-                  </div>
-                  <div class="field">
-                    <label for="inq-phone">電話番号（折り返し希望の場合）</label>
-                    <input id="inq-phone" name="phone" type="tel" placeholder="+886 2 1234 5678">
-                  </div>
-                  <div class="field">
-                    <label for="inq-region">納品先の国・地域</label>
-                    <input id="inq-region" name="region" type="text" placeholder="例：日本 / 台湾 / 欧米 / 東南アジア">
-                  </div>
-                  <div class="field full">
-                    <label for="inq-item">ご希望の品目・事例（自動入力または自由記入）</label>
-                    <input id="inq-item" name="item" type="text" placeholder="例：25x40-wall-system、dbthk-pegboard-hooks、店舗一式">
-                  </div>
-                  <div class="field full">
-                    <label for="inq-note">ご要望（店舗数、サイズ、背板のピッチ、希望納期、素材など）</label>
-                    <textarea id="inq-note" name="note" placeholder="空間や補充パーツのご要望を簡単にお書きください。図面がそろっていなくても大丈夫です。"></textarea>
-                  </div>
-                </div>
-                <div style="margin-top:20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
-                  <button id="inq-submit-btn" class="btn btn-primary" type="submit">概算見積りを依頼する</button>
-                </div>
-              </div>
-            </form>
-
-            <div id="inq-receipt" class="inquiry-receipt" role="status" aria-live="polite">
-              <strong id="inq-receipt-title" style="color:var(--ok);"></strong>
-              <p id="inq-receipt-text" style="margin:6px 0 12px;font-size:14px;color:var(--ink);"></p>
-              <a class="btn btn-secondary btn-sm" href="mailto:shopdisplay@bigfame.co?subject=Big%20Fame%20Inquiry">Ben にメールする（shopdisplay@bigfame.co）</a>
-            </div>
+          <div class="field">
+            <label for="inq-email">Email *</label>
+            <input id="inq-email" name="email" type="email" required autocomplete="email" placeholder="name@company.com">
+          </div>
+          <div class="field">
+            <label for="inq-company">会社名</label>
+            <input id="inq-company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="inq-region">納品先の国</label>
+            <input id="inq-region" name="region" type="text" autocomplete="country-name">
+          </div>
+          <div class="field full">
+            <label for="inq-item">品目・品番</label>
+            <input id="inq-item" name="item" type="text" placeholder="例：DBTHK001、25x40-wall-system">
+          </div>
+          <div class="field full">
+            <label for="inq-note">ご要望 *</label>
+            <textarea id="inq-note" name="note" required placeholder="数量、サイズ、ピッチ、希望納期など、簡単で構いません。"></textarea>
           </div>
         </div>
+        <div style="margin-top:20px;">
+          <button id="inq-submit-btn" class="btn btn-primary" type="submit">送信する</button>
+        </div>
+      </form>
 
-        <aside class="sidebar-box">
-          <div class="eyebrow" style="margin-bottom:0;">DIRECT WINDOW</div>
-          <h3 style="margin:0;">台北の担当：Ben</h3>
-          <p style="margin:0;font-size:14px;color:var(--muted);">日本語・英語・中国語で対応します。NDA を結んだ OEM、既存店の金物の照合、海外向け KD 輸送の計画もご相談ください。</p>
-          <div style="padding:14px;background:var(--paper);border:1px solid var(--line);">
-            <div class="mono" style="font-size:11px;color:var(--subtle);">PRIMARY EMAIL</div>
-            <a class="mono" href="mailto:shopdisplay@bigfame.co" style="font-size:14px;font-weight:600;color:var(--accent);">shopdisplay@bigfame.co</a>
-          </div>
-          <div style="font-size:13.5px;color:var(--muted);">
-            <strong style="color:var(--ink);display:block;margin-bottom:6px;">スムーズなお見積りのために：</strong>
-            1. 什器一式：平面のラフ、イメージ写真、店舗数の目安を添えてください。<br>
-            2. 金物の補充：既存の背板のピッチ（25 / 25.4 mm など）、板厚、写真を添えてください。
-          </div>
-        </aside>
+      <div id="inq-receipt" class="inquiry-receipt" role="status" aria-live="polite">
+        <strong id="inq-receipt-title" style="color:var(--ok);"></strong>
+        <p id="inq-receipt-text" style="margin:6px 0 0;font-size:14px;color:var(--ink);"></p>
       </div>
+
+      <p class="inquiry-direct">写真、スケッチ、DWG／PDF 図面は、こちらへ直接お送りください： <a href="mailto:sales@bigfame.co?subject=Big%20Fame%20Inquiry">sales@bigfame.co</a></p>
+      <p class="inquiry-direct">対応言語：日本語・English・中文</p>
     </div>
   </section>
-  <script id="bf-inquiry-text" type="application/json">{"email":"shopdisplay@bigfame.co","sending":"送信中…","okTitle":"お問い合わせを受け付けました","okText":"2営業日以内に Ben からメールでご連絡します。お急ぎの場合は shopdisplay@bigfame.co へ直接メールしてください。","errTitle":"送信できませんでした","errText":"通信が不安定な可能性があります。しばらくしてから再度お試しいただくか、shopdisplay@bigfame.co へ直接メールしてください。","copied":"コピーしました","modes":{"budget":{"hint":"新店舗の準備、多店舗展開、什器一式のご相談に。店舗の広さ、品目のイメージ、初期の図面があれば添えてください。Ben が構造と素材の提案、製造面の検討をお返しします。","btn":"概算見積りを依頼する"},"quote":{"hint":"補充パーツ、フック、バー、単品の特注に。既存の支柱や有孔ボードのピッチ、板厚、数量の目安、色をお知らせください。再製作や試作ができるか確認します。","btn":"パーツの見積りを依頼する"},"callback":{"hint":"図面、守秘契約、海外への納期について直接相談したい方に。電話番号とご都合のよい時間帯をご記入ください。Ben から折り返しお電話するか、オンライン会議を設定します。","btn":"折り返し電話を依頼する"},"email":{"hint":"DWG / PDF / STEP の図面や店舗写真がある場合は、shopdisplay@bigfame.co へ直接お送りください。","btn":"メールで送る"}}}</script>
+  <script id="bf-inquiry-text" type="application/json">{"email":"sales@bigfame.co","sending":"送信中…","okTitle":"お問い合わせを受け付けました","okText":"2営業日以内にメールでご連絡します。","errTitle":"送信できませんでした","errText":"通信が不安定な可能性があります。しばらくしてから再度お試しいただくか、sales@bigfame.co へ直接メールしてください。","copied":"コピーしました","modes":{"budget":{"hint":"新店舗、多店舗展開、什器一式のご相談に。店舗の広さと必要な什器を教えてください。平面図があればなお助かります。","btn":"送信する"},"quote":{"hint":"補充パーツ、フック、バー、単品の特注に。品番、または既存の支柱・有孔ボードのピッチ、板厚、数量をお書きください。","btn":"送信する"}}}</script>
   </main>
 
   <footer class="site-footer">
@@ -190,7 +139,7 @@
         <div class="footer-col">
           <div class="brand-name" style="margin-bottom:8px;">BIG FAME</div>
           <p style="margin:0 0 12px;">Big Fame IND. CORP. · Est. 1988<br>金属・木工・ガラスを組み合わせた店舗什器とディスプレイ金物の特注メーカー。</p>
-          <p class="mono" style="margin:0;font-size:12.5px;">担当：Ben · <a href="mailto:shopdisplay@bigfame.co" style="text-decoration:underline;">shopdisplay@bigfame.co</a></p>
+          <p class="mono" style="margin:0;font-size:12.5px;">営業窓口 · <a href="mailto:sales@bigfame.co" style="text-decoration:underline;">sales@bigfame.co</a></p>
         </div>
         <div class="footer-col">
           <h4>Explore</h4>
@@ -206,8 +155,7 @@
           <ul>
             <li><a href="/ja/inquiry/?mode=budget">什器一式のご相談（概算）</a></li>
             <li><a href="/ja/inquiry/?mode=quote">パーツ・補充品のお見積り</a></li>
-            <li><a href="/ja/inquiry/?mode=callback">Ben から折り返し電話</a></li>
-            <li><a href="/ja/inquiry/?mode=email">図面をメールで送る</a></li>
+            <li><a href="mailto:sales@bigfame.co">図面をメールで送る</a></li>
           </ul>
         </div>
         <div class="footer-col">

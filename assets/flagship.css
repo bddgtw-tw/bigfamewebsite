@@ -1581,3 +1581,12 @@ body { padding-top: var(--header-h); }
 .lang-switch a { color: var(--muted); }
 .lang-switch a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 760px) { .lang-switch { display: none; } .mobile-drawer .lang-row { display: flex; gap: 18px; } }
+
+/* r5: simple inquiry (2 modes, no boxes) */
+.wrap.inquiry-simple > * { max-width: 760px; }
+.inquiry-modes { margin-bottom: 8px; }
+.inquiry-hint { color: var(--muted); margin: 8px 0 24px; font-size: 15.5px; }
+.inquiry-direct { color: var(--muted); font-size: 14.5px; margin: 24px 0 0; }
+.inquiry-direct + .inquiry-direct { margin-top: 4px; }
+.inquiry-direct a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.inquiry-simple .inquiry-receipt { margin-top: 20px; }
