@@ -1,9 +1,7 @@
 name: Publish main and JP preview
+# Compared the old /tw /jp /en site with a preview branch. The site was replaced in
+# 2026-12, so this only runs by hand now.
 on:
-  push:
-    branches:
-      - main
-      - codex/jp-taste-refinement-20261006
   workflow_dispatch:
 permissions:
   contents: read

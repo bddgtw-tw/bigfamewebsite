@@ -1,38 +1,19 @@
-# 🏭 Big Fame Industrial Corp - 官方網站專案
+# bigfame.co
 
-本專案為 **Big Fame Industrial Corp** 官方網站之前端程式碼與資源庫。
+Static site served by Cloudflare Pages. A push to `main` goes live.
 
----
+## Layout (since 2026-12)
 
-## 📌 專案架構與分支管理
+- `/` Chinese, `/ja/` Japanese, `/en/` English. Each has home, sectors, catalog (with parts index and item pages), projects, engineering and inquiry.
+- `assets/` shared CSS, JS and images.
+- `case/toughline/` hidden showcase page (noindex, not in the sitemap or navigation). Do not remove.
+- `_redirects` sends every URL of the old `/tw` `/jp` `/en` site to the closest new page.
+- `_headers` keeps `noindex` on hidden pages.
 
-本專案採用 **GitHub 雙分支管理機制**：
+## How the pages are made
 
-- **`draft` (預設開發分支)**：所有日常 HTML/CSS 修改、新增頁面或測試均在此分支進行。
-- **`main` (正式發布分支)**：僅放已確認無誤、準備 publish 上線的穩定程式碼。
+The HTML here is generated. The generator (`build.mjs`, `data/template-slots.json`, `data/catalog-i18n.json`, `data/site-i18n.json`) lives in the company Drive under `Website_Big_Fame/prototype_flagship`. Edit the data there, run `node build.mjs`, and copy the output folders into this repo through a pull request. Untranslated strings are listed in `data/i18n-missing.json` after each build.
 
----
+The inquiry form posts to Web3Forms, which emails the inbox registered to the access key in `inquiry/index.html`.
 
-## 🚀 快速操作指南
-
-### 1. 切換至開發分支並提交變更
-```bash
-git checkout draft
-git add .
-git commit -m "更新內容說明"
-git push origin draft
-```
-
-### 2. 合併發布至正式版 (Publish)
-```bash
-git checkout main
-git merge draft
-git push origin main
-git checkout draft
-```
-
----
-
-## 📂 素材與文案儲存位置
-- 網站原始碼：本 GitHub 儲存庫
-- 設計稿、原始高畫質圖檔、企劃文件：`Google 雲端硬碟 (F:\共用雲端硬碟)`
+`npm run build:css` is kept only so the existing Pages build command keeps working; the new pages do not use Tailwind.
