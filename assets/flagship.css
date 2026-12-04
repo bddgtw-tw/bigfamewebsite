@@ -1804,3 +1804,28 @@ html[lang="ja"] .hotspot-mat { border-top: 0; grid-template-columns: minmax(0, 1
 html[lang="ja"] .hotspot-mat > span:first-child { display: none; }
 html[lang="ja"] div:has(> [data-filter-count]) { display: none; }
 html[lang="ja"] .nav-toggle { border: 0; }
+/* Footer contact column (ja): label / value rows, legal links moved to the bottom row */
+/* ja footer: one face (Zen Kaku Gothic New, incl. Latin), weights 400/500, sizes 14/13 */
+html[lang="ja"] .site-footer, html[lang="ja"] .site-footer * { font-family: var(--sans); }
+html[lang="ja"] .ft-grid { grid-template-columns: 1.2fr 1fr 1.05fr .85fr 1.5fr; gap: 32px; }
+@media (min-width: 1101px) { html[lang="ja"] .ft-grid li { white-space: nowrap; } }
+html[lang="ja"] .ft-wordmark { font-size: 15px; font-weight: 500; letter-spacing: 0.14em; color: var(--ink); margin-bottom: 12px; }
+html[lang="ja"] .ft-brand p { margin: 0; line-height: 1.8; max-width: 22em; }
+html[lang="ja"] .footer-col h4 { font-size: 13px; font-weight: 500; letter-spacing: 0.04em; color: var(--ink); margin: 0 0 14px; }
+html[lang="ja"] .footer-col ul { gap: 10px; }
+html[lang="ja"] .ft-info { margin: 0; display: grid; gap: 10px; }
+html[lang="ja"] .ft-info div { display: grid; grid-template-columns: 4.5em minmax(0, 1fr); gap: 12px; align-items: baseline; }
+html[lang="ja"] .ft-info dt { font-size: 13px; color: var(--subtle); font-weight: 400; }
+html[lang="ja"] .ft-info dd { margin: 0; line-height: 1.7; }
+html[lang="ja"] .ft-info a { color: var(--ink); }
+html[lang="ja"] .nb { white-space: nowrap; }
+html[lang="ja"] .footer-bottom { font-size: 13px; }
+@media (max-width: 1100px) {
+  html[lang="ja"] .ft-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  html[lang="ja"] .ft-brand { grid-column: 1 / -1; }
+  html[lang="ja"] .ft-grid > :last-child { grid-column: span 2; }
+}
+@media (max-width: 680px) {
+  html[lang="ja"] .ft-grid { grid-template-columns: 1fr; gap: 32px; }
+  html[lang="ja"] .ft-grid > :last-child { grid-column: 1 / -1; }
+}
