@@ -1780,3 +1780,14 @@ html[lang="ja"] .spec-drawer.is-open { transition: transform 0.32s var(--ease), 
 @media (max-width: 1360px) { .pitch-rail { left: 4px; width: 8px; gap: 13px; } .pitch-rail i { width: 3px; height: 7px; } .pitch-rail i.on { height: 15px; } }
 @media (prefers-reduced-motion: reduce) { .pitch-rail i { transition: none; } }
 @media print { .pitch-rail { display: none; } }
+/* Card actions (ja): one hairline row, plain "+ quick spec" on the left, "詳細" with a round arrow on the right */
+html[lang="ja"] .card-actions { border-top: 0; padding-top: 12px; margin-top: auto; justify-content: space-between; gap: 16px; }
+html[lang="ja"] .card-actions .btn-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; text-decoration: none; font-size: 14px; color: var(--muted); background: none; cursor: pointer; }
+html[lang="ja"] .card-actions .btn-secondary::before { content: "+"; display: inline-grid; place-items: center; width: 22px; height: 22px; border: 1px solid var(--line-strong); border-radius: 50%; font: 400 15px/1 var(--mono); color: var(--ink); transition: background-color .2s, color .2s, border-color .2s; }
+html[lang="ja"] .card-actions .btn-secondary:hover { color: var(--ink); }
+html[lang="ja"] .card-actions .btn-secondary:hover::before { background: var(--ink); color: #fff; border-color: var(--ink); }
+html[lang="ja"] .card-actions .arrow-link { border: 0; padding: 0; gap: 10px; font-size: 14px; color: var(--ink); font-size: 0; }
+html[lang="ja"] .card-actions .arrow-link::before { content: "詳細"; font-size: 14px; }
+html[lang="ja"] .card-actions .arrow-link::after { content: "→"; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 14px; transition: transform .2s var(--ease); }
+html[lang="ja"] .card-actions .arrow-link:hover::after { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { html[lang="ja"] .card-actions .arrow-link::after { transition: none; } }
