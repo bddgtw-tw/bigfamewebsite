@@ -17,3 +17,7 @@ The HTML here is generated. The generator (`build.mjs`, `data/template-slots.jso
 The inquiry form posts to Web3Forms, which emails the inbox registered to the access key in `inquiry/index.html`.
 
 `npm run build:css` is kept only so the existing Pages build command keeps working; the new pages do not use Tailwind.
+
+## Type system
+
+Each language sets its own typefaces in `assets/flagship.css` (`html[lang="ja"]` and `html[lang="en"]` blocks at the end of the file). Japanese pages load Shippori Mincho B1 and Zen Kaku Gothic New from Google Fonts. Text sizes are limited to 13, 14, 16, 18 and 20px. When the generator is updated, copy these CSS changes and the Japanese font link into it, or the next build will undo them.
