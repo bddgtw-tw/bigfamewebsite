@@ -1858,3 +1858,34 @@ html[lang="ja"] .hero-after .hero-meta-strip { margin-top: 0; padding-top: 0; bo
   html[lang="ja"] .hero-bleed h1 { font-size: 27px; }
   html[lang="ja"] .hero-plate { position: static; margin: 24px 20px 0; padding: 12px 0 0; background: none; backdrop-filter: none; border-top: 1px solid var(--line); }
 }
+
+/* ja step 4: catalog as a model-number index (no boxes); product peeks in on hover */
+html[lang="ja"] .catalog-index { display: block; border-top: 1px solid var(--ink); }
+html[lang="ja"] .catalog-index .catalog-card { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr) 180px 44px; grid-template-areas: "code name cat act" "code desc cat act"; column-gap: 24px; row-gap: 6px; align-items: baseline; padding: 24px 0; border: 0; border-bottom: 1px solid var(--line); background: none; }
+html[lang="ja"] .catalog-index .catalog-card[hidden], html[lang="ja"] .catalog-index .catalog-card.is-hidden { display: none; }
+html[lang="ja"] .catalog-index .card-body, html[lang="ja"] .catalog-index .card-meta-row { display: contents; }
+html[lang="ja"] .catalog-index .card-code { grid-area: code; font-family: var(--mono); font-size: 20px; font-weight: 500; letter-spacing: 0.02em; color: var(--ink); transition: transform .3s var(--ease); }
+html[lang="ja"] .catalog-index .badge { grid-area: cat; padding: 0; border: 0; background: none; font-family: var(--sans); font-size: 14px; letter-spacing: 0; color: var(--muted); }
+html[lang="ja"] .catalog-index h3 { grid-area: name; margin: 0; font-size: 22px; line-height: 1.4; }
+html[lang="ja"] .catalog-index h3 a { color: var(--ink); text-decoration: none; }
+html[lang="ja"] .catalog-index h3 a::after { content: ""; position: absolute; inset: 0; }
+html[lang="ja"] .catalog-index .card-body p { grid-area: desc; margin: 0; max-width: 30em; font-size: 14px; line-height: 1.75; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+html[lang="ja"] .catalog-index .card-actions { grid-area: act; align-self: center; padding: 0; margin: 0; justify-content: flex-end; position: relative; z-index: 1; }
+html[lang="ja"] .catalog-index .card-actions .arrow-link::before { content: none; }
+html[lang="ja"] .catalog-index .card-media { position: absolute; right: 310px; top: 50%; width: 240px; z-index: 3; transform: translateY(-50%) scale(.96); opacity: 0; pointer-events: none; transition: opacity .25s var(--ease), transform .25s var(--ease); background: #DEDCDA; }
+html[lang="ja"] .catalog-index .card-media img { aspect-ratio: 4 / 3; }
+html[lang="ja"] .catalog-index .catalog-card:hover .card-media, html[lang="ja"] .catalog-index .catalog-card:focus-within .card-media { opacity: 1; transform: translateY(-50%) scale(1); }
+html[lang="ja"] .catalog-index .catalog-card:hover .card-code { transform: translateX(10px); }
+html[lang="ja"] .catalog-index .catalog-card:hover .card-actions .arrow-link::after { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { html[lang="ja"] .catalog-index .card-media, html[lang="ja"] .catalog-index .card-code { transition: none; } }
+@media (max-width: 900px) {
+  html[lang="ja"] .catalog-index .catalog-card { grid-template-columns: 96px minmax(0, 1fr) 36px; grid-template-areas: "img code act" "img name act" "img cat act"; column-gap: 16px; row-gap: 4px; padding: 18px 0; align-items: center; }
+  html[lang="ja"] .catalog-index .card-media { grid-area: img; position: static; width: 96px; opacity: 1; transform: none; pointer-events: auto; align-self: start; }
+  html[lang="ja"] .catalog-index .card-media img { aspect-ratio: 1 / 1; }
+  html[lang="ja"] .catalog-index .card-code { font-size: 14px; }
+  html[lang="ja"] .catalog-index h3 { font-size: 17px; }
+  html[lang="ja"] .catalog-index .badge { font-size: 13px; }
+  html[lang="ja"] .catalog-index .card-body p { display: none; }
+  html[lang="ja"] .catalog-index .card-actions .arrow-link::after { width: 28px; height: 28px; font-size: 13px; }
+  html[lang="ja"] .catalog-index .catalog-card:hover .card-code { transform: none; }
+}
