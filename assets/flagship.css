@@ -1911,3 +1911,23 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
 @media (prefers-reduced-motion: reduce) {
   html[lang="ja"] .hotspot-stage img, html[lang="ja"] .hotspot-pin, html[lang="ja"] .hz-lines polyline, html[lang="ja"] .hz-label { transition: none; }
 }
+
+/* ja mobile footer: two columns side by side, tighter rhythm, links underlined so they read as tappable */
+@media (max-width: 680px) {
+  html[lang="ja"] .site-footer { padding-block: 36px 24px; }
+  html[lang="ja"] .ft-grid { grid-template-columns: 1fr 1fr; grid-template-areas: "brand brand" "prod ask" "prod co" "contact contact"; gap: 24px 16px; padding-bottom: 24px; }
+  html[lang="ja"] .ft-grid > :nth-child(1) { grid-area: brand; }
+  html[lang="ja"] .ft-grid > :nth-child(2) { grid-area: prod; }
+  html[lang="ja"] .ft-grid > :nth-child(3) { grid-area: ask; }
+  html[lang="ja"] .ft-grid > :nth-child(4) { grid-area: co; }
+  html[lang="ja"] .ft-grid > :nth-child(5) { grid-area: contact; }
+  html[lang="ja"] .ft-wordmark { margin-bottom: 8px; }
+  html[lang="ja"] .ft-brand p { font-size: 13px; line-height: 1.7; }
+  html[lang="ja"] .footer-col h4 { margin-bottom: 10px; }
+  html[lang="ja"] .footer-col ul { gap: 2px; }
+  html[lang="ja"] .footer-col ul a, html[lang="ja"] .ft-info a { display: inline-block; padding-block: 5px; color: var(--ink); font-size: 13px; letter-spacing: 0; line-height: 1.5; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; text-decoration-color: var(--line-strong); }
+  html[lang="ja"] .ft-info { gap: 4px; }
+  html[lang="ja"] .ft-info div { grid-template-columns: 4.5em minmax(0, 1fr); }
+  html[lang="ja"] .ft-info dd { font-size: 13px; }
+  html[lang="ja"] .footer-bottom { padding-top: 16px; }
+}
