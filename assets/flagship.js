@@ -194,6 +194,14 @@
     });
   }
 
+  // 5b. Count clicks on the sales email link (GA4 event "contact_email_click")
+  document.addEventListener("click", (ev) => {
+    const a = ev.target.closest && ev.target.closest('a[href^="mailto:"]');
+    if (a && typeof window.gtag === "function") {
+      window.gtag("event", "contact_email_click", { page_language: document.documentElement.lang, link_location: location.pathname });
+    }
+  });
+
   // 6. Inquiry flow (4 modes) — submits to Web3Forms, which emails the inbox
   const inqTabs = document.querySelectorAll("[data-inquiry-tab]");
   const inqForm = document.getElementById("bf-inquiry-form");
@@ -259,6 +267,9 @@
       if (receiptTitle) receiptTitle.textContent = ok ? T.okTitle : T.errTitle;
       if (receiptText) receiptText.textContent = ok ? T.okText : T.errText;
       if (receipt) receipt.classList.add("is-visible");
+      if (ok && typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", { form_mode: mode, page_language: document.documentElement.lang, item_code: item || undefined });
+      }
       if (ok) inqForm.reset();
     });
 
