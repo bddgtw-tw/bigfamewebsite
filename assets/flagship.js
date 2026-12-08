@@ -199,6 +199,8 @@
     const a = ev.target.closest && ev.target.closest('a[href^="mailto:"]');
     if (a && typeof window.gtag === "function") {
       window.gtag("event", "contact_email_click", { page_language: document.documentElement.lang, link_location: location.pathname });
+      // also count it as a lead (generate_lead is already a GA4 key event)
+      window.gtag("event", "generate_lead", { form_mode: "email", page_language: document.documentElement.lang, link_location: location.pathname });
     }
   });
 
