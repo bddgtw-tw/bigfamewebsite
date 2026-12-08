@@ -1931,3 +1931,5 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
   html[lang="ja"] .ft-info dd { font-size: 13px; }
   html[lang="ja"] .footer-bottom { padding-top: 16px; }
 }
+
+.about-group a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
