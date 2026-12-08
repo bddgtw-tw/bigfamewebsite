@@ -1933,3 +1933,6 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
 }
 
 .about-group a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* order terms line (MOQ / lead time) */
+.hero-terms { margin-top: 14px; font-size: 14px; line-height: 1.7; color: var(--subtle); max-width: 60ch; }
