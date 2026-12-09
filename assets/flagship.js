@@ -12,6 +12,23 @@
   "use strict";
   const LP = (document.documentElement.lang || "").indexOf("ja") === 0 ? "/ja" : (document.documentElement.lang || "").indexOf("en") === 0 ? "/en" : "";
 
+  // Company identity verification belongs with the shared company footer.
+  const footer = document.querySelector(".site-footer .footer-grid");
+  const companyName = footer && footer.querySelector(".ft-brand .ft-wordmark, .footer-col .brand-name");
+  if (companyName && !footer.querySelector("[data-dnb-company-profile]")) {
+    const profile = document.createElement("a");
+    profile.href = "https://dunscertified.dnb.com.tw" +
+      (LP ? "/en" : "") + "/DUNSCertifiedProfile/DCP657402814";
+    profile.target = "_blank";
+    profile.rel = "noopener noreferrer";
+    profile.setAttribute("data-dnb-company-profile", "");
+    profile.textContent = LP === "/ja" ? "D&B 第三者企業認証" :
+      LP === "/en" ? "D&B D-U-N-S® Certified" : "鄧白氏第三方企業認證";
+    profile.textContent += " · 65-740-2814";
+    profile.style.cssText = "display:block;width:fit-content;font-size:13px;margin:0 0 8px;text-decoration:underline;";
+    companyName.after(profile);
+  }
+
   // 1. Mobile Navigation Drawer
   const navToggle = document.querySelector("[data-nav-toggle]");
   const mobileDrawer = document.querySelector("[data-mobile-drawer]");
