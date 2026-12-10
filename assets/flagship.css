@@ -1840,23 +1840,23 @@ html[lang="ja"] .path-footer .arrow-link { border: 0; padding: 0; font-weight: 4
 html[lang="ja"] .path-footer .arrow-link:hover { color: var(--ink); }
 
 /* ja step 3: full-bleed hero, copy left / product right, model plate bottom-right */
-html[lang="ja"] .hero-bleed { position: relative; padding: 0; border: 0; height: clamp(560px, min(calc(100svh - var(--header-h)), 56.25vw), 900px); background: #DEDCDA; overflow: hidden; display: flex; align-items: center; }
-html[lang="ja"] .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 55%; }
-html[lang="ja"] .hero-inner { position: relative; width: 100%; }
-html[lang="ja"] .hero-copy { max-width: 760px; }
-html[lang="ja"] .hero-bleed h1 { font-size: clamp(36px, 3.9vw, 58px); line-height: 1.22; margin: 0 0 24px; }
-html[lang="ja"] .hero-bleed .lead { max-width: 27em; color: #2B2A28; margin: 0; }
-html[lang="ja"] .hero-plate { position: absolute; right: max(24px, calc((100vw - 1184px) / 2)); bottom: 32px; display: flex; gap: 16px; align-items: baseline; font-size: 13px; color: var(--muted); text-decoration: none; padding: 10px 14px; background: rgba(237, 236, 233, 0.72); backdrop-filter: blur(6px); }
-html[lang="ja"] .hero-plate .num { font-family: var(--mono); font-weight: 600; font-size: 14px; color: var(--ink); letter-spacing: 0.04em; }
-html[lang="ja"] .hero-plate:hover { color: var(--ink); }
-html[lang="ja"] .hero-after { padding-block: 40px clamp(56px, 7vw, 88px); }
-html[lang="ja"] .hero-after .hero-meta-strip { margin-top: 0; padding-top: 0; border-top: 0; }
+.hero-bleed { position: relative; padding: 0; border: 0; height: clamp(560px, min(calc(100svh - var(--header-h)), 56.25vw), 900px); background: #DEDCDA; overflow: hidden; display: flex; align-items: center; }
+.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 55%; }
+.hero-inner { position: relative; width: 100%; }
+.hero-copy { max-width: 760px; }
+.hero-bleed h1 { font-size: clamp(36px, 3.9vw, 58px); line-height: 1.22; margin: 0 0 24px; }
+.hero-bleed .lead { max-width: 27em; color: #2B2A28; margin: 0; }
+.hero-plate { position: absolute; right: max(24px, calc((100vw - 1184px) / 2)); bottom: 32px; display: flex; gap: 16px; align-items: baseline; font-size: 13px; color: var(--muted); text-decoration: none; padding: 10px 14px; background: rgba(237, 236, 233, 0.72); backdrop-filter: blur(6px); }
+.hero-plate .num { font-family: var(--mono); font-weight: 600; font-size: 14px; color: var(--ink); letter-spacing: 0.04em; }
+.hero-plate:hover { color: var(--ink); }
+.hero-after { padding-block: 40px clamp(56px, 7vw, 88px); }
+.hero-after .hero-meta-strip { margin-top: 0; padding-top: 0; border-top: 0; }
 @media (max-width: 680px) {
-  html[lang="ja"] .hero-bleed { height: auto; display: block; background: none; overflow: visible; }
-  html[lang="ja"] .hero-bg { position: static; display: block; aspect-ratio: 1 / 1; height: auto; object-position: 72% center; background: #DEDCDA; }
-  html[lang="ja"] .hero-inner { padding-top: 28px; }
-  html[lang="ja"] .hero-bleed h1 { font-size: 27px; }
-  html[lang="ja"] .hero-plate { position: static; margin: 24px 20px 0; padding: 12px 0 0; background: none; backdrop-filter: none; border-top: 1px solid var(--line); }
+  .hero-bleed { height: auto; display: block; background: none; overflow: visible; }
+  .hero-bg { position: static; display: block; aspect-ratio: 1 / 1; height: auto; object-position: 72% center; background: #DEDCDA; }
+  .hero-inner { padding-top: 28px; }
+  .hero-bleed h1 { font-size: 27px; }
+  .hero-plate { position: static; margin: 24px 20px 0; padding: 12px 0 0; background: none; backdrop-filter: none; border-top: 1px solid var(--line); }
 }
 
 /* ja step 4: catalog as a model-number index (no boxes); product peeks in on hover */
