@@ -226,7 +226,7 @@
   const inqForm = document.getElementById("bf-inquiry-form");
   let T = {};
   try { T = JSON.parse((document.getElementById("bf-inquiry-text") || {}).textContent || "{}"); } catch (e) {}
-  if (inqTabs.length && inqForm && T.modes) {
+  if (inqForm && T.modes) {
     const modeInput = document.getElementById("inq-mode");
     const itemInput = document.getElementById("inq-item");
     const hintBox = document.getElementById("inq-mode-hint");

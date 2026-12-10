@@ -78,11 +78,7 @@
 
   <section class="section">
     <div class="wrap inquiry-simple">
-      <div class="filter-pills inquiry-modes" role="tablist" aria-label="Inquiry type">
-        <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-inquiry-tab="budget">Store fixtures</button>
-        <button class="filter-pill" type="button" role="tab" aria-selected="false" data-inquiry-tab="quote">Parts & replacements</button>
-      </div>
-      <p id="inq-mode-hint" class="inquiry-hint">For new stores, rollouts or a full set of fixtures. Tell us the store size and what you need. A floor plan helps.</p>
+      <p id="inq-mode-hint" class="inquiry-hint">One form for a whole store, a single custom piece or replacement parts. Tell us the store size or item code and quantity. A floor plan or reference photo helps.</p>
 
       <form id="bf-inquiry-form" novalidate>
         <input type="hidden" name="access_key" value="ceb65d7e-ad87-463a-a423-ca6accca0270">
@@ -131,7 +127,7 @@
       <p class="inquiry-direct">Replies in English, 日本語, 中文</p>
     </div>
   </section>
-  <script id="bf-inquiry-text" type="application/json">{"email":"sales@bigfame.co","sending":"Sending…","okTitle":"Thanks, we've received your inquiry","okText":"We'll reply by email within two working days.","errTitle":"Your inquiry wasn't sent","errText":"This may be a connection problem. Please try again, or email sales@bigfame.co directly.","copied":"Copied","modes":{"budget":{"hint":"For new stores, rollouts or a full set of fixtures. Tell us the store size and what you need. A floor plan helps.","btn":"Send inquiry"},"quote":{"hint":"For replacement parts, hooks, bars or a single custom piece. Give us the part number, or the hole pitch and thickness of your uprights or pegboard, and the quantity.","btn":"Send inquiry"}}}</script>
+  <script id="bf-inquiry-text" type="application/json">{"email": "sales@bigfame.co", "sending": "Sending…", "okTitle": "Thanks, we've received your inquiry", "okText": "We'll reply by email within two working days.", "errTitle": "Your inquiry wasn't sent", "errText": "This may be a connection problem. Please try again, or email sales@bigfame.co directly.", "copied": "Copied", "modes": {"budget": {"hint": "One form for a whole store, a single custom piece or replacement parts. Tell us the store size or item code and quantity. A floor plan or reference photo helps.", "btn": "Send inquiry"}, "quote": {"hint": "One form for a whole store, a single custom piece or replacement parts. Tell us the store size or item code and quantity. A floor plan or reference photo helps.", "btn": "Send inquiry"}}}</script>
   </main>
 
   <footer class="site-footer">
@@ -155,8 +151,7 @@
         <div class="footer-col">
           <h4>Start an inquiry</h4>
           <ul>
-            <li><a href="/en/inquiry/?mode=budget">Fixtures for a store (budget)</a></li>
-            <li><a href="/en/inquiry/?mode=quote">Parts & replacements (quote)</a></li>
+            <li><a href="/en/inquiry/">Inquiry form</a></li>
             <li><a href="mailto:sales@bigfame.co">Email your drawings</a></li>
           </ul>
         </div>
