@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600&display=swap"></noscript>
   <link rel="stylesheet" href="/assets/flagship.css">
+  <link rel="stylesheet" href="/assets/store3d.css">
+  <script type="importmap">{"imports":{"three":"/assets/vendor/three/three.module.min.js"}}</script>
+  <script type="module" src="/assets/store3d.js"></script>
   <link rel="alternate" hreflang="zh-Hant" href="https://www.bigfame.co/projects/optical-gallery/">
   <link rel="alternate" hreflang="ja" href="https://www.bigfame.co/ja/projects/optical-gallery/">
   <link rel="alternate" hreflang="en" href="https://www.bigfame.co/en/projects/optical-gallery/">
@@ -119,7 +122,75 @@
       </div>
     </section>
 
-    
+
+    <section class="cm-3d" id="case-3d" aria-labelledby="s3d-title"><div class="wrap">
+      <div class="s3d-head">
+        <div>
+          <div class="eyebrow">3D 模組拆解</div>
+          <h2 id="s3d-title">走進店裡，把每一件木作拆開來看</h2>
+          <p>依當年的配置圖和木作製作圖畫成的模型。拖曳旋轉、捏合或滾輪縮放，點編號看每一件的材質與做法，再按「拆開看結構」看它由哪些零件組成。</p>
+        </div>
+      </div>
+
+      <div class="s3d-stage" data-s3d data-config="/assets/store3d-optical.js"
+           data-labels='{"loading":"載入中","error":"3D 模型載入失敗，請重新整理再試一次。","nowebgl":"這個瀏覽器無法顯示 3D，下方是每一件木作的完整說明。","explode":"拆開看結構","assemble":"組回去"}'>
+        <img class="s3d-poster" src="/assets/images/case-eyewear-3d-poster.webp" alt="眼鏡店的 3D 模型：兩側洞洞板牆與層板、下層玻璃抽屜盒、中間兩張玻璃展示桌、後方收銀櫃台" width="1600" height="900" loading="lazy">
+        <div class="s3d-canvas" data-s3d-canvas></div>
+        <div class="s3d-hotspots" data-s3d-hotspots></div>
+        <div class="s3d-bar">
+          <div></div>
+          <div class="s3d-right">
+            <button type="button" class="s3d-pill s3d-reset" data-s3d-reset>回到全景</button>
+          </div>
+        </div>
+        <button type="button" class="s3d-pill s3d-start" data-s3d-start>開啟 3D 模型（約 0.7 MB）</button>
+        <p class="s3d-status" data-s3d-status aria-live="polite"></p>
+        <p class="s3d-hint">拖曳旋轉 · 捏合縮放 · 點編號看細節</p>
+        <aside class="s3d-card" data-s3d-card hidden aria-live="polite">
+          <button type="button" class="s3d-pill s3d-close" data-s3d-close aria-label="關閉說明">×</button>
+          <div data-s3d-card-body></div>
+          <button type="button" class="s3d-pill" data-s3d-explode hidden>拆開看結構</button>
+        </aside>
+      </div>
+
+      <div class="s3d-specs">
+        <div class="s3d-spec-head" aria-hidden="true"><span>品項</span><span>材質</span><span>特點</span><span>改良紀錄</span></div>
+        <article class="s3d-spec" id="s3d-pegwall" data-s3d-spec="pegwall">
+          <header class="s3d-spec-title"><span class="s3d-num">01</span><h3>洞洞板牆與插銷層板</h3><p class="s3d-dim">每座 W900 mm，面板 H1000／H600 mm</p></header>
+          <dl>
+            <div><dt>材質</dt><dd>t12 mm 歐洲樺木夾板，面貼白樺木皮、透明消光烤漆。層板 t18 mm，內嵌鐵板。</dd></div>
+            <div><dt>特點</dt><dd>孔位間距 100 mm。層板有 W198／W398／W598 三種寬度，背面開 3 mm 溝槽埋入鐵板和插銷，直接插進孔位，不用工具就能換高度。試戴圓鏡裝在 W598 層板上，一樣插進孔位。</dd></div>
+            <div><dt>改良紀錄</dt><dd>2016 年 6 月改圖：層板兩側各留 1 mm，相鄰兩片層板才不會互相抵到。</dd></div>
+          </dl>
+        </article>
+        <article class="s3d-spec" id="s3d-drawer_box" data-s3d-spec="drawer_box">
+          <header class="s3d-spec-title"><span class="s3d-num">02</span><h3>玻璃抽屜展示盒</h3><p class="s3d-dim">W900 × D300 × H200 mm，8 座</p></header>
+          <dl>
+            <div><dt>材質</dt><dd>面貼白樺木皮、透明消光烤漆，上蓋 t5 mm 強化玻璃。</dd></div>
+            <div><dt>特點</dt><dd>外框轉角 45 度對接。抽屜底部裝平躺型鋼珠滑軌，蓋著玻璃展示，抽出來就能補貨。和同尺寸的開放盒高低交錯排在層板下方。</dd></div>
+            <div><dt>改良紀錄</dt><dd>—</dd></div>
+          </dl>
+        </article>
+        <article class="s3d-spec" id="s3d-glass_table" data-s3d-spec="glass_table">
+          <header class="s3d-spec-title"><span class="s3d-num">03</span><h3>玻璃展示桌</h3><p class="s3d-dim">W1260 × D600 × H750 mm，2 張</p></header>
+          <dl>
+            <div><dt>材質</dt><dd>桌體面貼白樺木皮、透明消光烤漆，t8 mm 強化玻璃。鐵製桌腳用 φ30 圓管搭配 20×40 方管，白色消光粉體烤漆。</dd></div>
+            <div><dt>特點</dt><dd>木框轉角 45 度對接，板材統一 t18 mm。玻璃下的展示抽板裝平躺型鋼珠滑軌，桌腳底部有調整腳。顧客可以坐下來慢慢試戴。</dd></div>
+            <div><dt>改良紀錄</dt><dd>—</dd></div>
+          </dl>
+        </article>
+        <article class="s3d-spec" id="s3d-counter" data-s3d-spec="counter">
+          <header class="s3d-spec-title"><span class="s3d-num">04</span><h3>收銀櫃台</h3><p class="s3d-dim">W1980 × D600 × H900 mm</p></header>
+          <dl>
+            <div><dt>材質</dt><dd>正面、側面、檯面貼白樺木皮、透明消光烤漆。其他機能面用白色霧面美耐板。</dd></div>
+            <div><dt>特點</dt><dd>左邊雙門櫃，中間一個抽屜，右邊兩個公文抽屜配不同號碼的鎖頭，最右側是開放層板。檯面兩端有 φ40 線孔。</dd></div>
+            <div><dt>改良紀錄</dt><dd>—</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="s3d-note">資料來源：2016 年 6 月的配置圖與木作詳細製作圖。3D 模型依圖面尺寸重新繪製，屬簡化模型；層板位置和下層盒子的高低排列參考完工照片，和實際店面可能略有不同。</p>
+    </div></section>
+
     <section class="section section-paper">
       <div class="wrap">
         <div class="section-head">
