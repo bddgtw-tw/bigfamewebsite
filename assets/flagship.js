@@ -221,6 +221,32 @@
     }
   });
 
+  // 5c. Count clicks that lead to the inquiry form (GA4 event "inquiry_start")
+  document.addEventListener("click", (ev) => {
+    const a = ev.target.closest && ev.target.closest('a[href*="/inquiry/"]');
+    if (!a || typeof window.gtag !== "function") return;
+    let item;
+    try { item = new URL(a.href, location.href).searchParams.get("item") || undefined; } catch (e) {}
+    window.gtag("event", "inquiry_start", { page_language: document.documentElement.lang, link_location: location.pathname, item_code: item });
+  });
+
+  // 5d. Case pages read to the end (GA4 event "case_read", once per page view)
+  if (/\/projects\/[^/]+\/$/.test(location.pathname)) {
+    let sentCase = false;
+    const onScroll = () => {
+      if (sentCase) return;
+      const doc = document.documentElement;
+      if (window.scrollY + window.innerHeight >= doc.scrollHeight * 0.9) {
+        sentCase = true;
+        window.removeEventListener("scroll", onScroll);
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "case_read", { page_language: doc.lang, link_location: location.pathname });
+        }
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
+
   // 6. Inquiry flow (4 modes) — submits to Web3Forms, which emails the inbox
   const inqTabs = document.querySelectorAll("[data-inquiry-tab]");
   const inqForm = document.getElementById("bf-inquiry-form");
