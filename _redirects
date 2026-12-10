@@ -7,9 +7,9 @@
 /jp /ja/ 301
 /jp/ /ja/ 301
 /jp/index.html /ja/ 301
-/tw/about /engineering/ 301
-/tw/about/ /engineering/ 301
-/tw/about.html /engineering/ 301
+/tw/about /about/ 301
+/tw/about/ /about/ 301
+/tw/about.html /about/ 301
 /tw/services /engineering/ 301
 /tw/services/ /engineering/ 301
 /tw/services.html /engineering/ 301
@@ -118,9 +118,9 @@
 /tw/case-veltor-motorcycle-store /projects/ 301
 /tw/case-veltor-motorcycle-store/ /projects/ 301
 /tw/case-veltor-motorcycle-store.html /projects/ 301
-/jp/about /ja/engineering/ 301
-/jp/about/ /ja/engineering/ 301
-/jp/about.html /ja/engineering/ 301
+/jp/about /ja/about/ 301
+/jp/about/ /ja/about/ 301
+/jp/about.html /ja/about/ 301
 /jp/services /ja/engineering/ 301
 /jp/services/ /ja/engineering/ 301
 /jp/services.html /ja/engineering/ 301
@@ -229,9 +229,7 @@
 /jp/case-veltor-motorcycle-store /ja/projects/ 301
 /jp/case-veltor-motorcycle-store/ /ja/projects/ 301
 /jp/case-veltor-motorcycle-store.html /ja/projects/ 301
-/en/about /en/engineering/ 301
-/en/about/ /en/engineering/ 301
-/en/about.html /en/engineering/ 301
+/en/about.html /en/about/ 301
 /en/services /en/engineering/ 301
 /en/services/ /en/engineering/ 301
 /en/services.html /en/engineering/ 301
@@ -384,9 +382,7 @@
 /products /catalog/ 301
 /products/ /catalog/ 301
 /products.html /catalog/ 301
-/about /engineering/ 301
-/about/ /engineering/ 301
-/about.html /engineering/ 301
+/about.html /about/ 301
 /index.html / 301
 /tw/overview /engineering/ 301
 /tw/overview/ /engineering/ 301
