@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Inter+Tight:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Inter+Tight:wght@400;500;600&display=swap"></noscript>
   <link rel="stylesheet" href="/assets/flagship.css">
+  <link rel="stylesheet" href="/assets/store3d.css">
+  <script type="importmap">{"imports":{"three":"/assets/vendor/three/three.module.min.js"}}</script>
+  <script type="module" src="/assets/store3d.js"></script>
   <link rel="alternate" hreflang="zh-Hant" href="https://www.bigfame.co/projects/electronics-chain/">
   <link rel="alternate" hreflang="ja" href="https://www.bigfame.co/ja/projects/electronics-chain/">
   <link rel="alternate" hreflang="en" href="https://www.bigfame.co/en/projects/electronics-chain/">
@@ -104,8 +107,103 @@
         <figure class="cm-fig"><img src="/assets/images/case-3c-12-store-corner.webp" alt="店内の一角：ガラス天板の展示ケース、スチールラック、レジカウンター" loading="lazy"><figcaption><b>04</b><span>店内の一角：ガラス天板の展示ケース、スチールラック、レジカウンター</span></figcaption></figure>
       </div>
 
-      <!-- 3D viewer slot: filled by the 3D store showcase work (PR 50). Hidden until it has content. -->
-      <section class="cm-3d" id="case-3d" data-case-3d hidden><div class="wrap"></div></section>
+      <section class="cm-3d" id="case-3d" data-case-3d aria-labelledby="s3d-title"><div class="wrap">
+        <div class="s3d-head">
+          <div>
+            <div class="eyebrow">3D モジュール分解</div>
+            <h2 id="s3d-title">ぐるりと回して、キャビネットのつくりを見る</h2>
+            <p>当時の 3D 設計データから起こしたモデルです。ドラッグで回転、ピンチやホイールで拡大縮小。番号を押すと各キャビネットの素材とつくりを表示します。店舗サイズを切り替えると、同じモジュールで違う店をつくる様子が見られます。</p>
+          </div>
+        </div>
+
+        <div class="s3d-stage" data-s3d data-model="/assets/models/3c-modules.glb"
+             data-labels='{"loading":"読み込み中","error":"3D モデルを読み込めませんでした。ページを再読み込みしてください。","nowebgl":"このブラウザでは 3D を表示できません。下に各キャビネットの説明があります。","explode":"分解して見る","assemble":"組み立てる","count":"{n} モジュール"}'>
+          <img class="s3d-poster" src="/assets/images/case-3c-3d-poster.webp" alt="デジタル機器店のキャビネットの 3D モデル：ガラス展示ケース、メッシュ扉収納、コンセント付き台、棚、レジカウンター" width="1600" height="900" loading="lazy">
+          <div class="s3d-canvas" data-s3d-canvas></div>
+          <div class="s3d-hotspots" data-s3d-hotspots></div>
+          <div class="s3d-bar">
+            <div class="s3d-switch" role="group" aria-label="店舗サイズを切り替え">
+              <span class="s3d-switch-label">同じモジュール</span>
+              <button type="button" data-s3d-layout="s" aria-pressed="true">小型店</button>
+              <button type="button" data-s3d-layout="m" aria-pressed="false">中型店</button>
+              <button type="button" data-s3d-layout="l" aria-pressed="false">大型店</button>
+              <span class="s3d-count" data-s3d-count></span>
+            </div>
+            <div class="s3d-right">
+              <button type="button" class="s3d-pill s3d-reset" data-s3d-reset>全体に戻る</button>
+            </div>
+          </div>
+          <button type="button" class="s3d-pill s3d-start" data-s3d-start>3D モデルを開く（約 1.2 MB）</button>
+          <p class="s3d-status" data-s3d-status aria-live="polite"></p>
+          <p class="s3d-hint">ドラッグで回転 · ピンチで拡大 · 番号で詳細</p>
+          <aside class="s3d-card" data-s3d-card hidden aria-live="polite">
+            <button type="button" class="s3d-pill s3d-close" data-s3d-close aria-label="説明を閉じる">×</button>
+            <div data-s3d-card-body></div>
+            <button type="button" class="s3d-pill" data-s3d-explode hidden>分解して見る</button>
+          </aside>
+        </div>
+
+        <div class="s3d-specs">
+          <div class="s3d-spec-head" aria-hidden="true"><span>品目</span><span>素材</span><span>特長</span><span>改良の記録</span></div>
+          <article class="s3d-spec" id="s3d-glass_display" data-s3d-spec="glass_display">
+            <header class="s3d-spec-title"><span class="s3d-num">01</span><h3>ノート PC ガラス展示ケース</h3><p class="s3d-dim">W800 × D500 × H1100 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>合板にパイン突板、スチール部は黒マット塗装、上部に t8 mm ガラスケース。</dd></div>
+              <div><dt>特長</dt><dd>1 店舗目で一度に 11 台を発注。モジュールの中で最も数の多い品目です。</dd></div>
+              <div><dt>改良の記録</dt><dd>開店後に LED ライン照明を追加。2018 年に上部ガラスを突き付け仕上げにし、商品の出し入れで枠に当たらないようにしました。</dd></div>
+            </dl>
+          </article>
+          <article class="s3d-spec" id="s3d-mesh_storage" data-s3d-spec="mesh_storage">
+            <header class="s3d-spec-title"><span class="s3d-num">02</span><h3>黒メッシュ扉収納キャビネット</h3><p class="s3d-dim">W400 × D500 × H1100 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>合板にパイン突板、黒マット塗装のスチール枠メッシュ扉、棚板 2 枚付き。</dd></div>
+              <div><dt>特長</dt><dd>幅は W800 キャビネットの半分で、高さと奥行きは同じ。連結時の隙間を埋められます。</dd></div>
+              <div><dt>改良の記録</dt><dd>2018 年にスタッフと一緒に、扉を片開きにすることと錠の形式を見直しました。</dd></div>
+            </dl>
+          </article>
+          <article class="s3d-spec" id="s3d-powered_ws" data-s3d-spec="powered_ws">
+            <header class="s3d-spec-title"><span class="s3d-num">03</span><h3>コンセント付き展示キャビネット</h3><p class="s3d-dim">W800 × D500 × H1100 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>合板にパイン突板、スチール部は黒マット塗装。</dd></div>
+              <div><dt>特長</dt><dd>背板に 2 口コンセントを内蔵。キャビネットの上で充電や商品テストができます。</dd></div>
+              <div><dt>改良の記録</dt><dd>2018 年に天板を 1 枚追加してスライドレールを付け、背面に配線用の隙間を設けました。</dd></div>
+            </dl>
+          </article>
+          <article class="s3d-spec" id="s3d-work_bar" data-s3d-spec="work_bar">
+            <header class="s3d-spec-title"><span class="s3d-num">04</span><h3>体験テーブル</h3><p class="s3d-dim">W800 × D500 × H1100 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>合板にパイン突板の天板、無垢材の脚。</dd></div>
+              <div><dt>特長</dt><dd>キャビネットと同じ高さ 1100 mm で、横に並べて試用コーナーにできます。</dd></div>
+              <div><dt>改良の記録</dt><dd>2018 年、スタッフの使い方に合わせて天板の開口を広げ、配線用のふたを追加しました。</dd></div>
+            </dl>
+          </article>
+          <article class="s3d-spec" id="s3d-cashier" data-s3d-spec="cashier">
+            <header class="s3d-spec-title"><span class="s3d-num">05</span><h3>レジカウンター</h3><p class="s3d-dim">W2000 × D800 × H1100 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>天板は合板にパイン突板、下部の正面は木毛セメント板。</dd></div>
+              <div><dt>特長</dt><dd>引き出し 4 杯のうち 2 杯は施錠付き。背面にコンセント 2 口。</dd></div>
+              <div><dt>改良の記録</dt><dd>2018 年、靴で木毛セメント板を傷めないよう、正面にステンレスまたは同色突板の帯を追加。2020 年からは分解・組立できる 4 ユニット構成のカウンターに変更しました。</dd></div>
+            </dl>
+          </article>
+          <article class="s3d-spec" id="s3d-shelf" data-s3d-spec="shelf">
+            <header class="s3d-spec-title"><span class="s3d-num">06</span><h3>組立式スチールラック</h3><p class="s3d-dim">W900 × D600 × H2400 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>t2.0 mm スチール、黒マット塗装。9 mm 合板の棚板。</dd></div>
+              <div><dt>特長</dt><dd>当初 4 段で、開店後に各台 1 段ずつ追加しました。</dd></div>
+              <div><dt>改良の記録</dt><dd>2018 年に棚板を 18–20 mm に厚くしました。</dd></div>
+            </dl>
+          </article>
+          <article class="s3d-spec" id="s3d-wall_cabinet" data-s3d-spec="wall_cabinet">
+            <header class="s3d-spec-title"><span class="s3d-num">07</span><h3>壁面レンズ展示ケース</h3><p class="s3d-dim">W800 × D250 × H2400 mm</p></header>
+            <dl>
+              <div><dt>素材</dt><dd>パイン突板合板の背板、黒マット塗装のスチール、側面はメッシュ、3 面に t8 mm ガラス。</dd></div>
+              <div><dt>特長</dt><dd>始点ユニットと連結ユニットがあり、1 店舗目は始点 1 台に連結 3 台をつなげて壁一面にしました。上部に LED ライン照明を内蔵。</dd></div>
+              <div><dt>改良の記録</dt><dd>—</dd></div>
+            </dl>
+          </article>
+        </div>
+        <p class="s3d-note">資料：2017–2018 年の注文確認書、2018 年のプロジェクト振り返り記録、2020 年の納品受領書。3D モデルは 2017 年の 1 店舗目の設計データから起こしたもので、その後の納品分と細部が異なる場合があります。06 と 07 は注文寸法から描いた簡略モデルです。小型店・中型店・大型店は 2017–2022 年の数店舗の平面図を参考に同じモジュールで並べ直したもので、特定の店舗の実際の平面ではありません。</p>
+      </div></section>
 
       <div class="wrap">
         <div class="cm-pair is-rev" style="margin-top:clamp(48px,7vw,96px);"><figure class="cm-fig"><img src="/assets/images/case-3c-15-cash-counter.webp" alt="レジカウンター：木工の引き出し、側面のコンセント、下部のオープン収納" loading="lazy"><figcaption><b>05</b><span>レジカウンター：木工の引き出し、側面のコンセント、下部のオープン収納</span></figcaption></figure><figure class="cm-fig"><img src="/assets/images/case-3c-11-wall-glass-counter.webp" alt="同じモジュールを連結。左はコンセント付きテスト台と木工収納" loading="lazy"><figcaption><b>06</b><span>同じモジュールを連結。左はコンセント付きテスト台と木工収納</span></figcaption></figure></div>
