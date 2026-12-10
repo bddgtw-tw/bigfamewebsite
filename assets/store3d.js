@@ -1,55 +1,11 @@
-// 3D store diorama: the real fixture models from the 3C retail chain case,
-// shown as a cut-away miniature. Loaded only after the visitor asks for it.
+// 3D store viewer: a cut-away model of a store whose fixtures can be picked, read about and taken apart.
+// Each store is a config module (data-config on the stage) that supplies its fixtures, layouts and part labels.
+// Loaded only after the visitor asks for it.
 import * as THREE from 'three';
-import { GLTFLoader } from './vendor/three/GLTFLoader.js';
 import { OrbitControls } from './vendor/three/OrbitControls.js';
 import { RoomEnvironment } from './vendor/three/RoomEnvironment.js';
-import { MeshoptDecoder } from './vendor/three/meshopt_decoder.module.js';
-import { LAYOUTS, TYPE_OF } from './store3d-layouts.js';
 
-const ROOM = { h: 2.7, t: 0.1 };
-// Layouts (and the checks that keep fixtures inside the walls and apart) live in their own module.
-// Every id used by any layout becomes one instance; it slides between sizes and shrinks away when unused.
-const INSTANCES = [...new Set(Object.values(LAYOUTS).flatMap((L) => Object.keys(L.spots)))].map((id) => [id, TYPE_OF(id)]);
-
-// Which instance carries the numbered hotspot of each fixture type.
-const HOTSPOT_OF = { glass_display: 'g1', mesh_storage: 'm1', powered_ws: 'p1', work_bar: 'b1', cashier: 'c1', shelf: 's1', wall_cabinet: 'wc2' };
-
-// Exploded view: each named part group moves off in the order it would come apart.
-// [label, offset in the fixture's own metres (x right, y up, z front), step, axes whose sign comes from the group's _n/_p suffix]
-const EXPLODE = {
-  glass_display: {
-    hood: ['玻璃罩 t8 mm', [0, 0.5, 0], 0], top: ['檯面', [0, 0.28, 0], 1], door: ['玻璃門', [0, 0, 0.38], 1],
-    frame: ['門框', [0, 0, 0.2], 2], side: ['側板', [0.3, 0, 0], 2, 'x'], back: ['背板', [0, 0, -0.3], 2],
-    shelf: ['層板', [0, 0.02, 0.1], 3], caster: ['腳輪', [0, -0.14, 0], 3], base: ['底板', null, 4],
-  },
-  mesh_storage: {
-    top: ['頂板', [0, 0.3, 0], 0], door: ['鐵框網片門', [0, 0, 0.38], 1], side: ['側板', [0.22, 0, 0], 2, 'x'],
-    back: ['背板', [0, 0, -0.28], 2], shelf: ['層板（兩片）', [0, 0, 0.14], 3], caster: ['腳輪', [0, -0.14, 0], 3], base: ['底板', null, 4],
-  },
-  powered_ws: {
-    outlet: ['雙孔插座', [0, 0.36, -0.12], 0], chase: ['後方走線', [0, 0.18, -0.3], 0], top: ['檯面', [0, 0.18, 0], 1],
-    door: ['網門', [0, 0, 0.38], 1], frame: ['門框', [0, 0, 0.2], 2], side: ['側板', [0.3, 0, 0], 2, 'x'],
-    back: ['背板', [0, 0, -0.3], 2], caster: ['腳輪', [0, -0.14, 0], 3], base: ['底板', null, 4],
-  },
-  work_bar: {
-    top: ['桌面', [0, 0.32, 0], 0], apronx: ['牙板', [0.2, 0.14, 0], 1, 'x'], apronz: ['', [0, 0.14, 0.2], 1, 'z'],
-    leg: ['實木桌腳', [0.16, 0, 0.16], 2, 'xz'], strx: ['橫撐', [0.08, 0, 0], 3, 'x'], base: ['', null, 4],
-  },
-  cashier: {
-    top: ['檯面', [0, 0.5, 0], 0], drawer: ['抽屜', [0, 0.26, 0.4], 1], outlet: ['插座', [0, 0.26, 0.22], 1],
-    upper: ['上櫃', [0, 0.26, 0], 1], ext: ['延伸檯', [-0.4, 0, 0], 2], cement: ['木纖水泥板', [0, 0, -0.35], 2],
-    cementx: ['', [0.3, 0, 0], 2, 'x'], shelf: ['層板', [0, 0, 0.3], 3], base: ['下櫃', null, 4],
-  },
-  shelf: {
-    board: ['9 mm 合板層板', [0, 0, 0], 0], beam: ['橫樑', [0, 0, 0.16], 1, 'z'], post: ['t2.0 mm 鐵件立柱', [0.22, 0, 0.12], 2, 'xz'],
-  },
-  wall_cabinet: {
-    led: ['LED 條燈', [0, 0.3, 0.1], 0], door: ['玻璃門', [0, 0, 0.42], 0], gshelf: ['玻璃層板', [0, 0, 0.22], 1],
-    side: ['側框', [0.24, 0, 0], 2, 'x'], back: ['背板', [0, 0, -0.24], 2], frame: ['鐵框', null, 3],
-  },
-};
-function partGroup(name) {
+function defaultPartGroup(name) {
   const g = (name || '').split('~')[0];
   const m = g.match(/^(.*?)_([np]+)$/);
   return m ? { key: m[1], signs: m[2] } : { key: g, signs: '' };
@@ -107,56 +63,16 @@ function makeMaterials() {
   M.wallCap = std({ color: 0xd9d2c4, roughness: 0.95 });
   M.plinth = std({ color: 0xf8f6f1, roughness: 0.95 });
 }
-function materialKey(name) {
-  const n = (name || '').toLowerCase();
-  if (n.includes('glass')) return 'glass';
-  if (n.includes('black stained')) return 'darkVeneer';
-  if (n.includes('veneer') || n.includes('fir')) return 'pine';
-  if (n.includes('cement')) return 'cement';
-  if (n.includes('nickel')) return 'nickel';
-  if (n.includes('caster') || n.includes('brush')) return 'rubber';
-  if (n.includes('outlet')) return 'outlet';
-  return 'steel'; // charcoal frames, powder-coated steel, coated steel
-}
-
-/* ---------- procedural fixtures (built from the order's dimensions) ---------- */
+/* ---------- helpers shared with the store configs ---------- */
 function box(w, h, d, key, x, y, z) {
   const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), M[key]);
   m.userData.mkey = key;
   m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; return m;
 }
 function named(m, n) { m.name = n; return m; }
-function buildShelf() {
-  // W900 x D600 x H2400, black steel uprights, five 9 mm plywood shelves
-  const g = new THREE.Group(), W = 0.9, D = 0.6, H = 2.4, p = 0.035;
-  for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
-    g.add(named(box(p, H, p, 'steel', sx * (W / 2 - p / 2), H / 2, sz * (D / 2 - p / 2)), `post_${sx < 0 ? 'n' : 'p'}${sz < 0 ? 'n' : 'p'}~steel`));
-  }
-  [0.12, 0.62, 1.12, 1.62, 2.12].forEach((y) => {
-    g.add(named(box(W, 0.009, D, 'pine', 0, y + 0.03, 0), 'board~pine'));
-    g.add(named(box(W, 0.03, 0.02, 'steel', 0, y + 0.015, D / 2 - 0.01), 'beam_p~steel'));
-    g.add(named(box(W, 0.03, 0.02, 'steel', 0, y + 0.015, -D / 2 + 0.01), 'beam_n~steel'));
-  });
-  return g;
-}
-function buildWallCabinet() {
-  // W800 x D250 x H2400, black frame, wood back, glass doors and shelves, LED strip on top
-  const g = new THREE.Group(), W = 0.8, D = 0.25, H = 2.4, f = 0.03;
-  g.add(named(box(W, H, 0.012, 'pine', 0, H / 2, -D / 2 + 0.006), 'back~pine'));
-  for (const sx of [-1, 1]) g.add(named(box(f, H, D, 'steel', sx * (W / 2 - f / 2), H / 2, 0), `side_${sx < 0 ? 'n' : 'p'}~steel`));
-  g.add(named(box(W, f, D, 'steel', 0, H - f / 2, 0), 'frame~steel'));
-  g.add(named(box(W, 0.1, D, 'steel', 0, 0.05, 0), 'frame~steel'));
-  [0.78, 1.58].forEach((y) => g.add(named(box(W, f, D, 'steel', 0, y, 0), 'frame~steel')));
-  [0.4, 1.18, 1.98].forEach((y) => g.add(named(box(W - 2 * f, 0.008, D - 0.04, 'glass', 0, y, 0), 'gshelf~glass')));
-  g.add(named(box(W - 0.1, 0.012, 0.02, 'led', 0, H - f - 0.01, 0.06), 'led~led'));
-  g.add(named(box(f * 0.6, H - 0.1, f, 'steel', 0, H / 2 + 0.05, D / 2 - f / 2), 'door~steel'));
-  const glass = named(box(W - 2 * f, H - 0.13, 0.008, 'glass', 0, H / 2 + 0.035, D / 2 - 0.004), 'door~glass');
-  glass.castShadow = false; g.add(glass);
-  return g;
-}
 
 /* ---------- room (unit boxes, resized for each store size) ---------- */
-function buildRoom(scene) {
+function buildRoom(scene, ROOM) {
   const room = new THREE.Group();
   const floor = box(1, 0.12, 1, 'floor', 0, -0.06, 0);
   room.add(floor);
@@ -180,7 +96,14 @@ function buildRoom(scene) {
 }
 
 /* ---------- main ---------- */
+let partGroup;
 export async function start(stage) {
+  const C = await import(stage.dataset.config || './store3d-3c.js');
+  const { ROOM, LAYOUTS, HOTSPOT_OF, EXPLODE } = C;
+  const SPEC_OF = C.SPEC_OF || {};
+  const DEFAULT = C.DEFAULT || Object.keys(LAYOUTS)[0];
+  const INSTANCES = [...new Set(Object.values(LAYOUTS).flatMap((L) => Object.keys(L.spots)))].map((id) => [id, C.TYPE_OF(id)]);
+  partGroup = C.partGroup || defaultPartGroup;
   const canvasWrap = stage.querySelector('[data-s3d-canvas]');
   const status = stage.querySelector('[data-s3d-status]');
   const card = stage.querySelector('[data-s3d-card]');
@@ -190,6 +113,7 @@ export async function start(stage) {
   const labels = JSON.parse(stage.dataset.labels || '{}');
 
   makeMaterials();
+  if (C.materials) C.materials(M, std, grainPatch);
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, small ? 1.5 : 2));
   renderer.shadowMap.enabled = true;
@@ -205,12 +129,12 @@ export async function start(stage) {
 
   const camera = new THREE.PerspectiveCamera(small ? 34 : 28, 1, 0.1, 60);
   // overview camera, scaled to the size of the store on show
-  const HOME0 = new THREE.Vector3(7.6, 6.9, 9.0);
-  const HOME = { pos: HOME0.clone(), target: new THREE.Vector3(0, 0.55, 0) };
+  const HOME0 = C.HOME0 ? new THREE.Vector3(...C.HOME0) : new THREE.Vector3(7.6, 6.9, 9.0);
+  const HOME = { pos: HOME0.clone(), target: new THREE.Vector3(0, C.TARGET_Y ?? 0.55, 0) };
   // one camera distance for every size (framed for the biggest), so a small store really looks small
-  const FRAME = Math.max(...Object.values(LAYOUTS).map((L) => Math.max(L.w / 4.8, L.d / 3.6))) * 0.9;
+  const FRAME = C.FRAME || Math.max(...Object.values(LAYOUTS).map((L) => Math.max(L.w / 4.8, L.d / 3.6))) * 0.9;
   function setHome() { HOME.pos.copy(HOME0).multiplyScalar(FRAME); if (TOP) HOME.pos.set(0, 30, 0.001); }
-  setHome(LAYOUTS.s);
+  setHome();
   camera.position.copy(HOME.pos);
 
   const hemi = new THREE.HemisphereLight(0xfffaf0, 0xb8ae9e, 1.35);
@@ -224,8 +148,8 @@ export async function start(stage) {
   sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02; sun.shadow.radius = 7;
   scene.add(sun);
 
-  const { walls, room, setSize } = buildRoom(scene);
-  const roomSize = { w: LAYOUTS.s.w, d: LAYOUTS.s.d };
+  const { walls, room, setSize } = buildRoom(scene, ROOM);
+  const roomSize = { w: LAYOUTS[DEFAULT].w, d: LAYOUTS[DEFAULT].d };
   setSize(roomSize.w, roomSize.d);
 
   const controls = new OrbitControls(camera, renderer.domElement);
@@ -237,24 +161,16 @@ export async function start(stage) {
   controls.minPolarAngle = 0.15; controls.maxPolarAngle = 1.36;
   controls.autoRotate = !reduceMotion; controls.autoRotateSpeed = 0.18;
   // ?top: a straight-down plan view (used to check the layouts)
-  if (TOP) { controls.autoRotate = false; controls.minPolarAngle = 0; }
+  // stores with fixtures on facing walls are viewed from the shop window side only
+  if (C.AZIMUTH) { controls.minAzimuthAngle = -C.AZIMUTH; controls.maxAzimuthAngle = C.AZIMUTH; controls.autoRotate = false; }
+  if (TOP) { controls.autoRotate = false; controls.minPolarAngle = 0; controls.minAzimuthAngle = -Infinity; controls.maxAzimuthAngle = Infinity; }
 
-  // load the real fixture models
-  const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  const gltf = await new Promise((res, rej) => loader.load(stage.dataset.model, res, (e) => {
-    if (e.total) status.textContent = (labels.loading || 'Loading') + ' ' + Math.round((e.loaded / e.total) * 100) + '%';
-  }, rej));
-  const proto = {};
-  gltf.scene.traverse((o) => {
-    if (o.isMesh) { o.userData.mkey = materialKey(o.material.name); o.material = M[o.userData.mkey]; o.castShadow = o.userData.mkey !== 'glass'; o.receiveShadow = true; }
-  });
-  gltf.scene.children.forEach((c) => { proto[c.name] = c; });
-  proto.shelf = buildShelf();
-  proto.wall_cabinet = buildWallCabinet();
+  // the store's fixtures: real models and/or procedural ones built from the drawings
+  const proto = await C.build({ THREE, M, box, named, stage, status, labels });
 
   const pieces = {};
   for (const [id, type] of INSTANCES) {
-    const node = proto[type].clone(true);
+    const node = ((proto.byId && proto.byId[id]) || proto[type]).clone(true);
     const holder = new THREE.Group();
     holder.add(node);
     holder.userData = { id, type };
@@ -326,7 +242,7 @@ export async function start(stage) {
   });
 
   // moves: one at a time per fixture, so a new move replaces an unfinished one
-  let current = 'line';
+  let current = DEFAULT;
   let exploded = null;
   let isolated = null;
   const anim = [];
@@ -346,7 +262,7 @@ export async function start(stage) {
   // store sizes: the room resizes, unused modules shrink away, the rest slide to their places
   const countEl = stage.querySelector('[data-s3d-count]');
   const holderOf = (id) => pieces[id];
-  function spotOf(id) { const sp = LAYOUTS[current].spots[id]; return sp ? { x: sp[0], y: 0, z: sp[1], r: sp[2], s: 1 } : null; }
+  function spotOf(id) { const sp = LAYOUTS[current].spots[id]; return sp ? { x: sp[0], y: sp[3] || 0, z: sp[1], r: sp[2], s: 1 } : null; }
   function applyLayout(name, instant) {
     closeCard();
     current = name;
@@ -357,8 +273,8 @@ export async function start(stage) {
     if (instant || reduceMotion) { roomSize.w = L.w; roomSize.d = L.d; setSize(L.w, L.d); }
     else anim.push({ room: true, from: { ...roomSize }, to: { w: L.w, d: L.d }, t0: performance.now(), dur: 900 });
     Object.entries(pieces).forEach(([id, h], i) => {
-      const to = spotOf(id) || { x: h.position.x, y: 0, z: h.position.z, r: h.rotation.y, s: 0.001 };
-      if (instant) { h.position.set(to.x, 0, to.z); h.rotation.y = to.r; h.scale.setScalar(to.s); return; }
+      const to = spotOf(id) || { x: h.position.x, y: h.position.y, z: h.position.z, r: h.rotation.y, s: 0.001 };
+      if (instant) { h.position.set(to.x, to.y, to.z); h.rotation.y = to.r; h.scale.setScalar(to.s); return; }
       move(h, to, i * 30);
     });
   }
@@ -379,7 +295,7 @@ export async function start(stage) {
     const pos = HOME.target.clone().add(dir.multiplyScalar(flat)).setY(HOME.pos.y);
     flyTo(pos, HOME.target.clone());
   }
-  applyLayout('s', true);
+  applyLayout(DEFAULT, true);
 
   // exploded view: named part groups come off in order, each with a label
   const tagLayer = document.createElement('div');
@@ -468,6 +384,7 @@ export async function start(stage) {
   function focusType(type) {
     const holder = pieces[HOTSPOT_OF[type]];
     const spec = document.querySelector(`[data-s3d-spec="${type}"]`);
+    if (spec && !spec.innerHTML.trim()) return;
     if (!holder || !spec) return;
     isolate(holder);
     card.querySelector('[data-s3d-card-body]').innerHTML = spec.innerHTML;
@@ -503,7 +420,7 @@ export async function start(stage) {
     ray.setFromCamera(ptr, camera);
     const targets = isolated ? [isolated] : Object.values(pieces);
     const hit = ray.intersectObjects(targets, true).find((h) => h.object.userData.mkey !== 'glass');
-    if (hit && hit.object.userData.holder && !isolated) focusType(hit.object.userData.holder.userData.type);
+    if (hit && hit.object.userData.holder && !isolated) { const t = hit.object.userData.holder.userData.type; focusType(SPEC_OF[t] || t); }
   });
 
   // sizing; while the card is open the picked fixture sits in the free part of the stage
