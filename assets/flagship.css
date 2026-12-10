@@ -2007,3 +2007,50 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
   .cm-site-grid { grid-template-columns: 1fr 1fr; }
   .cm-quote blockquote { margin: 0; }
 }
+
+/* ==========================================================================
+   Spec card (same format as the 3D info card): serif title, wood-tone
+   dimension line, thin-ruled label/value rows, black pill button only.
+   ========================================================================== */
+.spec-card { background: transparent; padding: 0; }
+.sc-title { font-family: var(--serif); font-weight: 500; font-size: clamp(22px, 2.1vw, 28px); line-height: 1.35; margin: 0 0 4px; }
+.sc-dim { font-size: 13.5px; color: var(--bronze); margin: 0 0 22px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.sc-rows { margin: 0; border-top: 1px solid var(--ink); }
+.sc-rows > div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.sc-rows dt { font-size: 13px; line-height: 1.8; letter-spacing: .06em; color: var(--ink); }
+.sc-rows dd { margin: 0; font-size: 15px; line-height: 1.85; color: var(--muted); }
+.sc-rows dd p { margin: 0; }
+.sc-rows dd p + p { margin-top: 8px; }
+.sc-note { margin: 16px 0 0; font-size: 13px; line-height: 1.75; color: var(--muted); }
+.sc-actions { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-top: 24px; }
+.sc-pill { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 14.5px; font-weight: 600; line-height: 1; }
+.sc-pill:hover { background: #000; }
+.sc-link { font-size: 14px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 680px) { .sc-rows > div { grid-template-columns: 5.5em minmax(0, 1fr); gap: 12px; } }
+
+/* ==========================================================================
+   Case study additions for the hotel rooms page: solo figure, furniture
+   grid (products on a studio background), material chapter, closing card.
+   ========================================================================== */
+.cm-solo { margin-top: clamp(32px, 5vw, 64px); margin-bottom: clamp(32px, 5vw, 64px); }
+.cm-hotel .cm-pair + .cm-pair { margin-top: clamp(32px, 5vw, 64px); }
+.cm-sub { font-family: var(--mono); font-weight: 400; font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--subtle); margin: 0 0 14px; }
+.cm-prods { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px) clamp(16px, 2.4vw, 32px); }
+.cm-prod { grid-column: span 2; }
+.cm-prod:nth-child(4), .cm-prod:nth-child(5) { grid-column: span 3; }
+.cm-prod .cm-fig img { aspect-ratio: 4 / 3; object-fit: cover; background: #e9e4dc; }
+.cm-prod-text { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: baseline; padding-top: 12px; }
+.cm-prod-text b { font-family: var(--mono); font-weight: 400; font-size: 11.5px; letter-spacing: 0.12em; color: var(--bronze); }
+.cm-prod-text h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(18px, 1.6vw, 21px); margin: 0; }
+.cm-prod-text p { grid-column: 2; margin: 4px 0 0; font-size: 14.5px; line-height: 1.75; color: var(--muted); }
+.cm-hotel .cm-site { border-top: 0; padding-top: 0; }
+.cm-ask { max-width: 640px; padding-bottom: clamp(56px, 8vw, 96px); }
+.cm-ask .sc-rows a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1100px) {
+  .cm-prods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cm-prod, .cm-prod:nth-child(4), .cm-prod:nth-child(5) { grid-column: auto; }
+  .cm-prod:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .cm-prods { grid-template-columns: 1fr; }
+}
