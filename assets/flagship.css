@@ -1983,3 +1983,4 @@ html[lang="ja"] .st-n, html[lang="ja"] .st-code { font-family: "Inter Tight", va
   .st-trust { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 560px) { .st-steps { grid-template-columns: 1fr; } .st-hero h1 { font-size: 30px; } }
+.st-trust strong.st-txt { font-size: clamp(20px, 2vw, 28px); padding-top: 0.35em; }
