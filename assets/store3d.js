@@ -59,6 +59,30 @@ const TOP = new URLSearchParams(location.search).has('top');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const small = window.matchMedia('(max-width: 760px)').matches;
 
+// Part labels are written in Chinese above; the Japanese and English pages show these instead.
+const LANG = (document.documentElement.lang || 'zh').slice(0, 2);
+const PART_I18N = {
+  ja: {
+    '玻璃罩 t8 mm': 'ガラスケース t8 mm', '檯面': '天板', '玻璃門': 'ガラス扉', '門框': '扉枠', '側板': '側板', '背板': '背板',
+    '層板': '棚板', '腳輪': 'キャスター', '底板': '底板', '頂板': '天板', '鐵框網片門': 'スチール枠メッシュ扉',
+    '層板（兩片）': '棚板（2 枚）', '雙孔插座': '2 口コンセント', '後方走線': '背面配線', '網門': 'メッシュ扉',
+    '桌面': '天板', '牙板': '幕板', '實木桌腳': '無垢材の脚', '橫撐': '貫', '抽屜': '引き出し', '插座': 'コンセント',
+    '上櫃': '上部キャビネット', '延伸檯': '延長天板', '木纖水泥板': '木毛セメント板', '下櫃': '下部キャビネット',
+    '9 mm 合板層板': '9 mm 合板棚板', '橫樑': '横梁', 't2.0 mm 鐵件立柱': 't2.0 mm スチール支柱',
+    'LED 條燈': 'LED ライン照明', '玻璃層板': 'ガラス棚板', '側框': '側面フレーム', '鐵框': 'スチールフレーム',
+  },
+  en: {
+    '玻璃罩 t8 mm': 't8 mm glass case', '檯面': 'Top', '玻璃門': 'Glass door', '門框': 'Door frame', '側板': 'Side panel', '背板': 'Back panel',
+    '層板': 'Shelf', '腳輪': 'Casters', '底板': 'Base', '頂板': 'Top', '鐵框網片門': 'Steel-framed mesh door',
+    '層板（兩片）': 'Shelves (2)', '雙孔插座': 'Twin outlet', '後方走線': 'Rear cable run', '網門': 'Mesh door',
+    '桌面': 'Top', '牙板': 'Apron', '實木桌腳': 'Solid timber legs', '橫撐': 'Stretcher', '抽屜': 'Drawers', '插座': 'Outlets',
+    '上櫃': 'Upper unit', '延伸檯': 'Extension top', '木纖水泥板': 'Wood-wool cement board', '下櫃': 'Base unit',
+    '9 mm 合板層板': '9 mm plywood shelf', '橫樑': 'Beam', 't2.0 mm 鐵件立柱': 't2.0 mm steel post',
+    'LED 條燈': 'LED strip', '玻璃層板': 'Glass shelf', '側框': 'Side frame', '鐵框': 'Steel frame',
+  },
+};
+const tr = (t) => (PART_I18N[LANG] && PART_I18N[LANG][t]) || t;
+
 /* ---------- materials ---------- */
 function grainPatch(mat, kind) {
   mat.onBeforeCompile = (sh) => {
@@ -421,7 +445,7 @@ export async function start(stage) {
         if (!e || !e[0] || seen.has(e[0])) return;
         seen.add(e[0]);
         const el = document.createElement('span');
-        el.className = 's3d-tag'; el.textContent = e[0];
+        el.className = 's3d-tag'; el.textContent = tr(e[0]);
         tagLayer.appendChild(el);
         tags.push({ el, meshes: parts.filter((q) => table[q.userData.part] && table[q.userData.part][0] === e[0]), born: performance.now() + 650 + e[2] * 110 });
       });
