@@ -1948,3 +1948,10 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
 .shop-shot figcaption { font-size: 14px; color: var(--muted); padding-top: 10px; }
 @media (max-width: 1080px) { .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 680px) { .shop-grid { gap: 14px; } }
+
+/* Facts page */
+.facts-list { margin: 12px 0 0; border-top: 1px solid var(--line); }
+.facts-list > div { display: grid; grid-template-columns: 220px 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.facts-list dt { font-weight: 600; color: var(--muted); font-size: 14px; }
+.facts-list dd { margin: 0; }
+@media (max-width: 680px) { .facts-list > div { grid-template-columns: 1fr; gap: 4px; } }
