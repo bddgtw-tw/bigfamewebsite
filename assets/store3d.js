@@ -213,6 +213,15 @@ export async function start(stage) {
   const specs = document.querySelectorAll('[data-s3d-spec]');
   const labels = JSON.parse(stage.dataset.labels || '{}');
 
+  // phone drawer handle and the tap-a-part hint (styled only on small screens)
+  const grab = document.createElement('button');
+  grab.type = 'button'; grab.className = 's3d-grab';
+  grab.setAttribute('aria-label', labels.more || 'More');
+  card.prepend(grab);
+  const tapHint = document.createElement('p');
+  tapHint.className = 's3d-taphint'; tapHint.textContent = labels.tapPart || '';
+  card.querySelector('[data-s3d-explode]').after(tapHint);
+
   makeMaterials();
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, small ? 1.5 : 2));
@@ -474,7 +483,7 @@ export async function start(stage) {
     // frame it from the same side, a little above, close enough to read the detail
     const c = new THREE.Vector3(0, 0.04 + local.y / 2, 0);
     const fit = Math.max(local.y, Math.hypot(local.x, local.z)) * 1.15;
-    const dist = fit / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))) * (small ? 2.5 : 1.5);
+    const dist = fit / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))) * (small ? 1.9 : 1.5);
     const dir = new THREE.Vector3(Math.sin(az), 0, Math.cos(az)).multiplyScalar(Math.cos(0.38)).add(UP.clone().multiplyScalar(Math.sin(0.38)));
     flyTo(c.clone().add(dir.multiplyScalar(dist)), c, 1100);
   }
@@ -498,21 +507,51 @@ export async function start(stage) {
     const ex = card.querySelector('[data-s3d-explode]');
     ex.hidden = false;
     ex.textContent = exploded === holder ? labels.assemble : labels.explode;
+    card.classList.toggle('is-apart', exploded === holder);
     ex.onclick = () => {
       const on = exploded !== holder;
       setExplode(holder, on);
       ex.textContent = on ? labels.assemble : labels.explode;
+      card.classList.toggle('is-apart', on);
+      if (small) updatePeek();
+      const STEP = small ? 1.6 : 1.4;
       // step back (or in again) so the spread parts stay in frame
       const t = controls.target.clone().setY(on ? controls.target.y + 0.25 : controls.target.y - 0.25);
-      flyTo(t.clone().add(camera.position.clone().sub(controls.target).multiplyScalar(on ? 1.4 : 1 / 1.4)), t, 800);
+      flyTo(t.clone().add(camera.position.clone().sub(controls.target).multiplyScalar(on ? STEP : 1 / STEP)), t, 800);
     };
     card.hidden = false;
     stage.classList.add('has-card');
+    if (small) {
+      // phones: the card starts as a low drawer showing the name, size and the take-apart button
+      setDrawer(false);
+      requestAnimationFrame(() => {
+        updatePeek();
+        const r = stage.getBoundingClientRect();
+        if (r.top < 0 || r.bottom > window.innerHeight) stage.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      });
+    }
   }
   function closeCard() {
     release();
+    setDrawer(false);
+    card.classList.remove('is-apart');
     card.hidden = true; stage.classList.remove('has-card');
   }
+  // phone drawer: tap the handle or the title to pull the full spec up, tap again to lower it
+  // how much of the lowered drawer shows: down to the take-apart button, or the hint under it
+  function updatePeek() {
+    const last = card.classList.contains('is-apart') ? tapHint : card.querySelector('[data-s3d-explode]');
+    card.style.setProperty('--peek', Math.ceil(last.offsetTop + last.offsetHeight + 16) + 'px');
+    frame();
+  }
+  function setDrawer(open) {
+    card.classList.toggle('is-open', open);
+    grab.setAttribute('aria-expanded', String(open));
+    if (!open) card.scrollTop = 0;
+  }
+  grab.addEventListener('click', () => setDrawer(!card.classList.contains('is-open')));
+  card.addEventListener('click', (e) => { if (small && e.target.closest('.s3d-spec-title')) setDrawer(!card.classList.contains('is-open')); });
+  card.addEventListener('transitionend', () => frame());
   card.querySelector('[data-s3d-close]').addEventListener('click', () => { closeCard(); goHome(); });
   stage.querySelector('[data-s3d-reset]').addEventListener('click', () => { closeCard(); flyTo(HOME.pos.clone(), HOME.target.clone()); });
 
@@ -526,8 +565,16 @@ export async function start(stage) {
     ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
     ray.setFromCamera(ptr, camera);
     const targets = isolated ? [isolated] : Object.values(pieces);
-    const hit = ray.intersectObjects(targets, true).find((h) => h.object.userData.mkey !== 'glass');
+    const hits = ray.intersectObjects(targets, true);
+    const hit = hits.find((h) => h.object.userData.mkey !== 'glass');
     if (hit && hit.object.userData.holder && !isolated) focusType(hit.object.userData.holder.userData.type);
+    // phones show part names one at a time: tap a part of the spread to name it
+    if (small && exploded && isolated) {
+      const any = hits.find((h) => tags.some((t) => t.meshes.includes(h.object)));
+      tags.forEach((t) => t.el.classList.remove('is-pick'));
+      const t = any && tags.find((q) => q.meshes.includes(any.object));
+      if (t) { t.el.classList.add('is-pick'); clearTimeout(t.timer); t.timer = setTimeout(() => t.el.classList.remove('is-pick'), 2600); }
+    }
   });
 
   // sizing; while the card is open the picked fixture sits in the free part of the stage
@@ -539,7 +586,7 @@ export async function start(stage) {
       const cardRect = card.getBoundingClientRect();
       const side = !small;
       const dx = side ? (cardRect.width + 16) / 2 * shift : 0;
-      const dy = side ? 0 : (cardRect.height / 2) * shift;
+      const dy = side ? 0 : (Math.max(0, canvasWrap.getBoundingClientRect().bottom - cardRect.top) / 2) * shift;
       camera.setViewOffset(w, h, dx, dy, w, h);
     } else camera.clearViewOffset();
     camera.updateProjectionMatrix();
