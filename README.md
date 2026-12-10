@@ -12,7 +12,9 @@ Static site served by Cloudflare Pages. A push to `main` goes live.
 
 ## How the pages are made
 
-The HTML here is generated. The generator (`build.mjs`, `data/template-slots.json`, `data/catalog-i18n.json`, `data/site-i18n.json`) lives in the company Drive under `Website_Big_Fame/prototype_flagship`. Edit the data there, run `node build.mjs`, and copy the output folders into this repo through a pull request. Untranslated strings are listed in `data/i18n-missing.json` after each build.
+**The HTML in this repo is the source of truth** (decided 2026-12-10). Edit the HTML files here directly, through a pull request.
+
+The old generator (`build.mjs` and its `data/*.json`, in the company Drive under `Website_Big_Fame/prototype_flagship`) is out of date: it has no company pages, no structured data, no Japanese typefaces and different titles. Do not run it and copy its output here, or it will undo those pages.
 
 The inquiry form posts to Web3Forms, which emails the inbox registered to the access key in `inquiry/index.html`.
 
@@ -20,4 +22,4 @@ The inquiry form posts to Web3Forms, which emails the inbox registered to the ac
 
 ## Type system
 
-Each language sets its own typefaces in `assets/flagship.css` (`html[lang="ja"]` and `html[lang="en"]` blocks at the end of the file). Japanese pages load Shippori Mincho B1 and Zen Kaku Gothic New from Google Fonts. Text sizes are limited to 13, 14, 16, 18 and 20px. When the generator is updated, copy these CSS changes and the Japanese font link into it, or the next build will undo them.
+Each language sets its own typefaces in `assets/flagship.css` (`html[lang="ja"]` and `html[lang="en"]` blocks at the end of the file). Japanese pages load Shippori Mincho B1 and Zen Kaku Gothic New from Google Fonts. Text sizes are limited to 13, 14, 16, 18 and 20px.
