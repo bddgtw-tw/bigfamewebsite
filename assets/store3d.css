@@ -124,3 +124,26 @@
 }
 .s3d-tag.is-on { opacity: 1; }
 @media (max-width: 760px) { .s3d-count { display: none; } .s3d-tag { font-size: 11px; padding: 2px 6px; } }
+
+/* phones: the card is a drawer. Lowered, it shows the name, size and the take-apart button;
+   tap the handle or the name to pull the full spec up. Part names show one at a time, on tap. */
+.s3d-grab, .s3d-taphint { display: none; }
+@media (max-width: 760px) {
+  .s3d-card { display: flex; flex-direction: column; max-height: 72%; overflow: hidden; padding-top: 22px;
+    transform: translateY(calc(100% - var(--peek, 150px))); transition: transform .35s ease; animation: none; }
+  .s3d-card.is-open { transform: none; overflow-y: auto; }
+  .s3d-card::before { display: none; }
+  .s3d-card [data-s3d-card-body] { display: contents; }
+  .s3d-card .s3d-spec-title { order: 1; margin-bottom: 12px; cursor: pointer; }
+  .s3d-card [data-s3d-explode] { order: 2; align-self: flex-start; }
+  .s3d-card .s3d-taphint { order: 3; }
+  .s3d-card dl { order: 4; margin-top: 18px; }
+  .s3d-grab { display: block; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 72px; height: 22px; border: 0; background: transparent; cursor: pointer; padding: 0; }
+  .s3d-grab::after { content: ""; display: block; width: 36px; height: 4px; border-radius: 4px; background: var(--line-strong); margin: 9px auto 0; }
+  .s3d-card.is-apart .s3d-taphint { display: block; margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+  .s3d-tag.is-on { opacity: 0; }
+  .s3d-tag.is-on.is-pick { opacity: 1; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { .s3d-card { transition: none; } }
+/* phones: while a fixture is open the store-size switch steps aside, so the top bar stays on one line */
+@media (max-width: 760px) { .s3d-stage.has-card .s3d-switch { visibility: hidden; } }
