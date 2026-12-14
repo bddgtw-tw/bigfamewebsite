@@ -2054,3 +2054,23 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
 @media (max-width: 600px) {
   .cm-prods { grid-template-columns: 1fr; }
 }
+
+/* Mobile fixed inquiry bar (homepage) */
+.mobile-cta-bar { display: none; }
+@media (max-width: 760px) {
+  .mobile-cta-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 8px;
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 50;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(241, 239, 234, 0.96);
+    border-top: 1px solid var(--line);
+    backdrop-filter: blur(6px);
+  }
+  .mobile-cta-bar .btn { padding: 10px 12px; min-height: 44px; }
+  body:has(.mobile-cta-bar) { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+}
+@media print { .mobile-cta-bar { display: none !important; } }
