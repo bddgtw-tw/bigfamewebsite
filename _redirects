@@ -1,3 +1,31 @@
+# Short links for the 2026 Christmas cards (12 Western mails, A/B test of 3 card designs).
+# /go/ny27-NNN -> English home with UTM; utm_content = mail code-card code. 302 so targets can change later.
+# 004-006 are intentionally unused.
+/go/ny27-001 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W1-c2 302
+/go/ny27-001/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W1-c2 302
+/go/ny27-002 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W2-c1 302
+/go/ny27-002/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W2-c1 302
+/go/ny27-003 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W3-c2 302
+/go/ny27-003/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W3-c2 302
+/go/ny27-007 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W4-c3 302
+/go/ny27-007/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W4-c3 302
+/go/ny27-008 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W5-c3 302
+/go/ny27-008/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W5-c3 302
+/go/ny27-009 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W6-c3 302
+/go/ny27-009/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W6-c3 302
+/go/ny27-010 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W7-c2 302
+/go/ny27-010/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W7-c2 302
+/go/ny27-011 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W8-c3 302
+/go/ny27-011/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W8-c3 302
+/go/ny27-012 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W9-c1 302
+/go/ny27-012/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W9-c1 302
+/go/ny27-013 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W10-c1 302
+/go/ny27-013/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W10-c1 302
+/go/ny27-014 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W11-c2 302
+/go/ny27-014/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W11-c2 302
+/go/ny27-015 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W12-c1 302
+/go/ny27-015/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W12-c1 302
+
 # Old site (/tw /jp /en, 2026-10) -> new site (/ /ja/ /en/), 2026-12
 # Cloudflare Pages: first match wins.
 
