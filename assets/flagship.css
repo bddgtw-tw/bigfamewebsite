@@ -2083,3 +2083,6 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
 .home-faq-item p { margin: 0; line-height: 1.8; color: var(--muted); max-width: 62ch; }
 .home-faq-item a { text-decoration: underline; }
 @media (max-width: 760px) { .home-faq { grid-template-columns: 1fr; gap: 24px; } }
+
+/* About: client summary paragraph (replaces per-client list) */
+.about-clients-text { margin: 0; padding-top: 16px; border-top: 1px solid var(--ink); color: var(--muted); font-size: 16px; line-height: 1.8; max-width: 62ch; }
