@@ -2074,3 +2074,12 @@ html[lang="ja"] .hotspot-stage.is-zoomed .hz-reset { opacity: 1; pointer-events:
   body:has(.mobile-cta-bar) { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
 }
 @media print { .mobile-cta-bar { display: none !important; } }
+
+/* Home: category line under H1, FAQ block, intrinsic image size */
+:where(img[width][height]) { height: auto; }
+.hero-category { margin: 0 0 16px; font-size: 15px; line-height: 1.7; font-weight: 600; color: var(--ink); max-width: 60ch; }
+.home-faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 8px; }
+.home-faq-item h3 { font-size: 18px; line-height: 1.5; margin: 0 0 8px; }
+.home-faq-item p { margin: 0; line-height: 1.8; color: var(--muted); max-width: 62ch; }
+.home-faq-item a { text-decoration: underline; }
+@media (max-width: 760px) { .home-faq { grid-template-columns: 1fr; gap: 24px; } }
