@@ -1,0 +1,16 @@
+/* Guides section (article pages and index). Loaded only by /guides/ pages. */
+.guide-title { max-width: 22em; }
+.guide-body { max-width: 760px; }
+.guide-body h2 { margin: 44px 0 12px; }
+.guide-body h2:first-child { margin-top: 0; }
+.guide-body p, .guide-body li { line-height: 1.9; }
+.guide-body p { margin: 0 0 16px; }
+.guide-body ul { margin: 0 0 16px; padding-left: 1.3em; }
+.guide-body li { margin-bottom: 6px; }
+.guide-body p a, .guide-body li a { text-decoration: underline; }
+.guide-related { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.guide-related a { text-decoration: none; }
+.guide-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 48px; }
+.guide-card h2 { font-size: 20px; line-height: 1.5; margin: 0 0 10px; }
+.guide-card p { margin: 0 0 14px; line-height: 1.8; color: var(--muted); }
+@media (max-width: 760px) { .guide-list { grid-template-columns: 1fr; gap: 32px; } }
