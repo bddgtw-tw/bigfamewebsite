@@ -23,6 +23,7 @@ Key facts (same as https://www.bigfame.co/en/facts/):
 - [Company](https://www.bigfame.co/en/about/): history, track record by country and industry, process
 - [Store types](https://www.bigfame.co/en/sectors/): apparel and footwear, eyewear, hotel rooms, food and bars, electronics
 - [Sourcing & making](https://www.bigfame.co/en/engineering/): Taiwan and Malaysia/Singapore network, sampling, test assembly, KD delivery
+- [Mass production & shipping](https://www.bigfame.co/en/mass-production/): reorders to multi-store production, shipping schedule, 40HQ / 20FT / LCL
 - [Systems & parts catalog](https://www.bigfame.co/en/catalog/): slotted wall uprights, crossbars, pegboard hooks, racks, counters
 - [Projects](https://www.bigfame.co/en/projects/): anonymous project examples
 - [Inquiry](https://www.bigfame.co/en/inquiry/): one form for whole stores, custom pieces and replacement parts
@@ -39,6 +40,7 @@ Key facts (same as https://www.bigfame.co/en/facts/):
 
 - [重點事實](https://www.bigfame.co/facts/)
 - [公司概要](https://www.bigfame.co/about/)
+- [量產與出貨](https://www.bigfame.co/mass-production/)
 - [系統與零件型錄](https://www.bigfame.co/catalog/)
 - [詢價](https://www.bigfame.co/inquiry/)
 
