@@ -26,6 +26,18 @@
 /go/ny27-015 /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W12-c1 302
 /go/ny27-015/ /en/?utm_source=greeting_card&utm_medium=email&utm_campaign=2027_newyear&utm_content=W12-c1 302
 
+# Catalog: crossbar page renamed to a generic slug (2027-01)
+/catalog/crossbar-14x24 /catalog/display-crossbar/ 301
+/catalog/crossbar-14x24/ /catalog/display-crossbar/ 301
+/ja/catalog/crossbar-14x24 /ja/catalog/display-crossbar/ 301
+/ja/catalog/crossbar-14x24/ /ja/catalog/display-crossbar/ 301
+/en/catalog/crossbar-14x24 /en/catalog/display-crossbar/ 301
+/en/catalog/crossbar-14x24/ /en/catalog/display-crossbar/ 301
+/catalog/crossbar-14x24/index.html /catalog/display-crossbar/ 301
+/ja/catalog/crossbar-14x24/index.html /ja/catalog/display-crossbar/ 301
+/en/catalog/crossbar-14x24/index.html /en/catalog/display-crossbar/ 301
+/assets/images/part-crossbar-14x24-schematic.svg /assets/images/part-display-crossbar-schematic.svg 301
+
 # Old site (/tw /jp /en, 2026-10) -> new site (/ /ja/ /en/), 2026-12
 # Cloudflare Pages: first match wins.
 
