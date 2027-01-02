@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="陳列橫桿與端部托件結構示意圖 Display crossbar and end brackets, structural diagram">
+  <rect width="900" height="600" fill="#F1EFEA"/>
+  <rect x="28" y="28" width="844" height="544" fill="#FAF9F6" stroke="#DCD8CE" stroke-width="1"/>
+  <g stroke="#EAE7DF" stroke-width="1">
+    <line x1="28" y1="120" x2="872" y2="120"/>
+    <line x1="28" y1="480" x2="872" y2="480"/>
+    <line x1="560" y1="28" x2="560" y2="572"/>
+  </g>
+  <text x="56" y="74" font-family="'Inter','Noto Sans TC',sans-serif" font-size="13" font-weight="600" letter-spacing="1.6" fill="#8A6D46">SCHEMATIC · 結構示意</text>
+  <text x="56" y="100" font-family="'Noto Sans TC',sans-serif" font-size="15" fill="#5A5B56">陳列橫桿 ＋ 兩端托件　Crossbar with end brackets</text>
+
+  <rect x="108" y="168" width="22" height="270" fill="#E6E3DC" stroke="#1D1E1C" stroke-width="1.6"/>
+  <g fill="#5A5B56">
+    <rect x="116" y="190" width="6" height="14" rx="1"/><rect x="116" y="220" width="6" height="14" rx="1"/><rect x="116" y="250" width="6" height="14" rx="1"/><rect x="116" y="280" width="6" height="14" rx="1"/><rect x="116" y="310" width="6" height="14" rx="1"/><rect x="116" y="340" width="6" height="14" rx="1"/><rect x="116" y="370" width="6" height="14" rx="1"/>
+  </g>
+  <rect x="466" y="168" width="22" height="270" fill="#E6E3DC" stroke="#1D1E1C" stroke-width="1.6"/>
+  <g fill="#5A5B56">
+    <rect x="474" y="190" width="6" height="14" rx="1"/><rect x="474" y="220" width="6" height="14" rx="1"/><rect x="474" y="250" width="6" height="14" rx="1"/><rect x="474" y="280" width="6" height="14" rx="1"/><rect x="474" y="310" width="6" height="14" rx="1"/><rect x="474" y="340" width="6" height="14" rx="1"/><rect x="474" y="370" width="6" height="14" rx="1"/>
+  </g>
+  <path d="M130 278 L164 278 L164 316 L142 316 L130 302 Z" fill="#243026" stroke="#1D1E1C" stroke-width="1.4"/>
+  <path d="M466 278 L432 278 L432 316 L454 316 L466 302 Z" fill="#243026" stroke="#1D1E1C" stroke-width="1.4"/>
+  <rect x="150" y="284" width="296" height="24" fill="#FFFFFF" stroke="#1D1E1C" stroke-width="2"/>
+  <line x1="150" y1="296" x2="446" y2="296" stroke="#8A6D46" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <line x1="152" y1="276" x2="152" y2="224" stroke="#8A6D46" stroke-width="1"/>
+  <text x="158" y="236" font-family="'Noto Sans TC',sans-serif" font-size="13" fill="#243026" font-weight="600">端部托件 End bracket</text>
+  <text x="158" y="254" font-family="'Noto Sans TC',sans-serif" font-size="12" fill="#5A5B56">配合立柱孔距 Matched to upright pitch</text>
+  <line x1="298" y1="310" x2="298" y2="366" stroke="#8A6D46" stroke-width="1"/>
+  <text x="206" y="386" font-family="'Noto Sans TC',sans-serif" font-size="13" fill="#1D1E1C" font-weight="600">橫桿本體 Crossbar</text>
+  <text x="206" y="405" font-family="'Noto Sans TC',sans-serif" font-size="12" fill="#5A5B56">長度依立柱間距 Length to upright spacing</text>
+
+  <text x="606" y="176" font-family="'Inter','Noto Sans TC',sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#1D1E1C">SECTION · 斷面示意</text>
+  <rect x="660" y="228" width="100" height="120" fill="#FFFFFF" stroke="#1D1E1C" stroke-width="2.2"/>
+  <rect x="671" y="239" width="78" height="98" fill="#F1EFEA" stroke="#5A5B56" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="660" y1="210" x2="760" y2="210" stroke="#8A6D46" stroke-width="1.2"/>
+  <line x1="660" y1="204" x2="660" y2="220" stroke="#8A6D46" stroke-width="1.2"/>
+  <line x1="760" y1="204" x2="760" y2="220" stroke="#8A6D46" stroke-width="1.2"/>
+  <text x="710" y="202" text-anchor="middle" font-family="monospace" font-size="15" font-weight="600" fill="#243026">W</text>
+  <line x1="780" y1="228" x2="780" y2="348" stroke="#8A6D46" stroke-width="1.2"/>
+  <line x1="772" y1="228" x2="788" y2="228" stroke="#8A6D46" stroke-width="1.2"/>
+  <line x1="772" y1="348" x2="788" y2="348" stroke="#8A6D46" stroke-width="1.2"/>
+  <text x="794" y="293" font-family="monospace" font-size="15" font-weight="600" fill="#243026">H</text>
+  <text x="606" y="392" font-family="'Noto Sans TC',sans-serif" font-size="12" fill="#5A5B56">・斷面 W × H 依立柱與需求選用</text>
+  <text x="606" y="412" font-family="'Noto Sans TC',sans-serif" font-size="12" fill="#5A5B56">・Section W × H chosen to suit the upright</text>
+  <text x="606" y="432" font-family="'Noto Sans TC',sans-serif" font-size="12" fill="#5A5B56">・管厚依跨距與掛量確認</text>
+
+  <text x="56" y="530" font-family="'Noto Sans TC',sans-serif" font-size="12" fill="#5A5B56">本圖為結構示意，不是實拍成品照；比例不代表實際尺寸。 Diagram only, not to scale.</text>
+</svg>
